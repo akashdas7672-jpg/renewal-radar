@@ -62,7 +62,8 @@ function checkDeal(
   if (c.sport !== d.sport) err(id, `competition ${c.id} is ${c.sport}, deal says ${d.sport}`);
   if (c.country !== d.country) err(id, `competition ${c.id} is in ${c.country}, deal says ${d.country}`);
   if (!sport(d.sport).core && !d.watchlist) err(id, `${d.sport} is not a core sport: only watchlist rows allowed`);
-  if (c.gender !== 'both' && d.gender !== c.gender) err(id, `competition ${c.id} is ${c.gender}'s, deal gender is ${d.gender}`);
+  // A club deal filed under a men's (or women's) competition may also cover the club's other side: `both` is allowed.
+  if (c.gender !== 'both' && d.gender !== c.gender && d.gender !== 'both') err(id, `competition ${c.id} is ${c.gender}'s, deal gender is ${d.gender}`);
 
   const sourceIds = new Set<string>();
   for (const s of d.sources) {
