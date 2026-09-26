@@ -20,6 +20,11 @@ function rowLine(r: RowFact, o: RenderOpts): string {
   return `- **${r.name}** — ${r.type}, ${r.competition}. ${r.value}. Ends: ${r.ends}. *${r.confidence}*${r.women ? ' · women’s' : ''} · [record](${link(o, r.id)})`;
 }
 
+/** "£20m per year" → "£20m a year" for running text. */
+function prose(value: string): string {
+  return value.replace(/ per year\b/g, ' a year').replace(/ per season\b/g, ' a season').replace(/ per match\b/g, ' a match');
+}
+
 const more = (n: number, shown: number, what: string) => (n > shown ? `\n- …and ${n - shown} more ${what} in the dataset.` : '');
 
 export function renderBrief(f: BriefFacts, o: RenderOpts): string {
@@ -59,7 +64,7 @@ export function renderBrief(f: BriefFacts, o: RenderOpts): string {
     const d = f.disputed;
     lines.push(`**${d.row.name}** (${d.row.type}, ${d.row.competition}).`);
     lines.push('');
-    for (const x of d.figures) lines.push(`- ${x.producer}: **${x.stated}**, ${x.basis}${x.annual ? ` (about ${x.annual})` : ''}.`);
+    for (const x of d.figures) lines.push(`- **${x.amount} ${x.basis}**${x.annual ? ` (about ${x.annual})` : ''} — ${x.producer}. Published as “${x.stated}”.`);
     lines.push('');
     lines.push(
       d.ratio && d.ratio > 1
@@ -97,12 +102,12 @@ export function renderLinkedIn(f: BriefFacts, o: RenderOpts): string {
     '',
     `This week on Renewal Radar (${weekLabel(f)}):`,
     '',
-    ...top.map((r) => `→ ${r.name}: ${r.type.toLowerCase()}, ${r.value}${r.value === 'Undisclosed' ? ' value' : ''}. Ends ${r.ends}.`),
+    ...top.map((r) => `→ ${r.name}: ${r.type.toLowerCase()}, ${r.value === 'Undisclosed' ? 'value undisclosed' : prose(r.value)}. It ${r.endsPhrase}.`),
     '',
   ];
   if (f.disputed) {
     const d = f.disputed;
-    lines.push(`The disputed number: ${d.figures.map((x) => `${x.producer} says ${x.stated} (${x.basis})`).join('; ')}.${d.ratio && d.ratio > 1 ? ` That’s a ${d.ratio}× gap on an annual basis.` : ''} We show both.`);
+    lines.push(`The disputed number: ${d.row.name}. ${d.figures.map((x) => `${x.shortProducer} says ${prose(`${x.amount} ${x.basis}`)}`).join('; ')}.${d.ratio && d.ratio > 1 ? ` That’s a ${d.ratio}× gap on an annual basis.` : ''} We show both.`);
     lines.push('');
   }
   lines.push('[MY TAKE]');
@@ -133,12 +138,12 @@ export function videoScenes(f: BriefFacts): VideoScene[] {
     {
       time: 'New',
       onScreen: `${f.newRows.length} new records`,
-      voiceOver: `We added ${f.newRows.length} records this week.${top.length ? ` ${top.map((r) => `${r.name}: ${r.type.toLowerCase()}, ${r.value === 'Undisclosed' ? 'value undisclosed' : r.value}`).join('. ')}.` : ''}`,
+      voiceOver: `We added ${f.newRows.length} records this week.${top.length ? ` ${top.map((r) => `${r.sponsor} and ${r.property}: ${r.type.toLowerCase()}, ${r.value === 'Undisclosed' ? 'value undisclosed' : prose(r.value)}`).join('. ')}.` : ''}`,
     },
     {
       time: 'Soon',
       onScreen: `${e6.rows.length} could end within 6 months`,
-      voiceOver: `${e6.rows.length} deals could end within six months.${e6.rows[0] ? ` First up: ${e6.rows[0].name}, ending ${e6.rows[0].ends}.` : ''} If you sell or buy sponsorship, that's your renewal window.`,
+      voiceOver: `${e6.rows.length} deals could end within six months.${e6.rows[0] ? ` First up: ${e6.rows[0].sponsor} and ${e6.rows[0].property}, which ${e6.rows[0].endsPhrase}.` : ''} If you sell or buy sponsorship, that's your renewal window.`,
     },
   ];
   const optional: VideoScene[] = [];
@@ -146,8 +151,8 @@ export function videoScenes(f: BriefFacts): VideoScene[] {
     const d = f.disputed;
     optional.push({
       time: 'Dispute',
-      onScreen: d.figures.map((x) => `${x.stated} ${x.basis}`).join('  vs  '),
-      voiceOver: `One number we can't settle: ${d.row.name}. ${d.figures.map((x) => `${x.producer} says ${x.stated}, ${x.basis}`).join('. ')}.${d.ratio && d.ratio > 1 ? ` That's ${d.ratio} times apart.` : ''} So we show both.`,
+      onScreen: d.figures.map((x) => prose(`${x.amount} ${x.basis}`)).join('  vs  '),
+      voiceOver: `One number we can't settle: ${d.row.sponsor} and ${d.row.property}. ${d.figures.map((x) => `${x.shortProducer} says ${prose(`${x.amount} ${x.basis}`)}`).join('. ')}.${d.ratio && d.ratio > 1 ? ` That's ${d.ratio} times apart.` : ''} So we show both.`,
     });
   }
   if (f.replacements.total) {

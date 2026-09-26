@@ -6,13 +6,17 @@
 import type { Dataset } from '../lib/load.ts';
 import { buildViews, categoryLabel, dealName, figureText, replacementGroups, type DealView } from '../lib/derive.ts';
 import { addDays, formatDate } from '../lib/dates.ts';
-import { expiryWindow } from '../lib/expiry.ts';
+import { expiryPhrase, expiryWindow } from '../lib/expiry.ts';
 import { annualise, basisLabel, formatAmount } from '../lib/currency.ts';
 import { CONFIDENCE_TAGS, DEAL_TYPES, competition, label } from '../taxonomy.ts';
 
 export interface RowFact {
   id: string;
   name: string;
+  sponsor: string;
+  property: string;
+  /** "ends in Mar 2028" etc., for running text. */
+  endsPhrase: string;
   type: string;
   competition: string;
   value: string;
@@ -34,7 +38,7 @@ export interface BriefFacts {
   disputedCount: number;
   disputed: null | {
     row: RowFact;
-    figures: Array<{ producer: string; stated: string; basis: string; annual: string | null }>;
+    figures: Array<{ producer: string; shortProducer: string; stated: string; amount: string; basis: string; annual: string | null }>;
     ratio: number | null;
   };
   watchlistChanges: Array<RowFact & { note: string }>;
@@ -48,6 +52,9 @@ function row(v: DealView): RowFact {
   return {
     id: v.deal.id,
     name: dealName(v),
+    sponsor: v.org?.name ?? v.deal.counterparty,
+    property: v.properties.map((p) => p.name).join(', '),
+    endsPhrase: expiryPhrase(v.deal.expiry),
     type: label(DEAL_TYPES, v.deal.dealType),
     competition: competition(v.deal.competition).short,
     value: v.valueText,
@@ -115,7 +122,9 @@ export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
       row: row(pick),
       figures: figs.map((f, i) => ({
         producer: f.producer,
+        shortProducer: f.producer.split(/[,(]| as reported| via /)[0]!.trim(),
         stated: f.stated,
+        amount: formatAmount(f.amount, f.currency),
         basis: basisLabel(f),
         annual: annuals[i] !== null && f.basis === 'total' ? `${formatAmount(annuals[i]!, f.currency)} a year` : null,
       })),

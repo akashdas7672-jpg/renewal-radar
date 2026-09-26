@@ -89,6 +89,22 @@ export function expiryLabel(e: Expiry): string {
   }
 }
 
+/** For running text: "ends in March 2028", "ends at the end of the 2027/28 season", "has no published end date". */
+export function expiryPhrase(e: Expiry): string {
+  switch (e.precision) {
+    case 'day':
+      return `ends on ${formatDate(e.value)}`;
+    case 'month':
+      return `ends in ${formatDate(e.value)}`;
+    case 'year':
+      return `ends in ${e.value}`;
+    case 'season':
+      return `ends at the end of the ${e.value} season`;
+    case 'undisclosed':
+      return 'has no published end date';
+  }
+}
+
 export const PRECISION_LABEL: Record<Expiry['precision'], string> = {
   day: 'Exact date',
   month: 'Month',
