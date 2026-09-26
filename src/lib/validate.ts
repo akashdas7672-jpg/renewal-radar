@@ -1,5 +1,5 @@
 import type { Deal } from '../schema.ts';
-import { competition, sport } from '../taxonomy.ts';
+import { COUNTRY_NAMES, competition, sport } from '../taxonomy.ts';
 import { seasonEndYear } from './expiry.ts';
 import { isPastExpiry } from './expiry.ts';
 import { daysBetween } from './dates.ts';
@@ -21,6 +21,7 @@ export function validateDataset(ds: Dataset, todayIso: string): Finding[] {
 
   for (const o of ds.orgs.values()) {
     if (o.parent && !ds.orgs.has(o.parent)) err(`org:${o.id}`, `parent "${o.parent}" not found`);
+    if (!(o.country in COUNTRY_NAMES)) err(`org:${o.id}`, `country "${o.country}" has no name in COUNTRY_NAMES (src/taxonomy.ts)`);
     if ((o.category === 'betting' || o.category === 'real-money-gaming') && !o.risk.length)
       err(`org:${o.id}`, `${o.category} brand needs a risk flag naming the restriction that applies`);
   }

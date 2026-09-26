@@ -66,6 +66,7 @@ export const COUNTRY_NAMES: Record<string, string> = {
   PT: 'Portugal',
   GR: 'Greece',
   HU: 'Hungary',
+  KM: 'Comoros',
   MX: 'Mexico',
   AR: 'Argentina',
   NG: 'Nigeria',
