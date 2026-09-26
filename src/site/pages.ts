@@ -121,6 +121,12 @@ export function homePage(ctx: Ctx): Raw {
     <div class="chart-narrow">${raw(replacementChart(ctx, undefined, 340).svg)}</div>
     <figcaption>${rep.alt} Hover a square for the deal.</figcaption>
   </figure>
+  <div class="table-wrap"><table class="data"><thead><tr><th>Where</th><th>New sponsor’s category</th><th class="num">Deals</th><th class="num">Share</th></tr></thead><tbody>
+  ${rep.groups.flatMap((g) => {
+    const total = g.deals.length;
+    return g.byCategory.map((c, i) => html`<tr><td>${i === 0 ? g.label : ''}</td><td>${categoryLabel(c.category)}</td><td class="num">${c.count}</td><td class="num">${total ? Math.round((c.count / total) * 100) : 0}%</td></tr>`);
+  })}
+  </tbody></table></div>
   <details class="table-view"><summary>Table view: every replacement</summary>
     <div class="table-wrap"><table class="data"><thead><tr><th>Property</th><th>Gone</th><th>New sponsor</th><th>Category</th><th>Type</th></tr></thead><tbody>
     ${repDeals.map((v) => html`<tr><td>${propNames(v)}</td><td>${v.replacedGambling.map((r) => ctx.ds.orgs.get(r.counterparty)?.name ?? r.counterparty).join(', ')}</td><td><a href="${dealLink(v)}">${v.org?.name}</a></td><td>${categoryLabel(v.category)}</td><td>${typeLabel(v.deal.dealType)}</td></tr>`)}
