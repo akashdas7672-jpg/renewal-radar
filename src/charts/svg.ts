@@ -135,10 +135,12 @@ export interface ColumnChartOpts {
   yLabel?: string;
 }
 
-function niceMax(n: number): number {
-  if (n <= 5) return 5;
-  const step = n <= 10 ? 2 : n <= 25 ? 5 : n <= 50 ? 10 : 20;
-  return Math.ceil(n / step) * step;
+/** Whole-number axis: step from 1/2/5 × 10^k so there are at most five intervals. */
+export function niceAxis(maxValue: number): { max: number; step: number } {
+  const target = Math.max(1, maxValue) / 5;
+  const pow = 10 ** Math.floor(Math.log10(target));
+  const step = Math.max(1, [1, 2, 5, 10].map((m) => m * pow).find((s) => s >= target) ?? 10 * pow);
+  return { max: Math.max(step, Math.ceil(Math.max(1, maxValue) / step) * step), step };
 }
 
 export function stackedColumns(o: ColumnChartOpts): string {
@@ -152,8 +154,7 @@ export function stackedColumns(o: ColumnChartOpts): string {
   const plotH = height - top - bottom;
   const plotW = width - left - right;
   const totals = o.data.map((d) => o.series.reduce((s, k) => s + (d.values[k.key] ?? 0), 0));
-  const max = niceMax(Math.max(1, ...totals));
-  const step = max <= 5 ? 1 : max / 5;
+  const { max, step } = niceAxis(Math.max(1, ...totals));
   const band = plotW / Math.max(1, o.data.length);
   const barW = Math.min(24, band * 0.6);
   const yOf = (v: number) => top + plotH - (v / max) * plotH;

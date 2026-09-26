@@ -352,7 +352,7 @@ export function rosterPage(ctx: Ctx, r: (typeof ROSTER_LEAGUES)[number]): Raw {
 ${noFront.length && ROSTER_COLUMNS.length ? html`<p class="small">No front-of-shirt sponsor on record for ${r.season}: ${noFront.map((x) => x.property.name).join(', ')}.</p>` : ''}
 <div class="table-wrap">
 <table class="data roster cards">
-<thead><tr><th>Team</th>${ROSTER_COLUMNS.map((c) => html`<th>${c.label}</th>`)}<th>Other partners</th></tr></thead>
+<thead><tr><th>Team</th>${ROSTER_COLUMNS.map((c) => html`<th>${c.label}</th>`)}<th>Other deals</th></tr></thead>
 <tbody>
 ${rows.map((row) => html`<tr><td>${row.property.name}</td>${ROSTER_COLUMNS.map((c) => html`<td data-label="${c.label}">${cell(row.byType.find((g) => g.dealType === c.id)?.deals ?? [])}</td>`)}<td data-label="Other">${others(row.byType).length ? others(row.byType).map((g) => html`<div><span class="small">${typeLabel(g.dealType)}:</span> ${g.deals.map((d, i) => html`${i ? ', ' : ''}<a href="${href(`deals/${d.id}/`)}">${ctx.ds.orgs.get(d.counterparty)?.name ?? d.counterparty}</a>`)}</div>`) : html`<span class="none">—</span>`}</td></tr>`)}
 </tbody></table></div>
