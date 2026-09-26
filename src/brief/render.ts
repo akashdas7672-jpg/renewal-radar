@@ -8,9 +8,9 @@ export interface RenderOpts {
   chartAlt: string;
 }
 
-const MAX_NEW = 10;
+const MAX_NEW = 8;
 const MAX_ROSTER = 10;
-const MAX_EXPIRING = 6;
+const MAX_EXPIRING = 4;
 
 function link(o: RenderOpts, id: string): string {
   return `${o.siteUrl.replace(/\/?$/, '/')}deals/${id}/`;

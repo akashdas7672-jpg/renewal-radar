@@ -38,6 +38,6 @@ if (isMain) {
   const date = arg('date') ?? today();
   const out = arg('out') ?? 'briefs';
   const r = writeBrief(date, out);
-  const words = r.brief.split(/\s+/).length;
+  const words = r.brief.replace(/\]\([^)]*\)/g, ']').replace(/!\[[^\]]*\]/g, '').split(/\s+/).filter(Boolean).length;
   console.log(`Wrote ${out}/${r.names.brief} (~${words} words, ~${Math.round(words / 220)} min read), ${r.names.linkedin}, ${r.names.video}, assets/${r.names.chart}`);
 }
