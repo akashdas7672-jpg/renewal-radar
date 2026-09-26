@@ -80,7 +80,7 @@ export function homePage(ctx: Ctx): Raw {
   const changes = views
     .flatMap((v) => v.deal.changelog.filter((e) => e.date >= weekStart).map((e) => ({ v, e })))
     .sort((a, b) => b.e.date.localeCompare(a.e.date) || (b.v.deal.announced ?? '').localeCompare(a.v.deal.announced ?? ''));
-  const created = changes.filter((c) => c.e.type === 'created');
+  const created = changes.filter((c) => c.e.type === 'created' && !c.v.deal.watchlist);
   const other = changes.filter((c) => c.e.type !== 'created');
   const newest = [...created].sort((a, b) => (b.v.deal.announced ?? '').localeCompare(a.v.deal.announced ?? '')).slice(0, 10);
   const rep = replacementChart(ctx);
@@ -103,7 +103,7 @@ export function homePage(ctx: Ctx): Raw {
 
 <section class="section">
   <h2>This week’s changes</h2>
-  ${created.length > 12 ? html`<p><strong>${created.length} records added</strong> this week${created.length > 60 ? ' in the launch backfill' : ''}. The ten most recently announced:</p>` : ''}
+  ${created.length > 12 ? html`<p><strong>${created.length} deals added</strong> this week${created.length > 60 ? ' in the launch backfill' : ''}, plus watchlist changes listed on the <a href="${href('watchlist/')}">watchlist</a>. The ten most recently announced:</p>` : ''}
   <ul class="card-list">
     ${(created.length > 12 ? newest : created).map(({ v }) => html`<li><span class="chip">New</span> <a class="what" href="${dealLink(v)}">${dealName(v)}</a> <span class="muted">· ${typeLabel(v.deal.dealType)} · ${v.valueText}${v.deal.announced ? ` · announced ${formatDate(v.deal.announced)}` : ''}</span></li>`)}
     ${other.slice(0, 12).map(({ v, e }) => html`<li><span class="chip ${e.type === 'correction' ? 'risk' : ''}">${e.type === 'correction' ? 'Corrected' : 'Updated'}</span> <a class="what" href="${dealLink(v)}">${dealName(v)}</a> <span class="muted">· ${e.note}</span></li>`)}
