@@ -115,7 +115,14 @@ export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
 
   const disputedViews = live.filter((v) => v.confidence.tag === 'disputed');
   // Prefer a disputed record with conflicting figures (the explainable kind), newest first.
-  const pick = [...disputedViews].sort((a, b) => b.confidence.conflicting.length - a.confidence.conflicting.length || (b.deal.announced ?? '').localeCompare(a.deal.announced ?? ''))[0];
+  // Prefer a dispute whose gap can be measured on an annual basis, then more conflicting figures, then the newest.
+  const measurable = (v: DealView) => {
+    const figs = v.confidence.conflicting;
+    return new Set(figs.map((f) => f.currency)).size === 1 && figs.filter((f) => annualise(f) !== null).length >= 2 ? 1 : 0;
+  };
+  const pick = [...disputedViews].sort(
+    (a, b) => measurable(b) - measurable(a) || b.confidence.conflicting.length - a.confidence.conflicting.length || (b.deal.announced ?? '').localeCompare(a.deal.announced ?? ''),
+  )[0];
   let disputed: BriefFacts['disputed'] = null;
   if (pick) {
     const figs = pick.confidence.conflicting.length ? pick.confidence.conflicting : pick.deal.figures;
