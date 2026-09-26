@@ -60,6 +60,7 @@ IDs are lower-case kebab-case:
 - `currency`: `INR`, `GBP`, `USD`, `EUR`. Keep the original currency and **never convert**.
 - ₹1 crore = 10,000,000 and ₹1 lakh = 100,000. So "₹579 crore" → `5790000000`, and "£40m" → `40000000`.
 - `basis`: `total`, `per-year`, `per-season` or `per-match` (add `matches` if stated). For totals, add `termYears` only if the source states the term.
+- `component` (optional): when a deal is priced in parts (e.g. `"home match"` / `"away match"`, `"bilateral"` / `"ICC events"`), give each figure its component. Figures are only compared with figures for the same component, so legitimately different parts are never flagged as Disputed, while two outlets disagreeing about the *same* part still are.
 - `form`: `cash`, `in-kind`, `mixed` or `unspecified`.
 - `producedBy`: who **produced** the number (`filing`, `party`, `outlet`, `estimate`, `sponsored`). This isn't necessarily who repeated it. `producer` names them in plain words.
 

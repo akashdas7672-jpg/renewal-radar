@@ -112,6 +112,14 @@ describe('confidence derivation', () => {
     expect(figuresConflict(a, b)).toBe(false);
   });
 
+  it('figures for different components of a deal (home vs away) are never compared', () => {
+    const home = fig('f1', '₹3 crore per home match', 30_000_000, { basis: 'per-match', component: 'home match' });
+    const away = fig('f2', '₹1 crore per away match', 10_000_000, { basis: 'per-match', component: 'away match' });
+    const home2 = fig('f3', 'Rs 4 crore per game', 40_000_000, { basis: 'per-match', component: 'home match' });
+    expect(figuresConflict(home, away)).toBe(false);
+    expect(figuresConflict(home, home2)).toBe(true);
+  });
+
   it('figures that cannot be put on a common basis are not invented into a dispute', () => {
     const perMatch = fig('f1', '₹4.5 crore per match', 45_000_000, { basis: 'per-match' });
     const total = fig('f2', '₹579 crore', 5_790_000_000, { basis: 'total' });

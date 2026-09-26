@@ -121,6 +121,12 @@ export const Figure = z.strictObject({
   termYears: z.number().positive().optional(),
   /** Number of matches, when per-match. */
   matches: z.number().int().positive().optional(),
+  /**
+   * What part of the deal this figure prices, when a deal is priced in parts
+   * (e.g. "home match", "away match", "bilateral", "ICC events"). Figures are
+   * only compared with figures for the same component.
+   */
+  component: z.string().min(1).optional(),
   form: z.enum(['cash', 'in-kind', 'mixed', 'unspecified']).default('unspecified'),
   /** Who produced the number (not who repeated it). */
   producedBy: z.enum(['filing', 'party', 'outlet', 'estimate', 'sponsored']),

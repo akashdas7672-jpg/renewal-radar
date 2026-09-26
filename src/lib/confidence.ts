@@ -48,6 +48,7 @@ function differ(a: number, b: number): boolean {
 const basisClass = (f: Figure) => (f.basis === 'per-season' ? 'per-year' : f.basis);
 
 export function figuresConflict(a: Figure, b: Figure, fx?: FxTable): boolean {
+  if ((a.component ?? '') !== (b.component ?? '')) return false; // different parts of the deal
   if (basisClass(a) !== basisClass(b) && a.currency === b.currency && !differ(a.amount, b.amount)) return true;
   const ca = comparable(a, a.currency, fx);
   const cb = comparable(b, a.currency, fx);
