@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Private sales layer — never commit, never build
+private/
+*.leads.json
+leads*.json
+
+# Local working state
+queue/
+.cache/
+screenshots/tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
