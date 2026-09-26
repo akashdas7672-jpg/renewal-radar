@@ -159,7 +159,7 @@ export const COMPETITIONS = [
   // India football
   { id: 'aiff-india', name: 'AIFF / India teams', short: 'India', country: 'IN', sport: 'football', level: 0, gender: 'both', seasonStyle: 'split' },
   { id: 'isl', name: 'Indian Super League', short: 'ISL', country: 'IN', sport: 'football', level: 1, gender: 'men', seasonStyle: 'split' },
-  { id: 'i-league', name: 'I-League', short: 'I-League', country: 'IN', sport: 'football', level: 2, gender: 'men', seasonStyle: 'split' },
+  { id: 'i-league', name: 'Indian Football League (formerly I-League)', short: 'IFL', country: 'IN', sport: 'football', level: 2, gender: 'men', seasonStyle: 'split' },
   { id: 'iwl', name: "Indian Women's League", short: 'IWL', country: 'IN', sport: 'football', level: 1, gender: 'women', seasonStyle: 'split' },
   // Watchlist-only (non-core sports)
   { id: 'formula-1', name: 'Formula 1', short: 'F1', country: 'UK', sport: 'motorsport', level: 1, gender: 'men', seasonStyle: 'calendar' },
@@ -207,7 +207,7 @@ export const ROSTER_LEAGUES = [
   { competition: 'national-league', season: '2026/27', headline: 'National League shirt sponsors 2026/27' },
   { competition: 'county', season: '2026', headline: 'County cricket principal sponsors 2026' },
   { competition: 'isl', season: '2025/26', headline: 'ISL club shirt sponsors 2025/26' },
-  { competition: 'i-league', season: '2025/26', headline: 'I-League club shirt sponsors 2025/26' },
+  { competition: 'i-league', season: '2025/26', headline: 'Indian Football League (formerly I-League) club shirt sponsors 2025/26' },
   { competition: 'tnpl', season: '2026', headline: 'TNPL team sponsors 2026' },
   { competition: 'maharaja-trophy', season: '2026', headline: 'Maharaja Trophy team sponsors 2026' },
   { competition: 'up-t20', season: '2026', headline: 'UP T20 League team sponsors 2026' },

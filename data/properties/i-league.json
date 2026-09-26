@@ -1,8 +1,17 @@
 {
   "id": "i-league",
-  "name": "I-League",
-  "aliases": [],
-  "formerNames": [],
+  "name": "Indian Football League",
+  "aliases": [
+    "I League",
+    "I-League",
+    "IFL"
+  ],
+  "formerNames": [
+    {
+      "name": "I-League",
+      "until": "2026-01"
+    }
+  ],
   "kind": "competition",
   "country": "IN",
   "sport": "football",
