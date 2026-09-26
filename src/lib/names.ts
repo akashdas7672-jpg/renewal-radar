@@ -11,6 +11,7 @@ export function normalizeName(s: string): string {
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
     .replace(/&/g, ' and ')
+    .replace(/['’]s\b/g, '')
     .replace(/['’`.]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .split(' ')
