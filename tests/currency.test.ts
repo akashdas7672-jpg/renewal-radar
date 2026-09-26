@@ -39,6 +39,8 @@ describe('house-style formatting keeps the original currency', () => {
     [21_290_000_000, 'INR', '₹2,129 crore'],
     [3_580_000_000, 'INR', '₹358 crore'],
     [45_000_000, 'INR', '₹4.5 crore'],
+    [5_790_600_000, 'INR', '₹579.06 crore'],
+    [40_250_000, 'GBP', '£40.25m'],
     [5_000_000, 'INR', '₹50 lakh'],
     [1_200_000_000_000, 'INR', '₹1.2 lakh crore'],
     [40_000_000, 'GBP', '£40m'],
@@ -76,7 +78,7 @@ describe('conversion is dated and labelled', () => {
 
   it('describes the rate and date alongside the converted amount', () => {
     const text = describeConversion(convert(21_290_000_000, 'INR', 'GBP', FX));
-    expect(text).toMatch(/^≈ £167\.7m at £1 = ₹126\.98 \(ECB euro reference rates \(cross rate via EUR\), 25 Sep 2026\)$/);
+    expect(text).toMatch(/^≈ £167\.66m at £1 = ₹126\.98 \(ECB euro reference rates \(cross rate via EUR\), 25 Sep 2026\)$/);
   });
 
   it('identity conversion has rate 1', () => {

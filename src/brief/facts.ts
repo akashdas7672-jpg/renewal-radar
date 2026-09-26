@@ -1,0 +1,147 @@
+/**
+ * Every number the weekly brief, LinkedIn draft and video script use comes
+ * from this facts object, which is computed from the public dataset only.
+ * tests/brief.test.ts checks each number in the outputs against the dataset.
+ */
+import type { Dataset } from '../lib/load.ts';
+import { buildViews, dealName, figureText, type DealView } from '../lib/derive.ts';
+import { addDays, formatDate } from '../lib/dates.ts';
+import { expiryWindow } from '../lib/expiry.ts';
+import { annualise, basisLabel, formatAmount } from '../lib/currency.ts';
+import { CONFIDENCE_TAGS, DEAL_TYPES, competition, label } from '../taxonomy.ts';
+
+export interface RowFact {
+  id: string;
+  name: string;
+  type: string;
+  competition: string;
+  value: string;
+  ends: string;
+  confidence: string;
+  women: boolean;
+  announced: string | null;
+}
+
+export interface BriefFacts {
+  weekStart: string;
+  weekEnd: string;
+  tracked: number;
+  active: number;
+  newRows: RowFact[];
+  rosterChanges: Array<RowFact & { change: 'joined' | 'left'; season: string }>;
+  expiring: Array<{ band: 6 | 12 | 24; definite: number; possible: number; rows: RowFact[] }>;
+  expiring24: number;
+  disputedCount: number;
+  disputed: null | {
+    row: RowFact;
+    figures: Array<{ producer: string; stated: string; basis: string; annual: string | null }>;
+    ratio: number | null;
+  };
+  watchlistChanges: Array<RowFact & { note: string }>;
+  womenNew: number;
+}
+
+function row(v: DealView): RowFact {
+  return {
+    id: v.deal.id,
+    name: dealName(v),
+    type: label(DEAL_TYPES, v.deal.dealType),
+    competition: competition(v.deal.competition).short,
+    value: v.valueText,
+    ends: v.expiryText,
+    confidence: CONFIDENCE_TAGS.find((c) => c.id === v.confidence.tag)!.label,
+    women: v.women,
+    announced: v.deal.announced,
+  };
+}
+
+/** Rank new rows: priced deals and top-tier competitions first, then most recent. */
+function importance(v: DealView): number {
+  return (v.deal.figures.length ? 4 : 0) + (competition(v.deal.competition).level <= 1 ? 2 : 0) + (v.replacedGambling.length ? 3 : 0);
+}
+
+export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
+  const views = buildViews(ds, todayIso);
+  const weekStart = addDays(todayIso, -6);
+  const inWeek = (d: string) => d >= weekStart && d <= todayIso;
+  const live = views.filter((v) => !v.deal.watchlist);
+
+  const created = live.filter((v) => v.deal.changelog.some((e) => e.type === 'created' && inWeek(e.date)));
+  const newRows = [...created]
+    .sort((a, b) => importance(b) - importance(a) || (b.deal.announced ?? '').localeCompare(a.deal.announced ?? ''))
+    .map(row);
+
+  const rosterChanges: BriefFacts['rosterChanges'] = [];
+  for (const v of live) {
+    for (const e of v.deal.changelog) {
+      if (!inWeek(e.date)) continue;
+      if (e.type === 'roster' && Array.isArray(e.to) && Array.isArray(e.from)) {
+        const added = (e.to as string[]).filter((s) => !(e.from as string[]).includes(s));
+        const removed = (e.from as string[]).filter((s) => !(e.to as string[]).includes(s));
+        for (const s of added) rosterChanges.push({ ...row(v), change: 'joined', season: s });
+        for (const s of removed) rosterChanges.push({ ...row(v), change: 'left', season: s });
+      }
+      if (e.type !== 'created' && e.field === 'status' && (e.to === 'expired' || e.to === 'terminated'))
+        rosterChanges.push({ ...row(v), change: 'left', season: v.span?.last ?? '' });
+    }
+  }
+
+  const active = live.filter((v) => v.deal.status === 'active' || v.deal.status === 'intent');
+  const expiring = ([6, 12, 24] as const).map((band) => {
+    const inBand = active
+      .filter((v) => v.radar?.band === band)
+      .sort((a, b) => expiryWindow(a.deal.expiry)!.latest.localeCompare(expiryWindow(b.deal.expiry)!.latest));
+    return {
+      band,
+      definite: inBand.filter((v) => v.radar!.certainty === 'definite').length,
+      possible: inBand.filter((v) => v.radar!.certainty === 'possible').length,
+      rows: inBand.map(row),
+    };
+  });
+
+  const disputedViews = live.filter((v) => v.confidence.tag === 'disputed');
+  // Prefer a disputed record with conflicting figures (the explainable kind), newest first.
+  const pick = [...disputedViews].sort((a, b) => b.confidence.conflicting.length - a.confidence.conflicting.length || (b.deal.announced ?? '').localeCompare(a.deal.announced ?? ''))[0];
+  let disputed: BriefFacts['disputed'] = null;
+  if (pick) {
+    const figs = pick.confidence.conflicting.length ? pick.confidence.conflicting : pick.deal.figures;
+    const annuals = figs.map((f) => annualise(f));
+    const known = annuals.filter((a): a is number => a !== null);
+    const sameCurrency = new Set(figs.map((f) => f.currency)).size === 1;
+    disputed = {
+      row: row(pick),
+      figures: figs.map((f, i) => ({
+        producer: f.producer,
+        stated: f.stated,
+        basis: basisLabel(f),
+        annual: annuals[i] !== null && f.basis === 'total' ? `${formatAmount(annuals[i]!, f.currency)} a year` : null,
+      })),
+      ratio: sameCurrency && known.length >= 2 ? Math.round(Math.max(...known) / Math.min(...known)) : null,
+    };
+  }
+
+  const watchlistChanges = views
+    .filter((v) => v.deal.watchlist)
+    .flatMap((v) => v.deal.changelog.filter((e) => inWeek(e.date)).map((e) => ({ ...row(v), note: e.note })));
+
+  return {
+    weekStart,
+    weekEnd: todayIso,
+    tracked: live.length,
+    active: active.length,
+    newRows,
+    rosterChanges,
+    expiring,
+    expiring24: expiring.reduce((n, b) => n + b.rows.length, 0),
+    disputedCount: disputedViews.length,
+    disputed,
+    watchlistChanges,
+    womenNew: created.filter((v) => v.women).length,
+  };
+}
+
+export function weekLabel(f: BriefFacts): string {
+  return `${formatDate(f.weekStart)} – ${formatDate(f.weekEnd)}`;
+}
+
+export { figureText };

@@ -75,21 +75,19 @@ function group(n: number): string {
 
 /**
  * House style: rupees in crore/lakh (₹2,129 crore, ₹1.2 lakh crore), other
- * currencies in m/bn (£40m, US$5bn). Never changes the currency.
+ * currencies in m/bn (£40m, US$5bn). Never changes the currency, and keeps up
+ * to two decimals so a published figure (₹579.06 crore) is never rounded away.
  */
 export function formatAmount(amount: number, currency: Currency): string {
   const p = CURRENCY_PREFIX[currency];
   if (currency === 'INR') {
     if (amount >= 1e12) return `${p}${trimNumber(amount / 1e12, 2)} lakh crore`;
-    if (amount >= CRORE) {
-      const cr = amount / CRORE;
-      return `${p}${group(Number(trimNumber(cr, cr < 100 ? 2 : 1)))} crore`;
-    }
+    if (amount >= CRORE) return `${p}${group(Number(trimNumber(amount / CRORE, 2)))} crore`;
     if (amount >= LAKH) return `${p}${trimNumber(amount / LAKH, 2)} lakh`;
     return `${p}${group(amount)}`;
   }
   if (amount >= 1e9) return `${p}${trimNumber(amount / 1e9, 2)}bn`;
-  if (amount >= 1e6) return `${p}${trimNumber(amount / 1e6, amount < 1e7 ? 2 : 1)}m`;
+  if (amount >= 1e6) return `${p}${trimNumber(amount / 1e6, 2)}m`;
   return `${p}${group(amount)}`;
 }
 

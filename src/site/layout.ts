@@ -6,7 +6,10 @@ import type { DealView } from '../lib/derive.ts';
 export const SITE = {
   name: 'Renewal Radar',
   tagline: 'Who sponsors whom in cricket and football, India and the UK — for how much, and until when.',
-  correctionsEmail: 'corrections@renewalradar.example',
+  /** Set CORRECTIONS_EMAIL before publishing; the placeholder is deliberately not a real inbox. */
+  correctionsEmail: process.env.CORRECTIONS_EMAIL ?? 'corrections@example.com',
+  /** Public repository URL (for "full history" links). */
+  repoUrl: process.env.REPO_URL ?? '',
 };
 
 export function base(): string {
