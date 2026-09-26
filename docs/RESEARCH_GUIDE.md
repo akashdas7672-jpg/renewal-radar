@@ -13,7 +13,11 @@ This is the standard every record in `data/` has to meet, whether a person or a 
 7. **Tag paid content.** An article is sponsored if it sits in a paid/brand section (URL or label like `/brand-stories/`, `brand-connect`, `spotlight`, `partner content`, `sponsored`, `in association with`, `impact feature`, `advertorial`). Give it `kind: "sponsored"`, and any figure that comes only from it gets `producedBy: "sponsored"`.
 8. **Paywalled pages are link-only.** Set `paywalled: true`. Record only what's visible without logging in (headline, date, search snippet).
 9. **Don't copy article text.** `headline` is the page's headline. `notes` are your own words, two sentences at most. Quote nothing longer than a few words.
-10. **Estimates are labelled.** A figure from a valuation firm, agency, analyst, or phrasing like "industry estimates" / "experts estimate" / "valued at around" with no party or outlet standing behind it gets `producedBy: "estimate"`, and `producer` names who estimated it.
+10. **No search engines through the back door.** Never fetch general search engines or news aggregators (Google, Bing, Brave, DuckDuckGo, Google News or Bing News RSS) as a way to find pages. You can use an outlet's own tag, section or on-site search pages, but only where its robots.txt allows them.
+11. **Wikipedia is for discovery only.** Its tables and reference lists can point you to the primary page. Never cite Wikipedia, and confirm every fact on the page itself.
+12. **Don't record currency conversions.** If an outlet converts a ₹ figure into US$ (or £ into €), that's not a separate figure. Record only the figure in the currency the deal was reported in.
+13. **Existing records are append-only.** To strengthen an existing record, add a source (plus a `source-added` change-log entry) or add a figure (plus an `update` entry with `field: "figures"`). Never change or remove a published value without a `correction` entry naming the field.
+14. **Estimates are labelled.** A figure from a valuation firm, agency, analyst, or phrasing like "industry estimates" / "experts estimate" / "valued at around" with no party or outlet standing behind it gets `producedBy: "estimate"`, and `producer` names who estimated it.
 
 ## Where things go
 
