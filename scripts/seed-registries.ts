@@ -4,10 +4,11 @@
  * Existing files are never overwritten.
  */
 import { existsSync, writeFileSync } from 'node:fs';
+import type { z } from 'zod';
 import { Org, Property } from '../src/schema.ts';
 
-type O = Parameters<typeof Org.parse>[0];
-type P = Parameters<typeof Property.parse>[0];
+type O = z.input<typeof Org>;
+type P = z.input<typeof Property>;
 
 const orgs: O[] = [
   { id: 'bcci', name: 'Board of Control for Cricket in India', aliases: ['BCCI'], kind: 'governing-body', country: 'IN', category: 'sports-organisation' },
