@@ -202,6 +202,18 @@ export const ROSTER_LEAGUES = [
   { competition: 'wsl', season: '2026/27', headline: "Women's Super League sponsors 2026/27" },
   { competition: 'ipl', season: '2026', headline: 'IPL team sponsors 2026' },
   { competition: 'wpl', season: '2026', headline: 'WPL team sponsors 2026' },
+  { competition: 'efl-league-one', season: '2026/27', headline: 'League One shirt sponsors 2026/27' },
+  { competition: 'efl-league-two', season: '2026/27', headline: 'League Two shirt sponsors 2026/27' },
+  { competition: 'national-league', season: '2026/27', headline: 'National League shirt sponsors 2026/27' },
+  { competition: 'county', season: '2026', headline: 'County cricket principal sponsors 2026' },
+  { competition: 'isl', season: '2025/26', headline: 'ISL club shirt sponsors 2025/26' },
+  { competition: 'i-league', season: '2025/26', headline: 'I-League club shirt sponsors 2025/26' },
+  { competition: 'tnpl', season: '2026', headline: 'TNPL team sponsors 2026' },
+  { competition: 'maharaja-trophy', season: '2026', headline: 'Maharaja Trophy team sponsors 2026' },
+  { competition: 'up-t20', season: '2026', headline: 'UP T20 League team sponsors 2026' },
+  { competition: 'delhi-premier-league', season: '2026', headline: 'Delhi Premier League team sponsors 2026' },
+  { competition: 'mp-league', season: '2026', headline: 'Madhya Pradesh League team sponsors 2026' },
+  { competition: 'bengal-pro-t20', season: '2026', headline: 'Bengal T20 League team sponsors 2026' },
 ] as const;
 
 /** Deal types, in the order rosters list them. */

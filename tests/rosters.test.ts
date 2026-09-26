@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { multiTeamBrands, rosterTable, seasonSpan } from '../src/lib/rosters.ts';
+import { multiTeamBrands, rosterHasData, rosterTable, seasonSpan } from '../src/lib/rosters.ts';
 import { dataset, deal, org, team } from './helpers.ts';
 
 const teams = [team('club-a', 'premier-league'), team('club-b', 'premier-league'), team('club-c', 'premier-league'), team('club-d', 'efl-championship', { })];
@@ -41,6 +41,12 @@ describe('multi-team sponsor detection', () => {
   it('without a season, uses active deals', () => {
     expect(multiTeamBrands(ds, 'premier-league').map((x) => x.org)).toEqual(['airline', 'nike']);
   });
+  it('a roster is only published once a team in it has a sponsor for that season', () => {
+    expect(rosterHasData(ds, 'premier-league', '2026/27')).toBe(true);
+    expect(rosterHasData(ds, 'premier-league', '2019/20')).toBe(false);
+    expect(rosterHasData(ds, 'national-league', '2026/27')).toBe(false);
+  });
+
   it('roster table lists every team in the league with sponsors in roster order', () => {
     const rows = rosterTable(ds, 'premier-league', '2026/27');
     expect(rows.map((r) => r.property.id)).toEqual(['club-a', 'club-b', 'club-c']);

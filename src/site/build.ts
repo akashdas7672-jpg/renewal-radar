@@ -9,7 +9,6 @@ import { loadDatasetOrThrow, dataDir } from '../lib/load.ts';
 import { validateDataset } from '../lib/validate.ts';
 import { buildViews } from '../lib/derive.ts';
 import { today } from '../lib/dates.ts';
-import { ROSTER_LEAGUES } from '../taxonomy.ts';
 import { page } from './layout.ts';
 import * as P from './pages.ts';
 
@@ -46,7 +45,7 @@ export function build(outDir = process.env.RR_OUT_DIR ?? 'dist'): { pages: numbe
   for (const v of views) write(`deals/${v.deal.id}/`, v.deal.title, `${v.deal.title}: sources, value as published, end date and change log.`, P.dealPage(ctx, v), 'deals/');
   write('radar/', 'Renewal Radar', 'Sponsorship and rights deals ending in the next 6, 12 and 24 months in Indian and UK cricket and football.', P.radarPage(ctx), 'radar/');
   write('rosters/', 'Rosters', 'Every team’s sponsors in the Premier League, WSL, IPL and WPL, and brands on more than one team.', P.rostersIndexPage(ctx), 'rosters/');
-  for (const r of ROSTER_LEAGUES) write(`rosters/${r.competition}/`, r.headline, `${r.headline}: every team’s front-of-shirt, kit and sleeve sponsors.`, P.rosterPage(ctx, r), 'rosters/');
+  for (const r of P.publishedRosters(ctx)) write(`rosters/${r.competition}/`, r.headline, `${r.headline}: every team’s front-of-shirt, kit and sleeve sponsors.`, P.rosterPage(ctx, r), 'rosters/');
   write('corridor/', 'India–UK corridor', 'Indian money in UK sport and UK money in Indian sport: sponsorships and ownership.', P.corridorPage(ctx), 'corridor/');
   write('watchlist/', 'Watchlist', 'UK and India rights and hosting deals in other sports with public end dates.', P.watchlistPage(ctx), 'watchlist/');
   write('methodology/', 'Methodology', 'How Renewal Radar sources, labels and corrects its records.', P.methodologyPage(ctx), 'methodology/');
@@ -74,7 +73,7 @@ export function build(outDir = process.env.RR_OUT_DIR ?? 'dist'): { pages: numbe
   );
   const siteUrl = (process.env.SITE_URL ?? '').replace(/\/?$/, '/');
   if (siteUrl !== '/') {
-    const paths = ['', 'deals/', 'radar/', 'rosters/', 'corridor/', 'watchlist/', 'methodology/', 'corrections/', ...ROSTER_LEAGUES.map((r) => `rosters/${r.competition}/`), ...views.map((v) => `deals/${v.deal.id}/`)];
+    const paths = ['', 'deals/', 'radar/', 'rosters/', 'corridor/', 'watchlist/', 'methodology/', 'corrections/', ...P.publishedRosters(ctx).map((r) => `rosters/${r.competition}/`), ...views.map((v) => `deals/${v.deal.id}/`)];
     writeFileSync(
       join(outDir, 'sitemap.xml'),
       `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${siteUrl}${p}</loc></url>`).join('\n')}\n</urlset>\n`,

@@ -18,7 +18,7 @@ import {
 import { addDays, formatDate } from '../lib/dates.ts';
 import { basisLabel, convert, describeConversion, formatAmount } from '../lib/currency.ts';
 import { PRECISION_LABEL, expiryWindow, RADAR_BANDS } from '../lib/expiry.ts';
-import { multiTeamBrands, rosterTable } from '../lib/rosters.ts';
+import { multiTeamBrands, rosterHasData, rosterTable } from '../lib/rosters.ts';
 import { correctionEntries } from '../lib/corrections.ts';
 import { BACKFILL_START } from '../lib/validate.ts';
 import { categoryLabel, dealName, producerNote, replacementGroups, type DealView } from '../lib/derive.ts';
@@ -319,6 +319,10 @@ const ROSTER_COLUMNS = [
   { id: 'sleeve', label: 'Sleeve' },
 ] as const;
 
+export function publishedRosters(ctx: Ctx) {
+  return ROSTER_LEAGUES.filter((r) => rosterHasData(ctx.ds, r.competition, r.season));
+}
+
 export function rostersIndexPage(ctx: Ctx): Raw {
   const comps = COMPETITIONS.filter((c) => ctx.views.some((v) => v.deal.competition === c.id && !v.deal.watchlist));
   const multi = comps
@@ -330,9 +334,9 @@ export function rostersIndexPage(ctx: Ctx): Raw {
   return html`
 <p class="kicker">Rosters</p>
 <h1>Every team’s sponsors</h1>
-<p class="dek">Shirt, kit and sleeve partners for every team in four leagues, plus the brands that back more than one team in the same league.</p>
+<p class="dek">Shirt, kit and sleeve partners for every team in each league we track in depth, plus the brands that back more than one team in the same league.</p>
 <ul class="card-list">
-${ROSTER_LEAGUES.map((r) => html`<li><a class="what" href="${href(`rosters/${r.competition}/`)}">${r.headline}</a></li>`)}
+${publishedRosters(ctx).map((r) => html`<li><a class="what" href="${href(`rosters/${r.competition}/`)}">${r.headline}</a> <span class="muted small">${competition(r.competition).country === 'IN' ? 'India' : 'UK'} · ${sportName(competition(r.competition).sport)}</span></li>`)}
 </ul>
 <section class="section">
   <h2>Brands on more than one team</h2>

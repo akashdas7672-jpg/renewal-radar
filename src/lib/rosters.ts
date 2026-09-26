@@ -78,3 +78,8 @@ export function multiTeamBrands(ds: Dataset, competition: string, season?: strin
     .map(([org, v]) => ({ org, teams: [...v.teams].sort(), deals: [...v.deals].sort() }))
     .sort((a, b) => b.teams.length - a.teams.length || a.org.localeCompare(b.org));
 }
+
+/** A roster is worth publishing once at least one team in it has a sponsor on record for the season. */
+export function rosterHasData(ds: Dataset, competition: string, season: string): boolean {
+  return rosterTable(ds, competition, season).some((r) => r.byType.length > 0);
+}
