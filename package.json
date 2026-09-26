@@ -22,7 +22,8 @@
     "leads": "tsx src/private/cli.ts",
     "weekly": "tsx scripts/weekly.ts",
     "screenshots": "tsx scripts/screenshots.ts",
-    "check": "npm run typecheck && npm test && npm run validate && npm run build"
+    "check": "npm run typecheck && npm test && npm run validate && npm run build",
+    "stats": "tsx scripts/stats.ts"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.128.0",

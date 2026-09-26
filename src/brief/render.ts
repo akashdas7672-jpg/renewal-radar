@@ -32,7 +32,7 @@ export function renderBrief(f: BriefFacts, o: RenderOpts): string {
   const lines: string[] = [];
   lines.push(`# Renewal Radar — week of ${weekLabel(f)}`);
   lines.push('');
-  lines.push(`**This week:** ${f.newRows.length} new records · ${f.rosterChanges.length} sponsor-list changes · ${f.expiring24} deals could end within 24 months · ${f.disputedCount} disputed figures.`);
+  lines.push(`**This week:** ${f.counts.week.newDeals} new deals · ${f.rosterChanges.length} sponsor-list changes · ${f.counts.expiring[24]} deals could end within 24 months · ${f.counts.disputed} disputed figures. ${f.counts.deals} deals tracked in all.`);
   lines.push('');
   lines.push('> [MY TAKE] — two or three sentences on what this week means. Delete this line if there’s no take.');
   lines.push('');
@@ -96,7 +96,7 @@ export function renderBrief(f: BriefFacts, o: RenderOpts): string {
 
 export function renderLinkedIn(f: BriefFacts, o: RenderOpts): string {
   const top = f.newRows.slice(0, 3);
-  const e12 = f.expiring.filter((b) => b.band <= 12).reduce((n, b) => n + b.rows.length, 0);
+  const e12 = f.counts.expiring[12];
   const lines = [
     `${f.expiring24} sponsorship and rights deals in Indian and UK cricket and football could end in the next 24 months. ${e12} of them within a year.`,
     '',

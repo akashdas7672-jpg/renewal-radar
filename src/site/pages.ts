@@ -26,6 +26,7 @@ import { expiryChart, replacementChart } from '../charts/data.ts';
 import { SOURCES } from '../collect/sources.ts';
 import { html, raw, type Raw } from './html.ts';
 import type { ChartCtx } from '../charts/data.ts';
+import { datasetCounts, isRunning } from '../lib/counts.ts';
 import { SITE, badges, confidenceChip, dealLink, href, mailtoCorrection } from './layout.ts';
 
 export interface Ctx extends ChartCtx {
@@ -71,14 +72,12 @@ function statusNote(d: Deal): string {
 
 export function homePage(ctx: Ctx): Raw {
   const { views, today } = ctx;
-  const live = views.filter((v) => !v.deal.watchlist);
-  const active = live.filter((v) => v.deal.status === 'active');
-  const expiring12 = active.filter((v) => v.radar && v.radar.band <= 12);
-  const women = live.filter((v) => v.women);
-  const disputed = live.filter((v) => v.confidence.tag === 'disputed');
-  const weekStart = addDays(today, -6);
+  const counts = datasetCounts(views, today);
+  const active = views.filter((v) => !v.deal.watchlist && v.deal.status === 'active');
+  const disputed = views.filter((v) => !v.deal.watchlist && v.confidence.tag === 'disputed');
+  const weekStart = counts.week.start;
   const changes = views
-    .flatMap((v) => v.deal.changelog.filter((e) => e.date >= weekStart).map((e) => ({ v, e })))
+    .flatMap((v) => v.deal.changelog.filter((e) => e.date >= weekStart && e.date <= today).map((e) => ({ v, e })))
     .sort((a, b) => b.e.date.localeCompare(a.e.date) || (b.v.deal.announced ?? '').localeCompare(a.v.deal.announced ?? ''));
   const created = changes.filter((c) => c.e.type === 'created' && !c.v.deal.watchlist);
   const other = changes.filter((c) => c.e.type !== 'created');
@@ -94,16 +93,16 @@ export function homePage(ctx: Ctx): Raw {
 <p class="dek">A verified record of sponsorship, rights and ownership deals in India and the UK. Every entry names its sources and says how sure we are. Undisclosed values stay undisclosed.</p>
 
 <div class="stats">
-  <div class="stat"><b>${live.length}</b><span>deals tracked</span></div>
-  <div class="stat"><b>${active.length}</b><span>active</span></div>
-  <div class="stat"><b>${expiring12.length}</b><span>could end within 12 months</span></div>
-  <div class="stat"><b>${women.length}</b><span>women’s deals</span></div>
-  <div class="stat"><b>${disputed.length}</b><span>disputed figures</span></div>
+  <div class="stat" data-count="deals"><b>${counts.deals}</b><span>deals tracked</span></div>
+  <div class="stat" data-count="active"><b>${counts.active}</b><span>active</span></div>
+  <div class="stat" data-count="expiring12"><b>${counts.expiring[12]}</b><span>could end within 12 months</span></div>
+  <div class="stat" data-count="women"><b>${counts.women}</b><span>women’s deals</span></div>
+  <div class="stat" data-count="disputed"><b>${counts.disputed}</b><span>disputed figures</span></div>
 </div>
 
 <section class="section">
   <h2>This week’s changes</h2>
-  ${created.length > 12 ? html`<p><strong>${created.length} deals added</strong> this week${created.length > 60 ? ' in the launch backfill' : ''}, plus watchlist changes listed on the <a href="${href('watchlist/')}">watchlist</a>. The ten most recently announced:</p>` : ''}
+  ${created.length > 12 ? html`<p><strong data-count="newDeals">${counts.week.newDeals} deals added</strong> this week${counts.week.newDeals > 60 ? ' in the launch backfill' : ''}${counts.week.watchlistChanged ? html`, plus ${counts.week.watchlistChanged} watchlist change${counts.week.watchlistChanged === 1 ? '' : 's'} (see the <a href="${href('watchlist/')}">watchlist</a>)` : ''}. The ten most recently announced:</p>` : ''}
   <ul class="card-list">
     ${(created.length > 12 ? newest : created).map(({ v }) => html`<li><span class="chip">New</span> <a class="what" href="${dealLink(v)}">${dealName(v)}</a> <span class="muted">· ${typeLabel(v.deal.dealType)} · ${v.valueText}${v.deal.announced ? ` · announced ${formatDate(v.deal.announced)}` : ''}</span></li>`)}
     ${other.slice(0, 12).map(({ v, e }) => html`<li><span class="chip ${e.type === 'correction' ? 'risk' : ''}">${e.type === 'correction' ? 'Corrected' : 'Updated'}</span> <a class="what" href="${dealLink(v)}">${dealName(v)}</a> <span class="muted">· ${e.note}</span></li>`)}
@@ -162,7 +161,9 @@ function options(pairs: Array<[string, string]>, all: string): Raw {
 }
 
 export function dealsPage(ctx: Ctx): Raw {
-  const views = [...ctx.views].sort((a, b) => (expiryWindow(a.deal.expiry)?.latest ?? '9999').localeCompare(expiryWindow(b.deal.expiry)?.latest ?? '9999'));
+  const counts = datasetCounts(ctx.views, ctx.today);
+  // Watchlist rows (other sports) live on their own page.
+  const views = ctx.views.filter((v) => !v.deal.watchlist).sort((a, b) => (expiryWindow(a.deal.expiry)?.latest ?? '9999').localeCompare(expiryWindow(b.deal.expiry)?.latest ?? '9999'));
   const present = <T extends string>(f: (v: DealView) => T) => [...new Set(views.map(f))];
   const comps = COMPETITIONS.filter((c) => present((v) => v.deal.competition).includes(c.id));
   const levels = [...new Set(views.map((v) => `${competition(v.deal.competition).level}`))].sort();
@@ -187,7 +188,8 @@ export function dealsPage(ctx: Ctx): Raw {
   <button type="reset">Clear</button>
   </div>
 </form>
-<p class="result-count" id="count" aria-live="polite">${views.length} deals</p>
+<p class="result-count" id="count" aria-live="polite" data-count="deals">${counts.deals} deals</p>
+<p class="small">Rights and hosting deals in other sports are on the <a href="${href('watchlist/')}">watchlist</a> (${counts.watchlist}).</p>
 <div class="table-wrap">
 <table class="data cards" id="deals">
 <thead><tr><th>Deal</th><th>Value</th><th>Ends</th><th>Confidence</th></tr></thead>
@@ -196,7 +198,7 @@ ${views.map((v) => {
   const c = competition(v.deal.competition);
   const search = [v.org?.name, ...(v.org?.aliases ?? []), propNames(v), ...v.properties.flatMap((p) => p.aliases), v.seller?.name, c.name, c.short, v.deal.title, typeLabel(v.deal.dealType)].join(' ').toLowerCase();
   return html`<tr data-country="${v.deal.country}" data-sport="${v.deal.sport}" data-competition="${v.deal.competition}${c.parent ? ` ${c.parent}` : ''}" data-level="${c.level}" data-gender="${v.deal.gender}" data-category="${v.category}" data-type="${v.deal.dealType}" data-confidence="${v.confidence.tag}" data-expiry="${expiryBucket(v)}" data-expiry-key="${expiryWindow(v.deal.expiry)?.latest ?? '9999-12-31'}" data-announced="${v.deal.announced ?? ''}" data-value="${v.annualGbp === null ? -1 : Math.round(v.annualGbp)}" data-sponsor="${(v.org?.name ?? '').toLowerCase()}" data-search="${search}">
-<td class="deal-name"><a href="${dealLink(v)}">${dealName(v)}</a><span class="sub">${typeLabel(v.deal.dealType)} · ${c.short} · ${countryName(v.deal.country)}${v.deal.watchlist ? ' · Watchlist' : ''}${v.deal.status !== 'active' ? ` · ${statusNote(v.deal)}` : ''}</span></td>
+<td class="deal-name"><a href="${dealLink(v)}">${dealName(v)}</a><span class="sub">${typeLabel(v.deal.dealType)} · ${c.short} · ${countryName(v.deal.country)}${v.deal.status !== 'active' ? ` · ${statusNote(v.deal)}` : ''}</span></td>
 <td data-label="Value">${v.valueText}</td>
 <td data-label="Ends" class="num">${v.expiryText}<br>${radarText(v)}</td>
 <td data-label="Confidence">${confidenceChip(v)}${badges(v)}</td>
@@ -276,14 +278,15 @@ ${d.notes ? html`<section class="section"><h2>Notes</h2><p>${d.notes}</p></secti
 // Renewal Radar
 
 export function radarPage(ctx: Ctx): Raw {
-  const active = ctx.views.filter((v) => !v.deal.watchlist && (v.deal.status === 'active' || v.deal.status === 'intent'));
+  const counts = datasetCounts(ctx.views, ctx.today);
+  const active = ctx.views.filter((v) => !v.deal.watchlist && isRunning(v));
   const chart = expiryChart(ctx);
   const bandLabel = { 6: 'Next 6 months', 12: '6 to 12 months', 24: '12 to 24 months' } as const;
-  const undisclosed = active.filter((v) => v.deal.expiry.precision === 'undisclosed').length;
-  const groupsFor = (band: number) => {
+  const undisclosed = counts.undisclosedExpiry;
+  const groupsFor = (band: 6 | 12 | 24) => {
     const inBand = active.filter((v) => v.radar?.band === band).sort((a, b) => (expiryWindow(a.deal.expiry)!.latest).localeCompare(expiryWindow(b.deal.expiry)!.latest));
     const keys = [...new Set(inBand.map((v) => `${v.deal.country}|${v.deal.sport}`))].sort();
-    return { count: inBand.length, groups: keys.map((k) => ({ k, items: inBand.filter((v) => `${v.deal.country}|${v.deal.sport}` === k) })) };
+    return { count: counts.bands[band], groups: keys.map((k) => ({ k, items: inBand.filter((v) => `${v.deal.country}|${v.deal.sport}` === k) })) };
   };
   return html`
 <p class="kicker">Renewal Radar</p>
@@ -294,7 +297,7 @@ export function radarPage(ctx: Ctx): Raw {
 <div class="bands">
 ${RADAR_BANDS.map((band) => {
   const g = groupsFor(band);
-  return html`<section class="band section"><h2>${bandLabel[band]} <span class="count">${g.count}</span></h2>
+  return html`<section class="band section"><h2>${bandLabel[band]} <span class="count" data-count="band${band}">${g.count}</span></h2>
   ${g.groups.map(({ k, items }) => {
     const [country, sport] = k.split('|') as [string, string];
     return html`<h3>${countryName(country)} · ${sportName(sport)}</h3><ul class="deal-list">${items.map((v) => html`<li><span><a href="${dealLink(v)}">${dealName(v)}</a> <span class="muted small">${typeLabel(v.deal.dealType)} · ${competition(v.deal.competition).short}</span></span><span class="when">${v.expiryText}<br>${radarText(v)}</span><span class="small">${v.valueText}</span></li>`)}</ul>`;

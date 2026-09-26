@@ -7,6 +7,7 @@ import type { Dataset } from '../lib/load.ts';
 import { buildViews, categoryLabel, dealName, figureText, replacementGroups, type DealView } from '../lib/derive.ts';
 import { addDays, formatDate } from '../lib/dates.ts';
 import { expiryPhrase, expiryWindow } from '../lib/expiry.ts';
+import { createdInWeek, datasetCounts, isRunning, type Counts } from '../lib/counts.ts';
 import { annualise, basisLabel, formatAmount } from '../lib/currency.ts';
 import { CONFIDENCE_TAGS, DEAL_TYPES, competition, label } from '../taxonomy.ts';
 
@@ -27,6 +28,8 @@ export interface RowFact {
 }
 
 export interface BriefFacts {
+  /** The shared counts (src/lib/counts.ts); the fields below restate them for the renderers. */
+  counts: Counts;
   weekStart: string;
   weekEnd: string;
   tracked: number;
@@ -72,11 +75,12 @@ function importance(v: DealView): number {
 
 export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
   const views = buildViews(ds, todayIso);
-  const weekStart = addDays(todayIso, -6);
+  const counts = datasetCounts(views, todayIso);
+  const weekStart = counts.week.start;
   const inWeek = (d: string) => d >= weekStart && d <= todayIso;
   const live = views.filter((v) => !v.deal.watchlist);
 
-  const created = live.filter((v) => v.deal.changelog.some((e) => e.type === 'created' && inWeek(e.date)));
+  const created = live.filter((v) => createdInWeek(v, weekStart, todayIso));
   const newRows = [...created]
     .sort((a, b) => importance(b) - importance(a) || (b.deal.announced ?? '').localeCompare(a.deal.announced ?? ''))
     .map(row);
@@ -96,7 +100,7 @@ export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
     }
   }
 
-  const active = live.filter((v) => v.deal.status === 'active' || v.deal.status === 'intent');
+  const active = live.filter(isRunning);
   const expiring = ([6, 12, 24] as const).map((band) => {
     const inBand = active
       .filter((v) => v.radar?.band === band)
@@ -137,19 +141,20 @@ export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
     .flatMap((v) => v.deal.changelog.filter((e) => inWeek(e.date)).map((e) => ({ ...row(v), note: e.note })));
 
   return {
+    counts,
     weekStart,
     weekEnd: todayIso,
-    tracked: live.length,
-    active: active.length,
+    tracked: counts.deals,
+    active: counts.running,
     newRows,
     rosterChanges,
     expiring,
-    expiring24: expiring.reduce((n, b) => n + b.rows.length, 0),
-    disputedCount: disputedViews.length,
+    expiring24: counts.expiring[24],
+    disputedCount: counts.disputed,
     disputed,
     watchlistChanges,
-    womenNew: created.filter((v) => v.women).length,
-    womenTracked: live.filter((v) => v.women).length,
+    womenNew: counts.week.newWomen,
+    womenTracked: counts.women,
     replacements: (() => {
       const groups = replacementGroups(views, ds);
       const counts = new Map<string, number>();
