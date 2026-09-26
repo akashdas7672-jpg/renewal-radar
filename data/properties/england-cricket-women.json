@@ -1,0 +1,14 @@
+{
+  "id": "england-cricket-women",
+  "name": "England (women’s cricket)",
+  "aliases": [
+    "England women"
+  ],
+  "formerNames": [],
+  "kind": "national-team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "women",
+  "owners": []
+}

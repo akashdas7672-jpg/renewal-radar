@@ -1,0 +1,15 @@
+{
+  "id": "india-cricket-men",
+  "name": "India (men’s cricket)",
+  "aliases": [
+    "Team India",
+    "India men"
+  ],
+  "formerNames": [],
+  "kind": "national-team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "men",
+  "owners": []
+}

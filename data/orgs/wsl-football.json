@@ -1,0 +1,13 @@
+{
+  "id": "wsl-football",
+  "name": "WSL Football",
+  "aliases": [
+    "Women’s Professional Leagues Ltd",
+    "WPLL",
+    "WSL Football Ltd"
+  ],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

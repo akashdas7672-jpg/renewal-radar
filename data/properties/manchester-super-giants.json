@@ -1,0 +1,17 @@
+{
+  "id": "manchester-super-giants",
+  "name": "Manchester Super Giants",
+  "aliases": [],
+  "formerNames": [
+    {
+      "name": "Manchester Originals",
+      "until": "2025"
+    }
+  ],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "owners": []
+}

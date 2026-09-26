@@ -1,0 +1,14 @@
+{
+  "id": "england-cricket-men",
+  "name": "England (men’s cricket)",
+  "aliases": [
+    "England men"
+  ],
+  "formerNames": [],
+  "kind": "national-team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "men",
+  "owners": []
+}

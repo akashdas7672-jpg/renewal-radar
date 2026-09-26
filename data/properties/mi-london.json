@@ -1,0 +1,17 @@
+{
+  "id": "mi-london",
+  "name": "MI London",
+  "aliases": [],
+  "formerNames": [
+    {
+      "name": "Oval Invincibles",
+      "until": "2025"
+    }
+  ],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "owners": []
+}

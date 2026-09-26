@@ -1,0 +1,12 @@
+{
+  "id": "tata-group",
+  "name": "Tata Group",
+  "aliases": [
+    "Tata Sons",
+    "Tata"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "conglomerate",
+  "risk": []
+}

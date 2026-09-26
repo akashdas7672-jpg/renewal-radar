@@ -1,0 +1,15 @@
+{
+  "id": "ipl",
+  "name": "Indian Premier League",
+  "aliases": [
+    "IPL",
+    "Tata IPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

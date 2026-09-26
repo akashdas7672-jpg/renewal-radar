@@ -1,0 +1,11 @@
+{
+  "id": "spfl",
+  "name": "Scottish Professional Football League",
+  "aliases": [
+    "SPFL"
+  ],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

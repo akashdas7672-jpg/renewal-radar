@@ -1,0 +1,14 @@
+{
+  "id": "premier-league",
+  "name": "Premier League",
+  "aliases": [
+    "EPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "owners": []
+}

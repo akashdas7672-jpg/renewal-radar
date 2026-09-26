@@ -1,0 +1,12 @@
+{
+  "id": "reliance-industries",
+  "name": "Reliance Industries",
+  "aliases": [
+    "Reliance",
+    "RIL"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "conglomerate",
+  "risk": []
+}

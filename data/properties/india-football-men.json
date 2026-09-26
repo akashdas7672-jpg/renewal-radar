@@ -1,0 +1,14 @@
+{
+  "id": "india-football-men",
+  "name": "India (men’s football)",
+  "aliases": [
+    "Blue Tigers"
+  ],
+  "formerNames": [],
+  "kind": "national-team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "aiff-india",
+  "gender": "men",
+  "owners": []
+}

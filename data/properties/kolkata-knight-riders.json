@@ -1,0 +1,14 @@
+{
+  "id": "kolkata-knight-riders",
+  "name": "Kolkata Knight Riders",
+  "aliases": [
+    "KKR"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

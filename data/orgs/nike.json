@@ -1,0 +1,11 @@
+{
+  "id": "nike",
+  "name": "Nike",
+  "aliases": [
+    "Nike Inc"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "apparel-sportswear",
+  "risk": []
+}

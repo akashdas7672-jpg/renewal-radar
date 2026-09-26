@@ -1,0 +1,14 @@
+{
+  "id": "rajasthan-royals",
+  "name": "Rajasthan Royals",
+  "aliases": [
+    "RR"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

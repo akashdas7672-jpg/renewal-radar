@@ -1,0 +1,15 @@
+{
+  "id": "national-league",
+  "name": "National League",
+  "aliases": [
+    "Enterprise National League",
+    "Vanarama National League"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "owners": []
+}

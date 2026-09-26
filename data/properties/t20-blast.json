@@ -1,0 +1,14 @@
+{
+  "id": "t20-blast",
+  "name": "T20 Blast",
+  "aliases": [
+    "Vitality Blast"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "t20-blast",
+  "gender": "both",
+  "owners": []
+}

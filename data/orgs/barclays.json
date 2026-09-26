@@ -1,0 +1,11 @@
+{
+  "id": "barclays",
+  "name": "Barclays",
+  "aliases": [
+    "Barclays Bank"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "banking-finance",
+  "risk": []
+}

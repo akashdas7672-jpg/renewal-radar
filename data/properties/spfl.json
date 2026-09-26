@@ -1,0 +1,15 @@
+{
+  "id": "spfl",
+  "name": "Scottish Professional Football League",
+  "aliases": [
+    "SPFL",
+    "William Hill SPFL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "owners": []
+}

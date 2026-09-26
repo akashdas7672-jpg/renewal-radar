@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "brand",
+        "company",
+        "governing-body",
+        "league-operator",
+        "club",
+        "franchise-group",
+        "investor",
+        "broadcaster",
+        "government",
+        "agency"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "parent": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "banking-finance",
+        "insurance",
+        "fintech-payments",
+        "investing-trading",
+        "crypto",
+        "betting",
+        "real-money-gaming",
+        "gaming",
+        "telecom",
+        "technology",
+        "consumer-electronics",
+        "automotive",
+        "airline-travel",
+        "hospitality",
+        "food-beverage",
+        "alcohol",
+        "fmcg",
+        "apparel-sportswear",
+        "retail-ecommerce",
+        "real-estate-construction",
+        "energy-utilities",
+        "industrial",
+        "healthcare",
+        "education",
+        "media-broadcast",
+        "streaming",
+        "government-tourism",
+        "investment-firm",
+        "sports-organisation",
+        "conglomerate",
+        "logistics",
+        "professional-services",
+        "other"
+      ]
+    },
+    "risk": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "betting",
+              "real-money-gaming",
+              "surrogate-betting",
+              "substitute-name"
+            ]
+          },
+          "restrictions": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "in-proga-2025",
+                "in-betting-ads",
+                "uk-pl-front-of-shirt",
+                "uk-gambling-act"
+              ]
+            }
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "linkedBrand": {
+            "type": "string"
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "kind",
+          "restrictions",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "kind",
+    "country",
+    "category"
+  ],
+  "additionalProperties": false
+}

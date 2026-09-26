@@ -1,0 +1,12 @@
+{
+  "id": "the-fa",
+  "name": "The Football Association",
+  "aliases": [
+    "The FA",
+    "FA"
+  ],
+  "kind": "governing-body",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

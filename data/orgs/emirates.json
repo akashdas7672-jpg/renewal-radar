@@ -1,0 +1,11 @@
+{
+  "id": "emirates",
+  "name": "Emirates",
+  "aliases": [
+    "Fly Emirates"
+  ],
+  "kind": "brand",
+  "country": "AE",
+  "category": "airline-travel",
+  "risk": []
+}

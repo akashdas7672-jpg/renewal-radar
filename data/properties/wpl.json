@@ -1,0 +1,15 @@
+{
+  "id": "wpl",
+  "name": "Women's Premier League",
+  "aliases": [
+    "WPL",
+    "Tata WPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "owners": []
+}

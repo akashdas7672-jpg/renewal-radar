@@ -1,0 +1,11 @@
+{
+  "id": "adidas",
+  "name": "adidas",
+  "aliases": [
+    "Adidas AG"
+  ],
+  "kind": "brand",
+  "country": "DE",
+  "category": "apparel-sportswear",
+  "risk": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jiostar",
+  "name": "JioStar",
+  "aliases": [
+    "Star India",
+    "JioHotstar",
+    "Viacom18"
+  ],
+  "kind": "broadcaster",
+  "country": "IN",
+  "category": "media-broadcast",
+  "risk": []
+}

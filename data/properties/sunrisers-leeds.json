@@ -1,0 +1,17 @@
+{
+  "id": "sunrisers-leeds",
+  "name": "Sunrisers Leeds",
+  "aliases": [],
+  "formerNames": [
+    {
+      "name": "Northern Superchargers",
+      "until": "2025"
+    }
+  ],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "owners": []
+}

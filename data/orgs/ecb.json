@@ -1,0 +1,11 @@
+{
+  "id": "ecb",
+  "name": "England and Wales Cricket Board",
+  "aliases": [
+    "ECB"
+  ],
+  "kind": "governing-body",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "spfl-premiership",
+  "name": "Scottish Premiership",
+  "aliases": [
+    "William Hill Premiership"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl-premiership",
+  "gender": "men",
+  "owners": []
+}

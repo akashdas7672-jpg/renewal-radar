@@ -1,0 +1,14 @@
+{
+  "id": "iwl",
+  "name": "Indian Women's League",
+  "aliases": [
+    "IWL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "football",
+  "competition": "iwl",
+  "gender": "women",
+  "owners": []
+}

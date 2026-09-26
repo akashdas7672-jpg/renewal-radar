@@ -1,0 +1,15 @@
+{
+  "id": "efl-cup",
+  "name": "EFL Cup",
+  "aliases": [
+    "Carabao Cup",
+    "League Cup"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "owners": []
+}

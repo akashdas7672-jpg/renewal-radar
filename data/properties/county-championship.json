@@ -1,0 +1,14 @@
+{
+  "id": "county-championship",
+  "name": "County Championship",
+  "aliases": [
+    "Rothesay County Championship"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county-championship",
+  "gender": "men",
+  "owners": []
+}

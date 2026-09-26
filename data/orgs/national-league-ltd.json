@@ -1,0 +1,11 @@
+{
+  "id": "national-league-ltd",
+  "name": "The National League",
+  "aliases": [
+    "National League"
+  ],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

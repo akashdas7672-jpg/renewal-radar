@@ -1,0 +1,12 @@
+{
+  "id": "fsdl",
+  "name": "Football Sports Development Ltd",
+  "aliases": [
+    "FSDL"
+  ],
+  "kind": "league-operator",
+  "country": "IN",
+  "parent": "reliance-industries",
+  "category": "sports-organisation",
+  "risk": []
+}

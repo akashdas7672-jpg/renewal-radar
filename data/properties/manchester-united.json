@@ -1,0 +1,12 @@
+{
+  "id": "manchester-united",
+  "name": "Manchester United",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "owners": []
+}

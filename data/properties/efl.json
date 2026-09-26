@@ -1,0 +1,15 @@
+{
+  "id": "efl",
+  "name": "English Football League",
+  "aliases": [
+    "EFL",
+    "Sky Bet EFL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "owners": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "isl",
+  "name": "Indian Super League",
+  "aliases": [
+    "ISL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "owners": []
+}

@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "formerNames": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "until": {
+            "type": "string",
+            "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+          }
+        },
+        "required": [
+          "name",
+          "until"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "team",
+        "national-team",
+        "competition",
+        "event",
+        "venue",
+        "governing-body"
+      ]
+    },
+    "country": {
+      "type": "string",
+      "enum": [
+        "IN",
+        "UK"
+      ]
+    },
+    "sport": {
+      "type": "string",
+      "enum": [
+        "cricket",
+        "football",
+        "motorsport",
+        "wrestling",
+        "tennis",
+        "golf",
+        "hockey",
+        "cycling",
+        "athletics",
+        "multi-sport"
+      ]
+    },
+    "competition": {
+      "type": "string",
+      "enum": [
+        "premier-league",
+        "efl",
+        "efl-championship",
+        "efl-league-one",
+        "efl-league-two",
+        "national-league",
+        "wsl",
+        "wsl2",
+        "spfl",
+        "spfl-premiership",
+        "ecb-england",
+        "the-hundred",
+        "county",
+        "county-championship",
+        "t20-blast",
+        "one-day-cup",
+        "bcci-india",
+        "ipl",
+        "wpl",
+        "state-t20",
+        "tnpl",
+        "maharaja-trophy",
+        "up-t20",
+        "delhi-premier-league",
+        "maharashtra-premier-league",
+        "bengal-pro-t20",
+        "kerala-cricket-league",
+        "t20-mumbai",
+        "andhra-premier-league",
+        "mp-league",
+        "saurashtra-pro-t20",
+        "aiff-india",
+        "isl",
+        "i-league",
+        "iwl",
+        "formula-1",
+        "formula-1-in",
+        "motogp-in",
+        "wwe-uk",
+        "wwe-in",
+        "tennis-uk",
+        "golf-uk",
+        "hockey-in",
+        "cycling-uk",
+        "athletics-in",
+        "multi-sport-in",
+        "multi-sport-uk"
+      ]
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "men",
+        "women",
+        "both"
+      ]
+    },
+    "owners": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "parentProperty": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "kind",
+    "country",
+    "sport",
+    "competition",
+    "gender"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "premier-league",
+  "name": "The Football Association Premier League Ltd",
+  "aliases": [
+    "Premier League",
+    "EPL"
+  ],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

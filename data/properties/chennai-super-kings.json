@@ -1,0 +1,14 @@
+{
+  "id": "chennai-super-kings",
+  "name": "Chennai Super Kings",
+  "aliases": [
+    "CSK"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

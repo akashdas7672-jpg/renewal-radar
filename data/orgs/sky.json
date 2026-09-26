@@ -1,0 +1,12 @@
+{
+  "id": "sky",
+  "name": "Sky",
+  "aliases": [
+    "Sky UK",
+    "Sky Sports"
+  ],
+  "kind": "broadcaster",
+  "country": "UK",
+  "category": "media-broadcast",
+  "risk": []
+}

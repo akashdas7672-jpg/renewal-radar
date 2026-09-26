@@ -1,0 +1,12 @@
+{
+  "id": "efl",
+  "name": "English Football League",
+  "aliases": [
+    "EFL",
+    "The Football League"
+  ],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

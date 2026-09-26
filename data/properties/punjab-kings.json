@@ -1,0 +1,15 @@
+{
+  "id": "punjab-kings",
+  "name": "Punjab Kings",
+  "aliases": [
+    "PBKS",
+    "Kings XI Punjab"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

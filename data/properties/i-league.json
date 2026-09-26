@@ -1,0 +1,12 @@
+{
+  "id": "i-league",
+  "name": "I-League",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": []
+}

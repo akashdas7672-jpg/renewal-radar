@@ -1,0 +1,14 @@
+{
+  "id": "gujarat-titans",
+  "name": "Gujarat Titans",
+  "aliases": [
+    "GT"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "owners": []
+}

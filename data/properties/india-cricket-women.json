@@ -1,0 +1,14 @@
+{
+  "id": "india-cricket-women",
+  "name": "India (women’s cricket)",
+  "aliases": [
+    "India women"
+  ],
+  "formerNames": [],
+  "kind": "national-team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "women",
+  "owners": []
+}
