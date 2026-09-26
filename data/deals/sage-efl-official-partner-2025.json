@@ -1,0 +1,61 @@
+{
+  "id": "sage-efl-official-partner-2025",
+  "title": "Sage named Official Accounting Software Partner of the EFL",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sage",
+  "properties": [
+    "efl"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2025-07-29",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Described as a new long-term partnership; term not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sponsorship.org/sage-becomes-official-accounting-software-partner-of-the-efl-spotlighting-small-businesses-behind-footballs-matchday-experience/",
+      "outlet": "European Sponsorship Association (Sage release)",
+      "headline": "Sage becomes Official Accounting Software Partner of the EFL spotlighting small businesses behind football's matchday experience",
+      "date": "2025-07-29",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Official Accounting Software Partner deal with a fan campaign spotlighting small businesses at EFL clubs. No fee or term disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Sage release (ESA repost) and EFL partners listing. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

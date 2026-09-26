@@ -1,0 +1,49 @@
+{
+  "id": "fortune-gujarat-giants-back-of-shirt",
+  "title": "Fortune is Gujarat Giants' \"powered by\" back-of-shirt partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "fortune",
+  "properties": [
+    "gujarat-giants"
+  ],
+  "seller": "adani-sportsline",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "back-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/wpl-2026-sponsors-watch-gujarat-giants/",
+      "outlet": "SportsMint Media",
+      "headline": "WPL 2026 Sponsors Watch: Gujarat Giants",
+      "date": "2026-01-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Featured on the back of the jersey in 2026. Start date and term not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint WPL 2026 roster."
+    }
+  ]
+}

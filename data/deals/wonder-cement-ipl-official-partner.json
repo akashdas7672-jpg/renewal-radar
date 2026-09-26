@@ -1,0 +1,49 @@
+{
+  "id": "wonder-cement-ipl-official-partner",
+  "title": "Wonder Cement is the IPL umpire partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "wonder-cement",
+  "properties": [
+    "ipl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.iplt20.com/our-sponsors",
+      "outlet": "IPLT20.com",
+      "headline": "Our Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as Umpire Partner on the IPLT20.com sponsors page; start date and term not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: IPLT20.com sponsors page only."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "betano",
+  "name": "Betano",
+  "aliases": [
+    "Kaizen Gaming"
+  ],
+  "kind": "brand",
+  "country": "GR",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand of Kaizen Gaming; moved from Aston Villa's shirt front to the sleeve for 2026/27 because of the Premier League front-of-shirt ban.",
+      "sourceUrl": "https://www.footyheadlines.com/1328198634/aston-villa-announce-record-betano-sleeve-sponsorship.html"
+    }
+  ]
+}

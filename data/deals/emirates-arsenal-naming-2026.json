@@ -1,0 +1,62 @@
+{
+  "id": "emirates-arsenal-naming-2026",
+  "title": "Emirates renews Emirates Stadium naming rights to 2033",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "emirates",
+  "properties": [
+    "emirates-stadium",
+    "arsenal"
+  ],
+  "seller": "arsenal-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "naming",
+  "announced": "2026-08-06",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2033"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.arsenal.com/news/arsenal-and-emirates-renew-landmark-partnership-aNgdG4z8FpG8",
+      "outlet": "Arsenal FC",
+      "headline": "Arsenal and Emirates renew landmark partnership",
+      "date": "2026-08-06",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/sponsorship-marketing/arsenal-emirates-stadium-renewal-70-million-shirt-august-2026/",
+      "outlet": "SportsPro",
+      "headline": "Arsenal's 'UK£70m' extension with Emirates continues England's most enduring stadium naming rights partnership",
+      "date": "2026-08-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Emirates stays front-of-shirt, training kit and stadium naming rights partner through to 2033. SportsPro's reported value (up to UK£70m a season) covers the whole bundle, so no figure is attached to the naming rights alone.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Arsenal release and SportsPro."
+    }
+  ]
+}

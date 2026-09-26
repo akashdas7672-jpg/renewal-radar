@@ -1,0 +1,62 @@
+{
+  "id": "premier-sports-scottish-league-cup-title-2025",
+  "title": "Premier Sports extends Scottish League Cup title sponsorship and broadcast deal to 2031",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "premier-sports",
+  "properties": [
+    "scottish-league-cup"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2025-07-09",
+  "termStart": null,
+  "expiry": {
+    "precision": "season",
+    "value": "2030/31",
+    "note": "'Until summer 2031' per the SPFL."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spfl.co.uk/news/premier-sports-cup-extension",
+      "outlet": "SPFL",
+      "headline": "Premier Sports Cup Extension",
+      "date": "2025-07-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://news.stv.tv/sport/premier-sports-seal-deal-to-extend-league-cup-sponsorship-until-2031",
+      "outlet": "STV News",
+      "headline": "Premier Sports seal deal to extend League Cup sponsorship until 2031",
+      "date": "2025-07-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Four-year extension covering both broadcast rights and title sponsorship of the League Cup; Premier Sports also gained KDM Evolution Trophy matches. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SPFL release and STV report."
+    }
+  ]
+}

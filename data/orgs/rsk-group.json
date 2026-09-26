@@ -1,0 +1,11 @@
+{
+  "id": "rsk-group",
+  "name": "RSK Group",
+  "aliases": [
+    "RSK"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "professional-services",
+  "risk": []
+}

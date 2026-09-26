@@ -1,0 +1,11 @@
+{
+  "id": "dorna-sports",
+  "name": "Dorna Sports",
+  "aliases": ["MotoGP Sports Entertainment Group"],
+  "kind": "league-operator",
+  "country": "ES",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://www.motogp.com/",
+  "notes": "Commercial rights holder of the MotoGP World Championship."
+}

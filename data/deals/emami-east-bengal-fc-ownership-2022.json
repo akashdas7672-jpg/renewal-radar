@@ -1,0 +1,49 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "emami-east-bengal-fc-ownership-2022",
+  "title": "Emami exits East Bengal FC, returning its 77% stake to East Bengal Club",
+  "status": "terminated",
+  "origin": "news",
+  "counterparty": "emami",
+  "properties": [
+    "east-bengal-fc"
+  ],
+  "seller": "east-bengal-club",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": null,
+  "termStart": "2022",
+  "endedOn": "2026-08-25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity investment with no fixed term."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thebridge.in/sports-market/emami-exit-east-bengal-fc-investor-57369",
+      "outlet": "The Bridge (PTI)",
+      "headline": "Emami Group exits East Bengal FC as investor",
+      "date": "2026-08-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Emami, which took a 77% stake under a 2022 investment agreement, transferred all its shares and voting rights to East Bengal Club; per its statement it stays on as a sponsor. No consideration was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: PTI report quoting an Emami Group statement."
+    }
+  ]
+}

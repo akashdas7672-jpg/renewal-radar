@@ -1,0 +1,10 @@
+{
+  "id": "netflix",
+  "name": "Netflix",
+  "aliases": ["Netflix, Inc."],
+  "kind": "broadcaster",
+  "country": "US",
+  "category": "streaming",
+  "risk": [],
+  "website": "https://about.netflix.com/"
+}

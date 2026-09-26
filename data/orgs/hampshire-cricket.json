@@ -1,0 +1,14 @@
+{
+  "id": "hampshire-cricket",
+  "name": "Hampshire Cricket",
+  "aliases": [
+    "Hampshire",
+    "Hampshire County Cricket Club"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "parent": "gmr-group",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "GMR Group are majority owners of Hampshire Cricket and the Utilita Bowl."
+}

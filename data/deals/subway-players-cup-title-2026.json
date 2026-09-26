@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "subway-players-cup-title-2026",
+  "title": "Subway renews League Cup title deal as it becomes the Subway Players Cup",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "subway",
+  "properties": [
+    "players-cup"
+  ],
+  "dealType": "title",
+  "announced": "2026-07-28",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wslfootball.com/news/subway-league-cup-becomes-the-players-cup",
+      "outlet": "WSL Football",
+      "headline": "Subway League Cup becomes the Players Cup",
+      "date": "2026-07-28",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/subway-extends-wsl-football-partnership-as-league-cup-rebrands-to-players-cup/",
+      "outlet": "SportsMint Media",
+      "headline": "Subway extends WSL Football partnership as League Cup rebrands to Players Cup",
+      "date": "2026-07-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "New multi-year deal as the Subway Women's League Cup becomes The Subway Players Cup, a single-table competition for WSL and WSL 2 clubs. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: WSL Football release plus SportsMint Media."
+    }
+  ]
+}

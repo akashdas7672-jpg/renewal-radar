@@ -1,0 +1,88 @@
+{
+  "id": "castore-england-cricket-kit-2022",
+  "title": "Castore is England cricket’s official kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "castore",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": "2021-09-13",
+  "termStart": "2022-04",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Long-term partnership; SportsPro reports a ten-year arrangement"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£25 million (US$32.7 million) over ten years",
+      "amount": 25000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 10,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/2248054",
+      "outlet": "ECB",
+      "headline": "Castore confirmed as Official Kit Supplier to England Cricket",
+      "date": "2021-09-13",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4540578/ecb-partner-castore-donates-150000-of-kit-to-support-womens-and-girls-cricket",
+      "outlet": "ECB",
+      "headline": "ECB partner Castore donates £150,000 of kit to support women’s and girls’ cricket",
+      "date": "2026-07-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/analysis/stadiums-and-venues/ashes-2025-26-england-australia-broadcasters-sponsors-business-cricket-ecb/",
+      "outlet": "SportsPro",
+      "headline": "The Ashes: Breaking down the business of cricket’s oldest rivalry",
+      "date": "2025-11-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Castore has supplied all England men’s, women’s, disability and pathway kit since April 2022, replacing New Balance. The ECB still describes it as its official kit supplier in July 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from ECB releases (2021, 2026); value from SportsPro."
+    }
+  ]
+}

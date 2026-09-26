@@ -1,0 +1,101 @@
+{
+  "id": "openai-india-cricket-men-associate-2026",
+  "title": "ChatGPT (OpenAI) named associate partner for India home cricket to March 2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "openai",
+  "properties": [
+    "india-cricket-men",
+    "india-cricket-women"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "both",
+  "dealType": "associate",
+  "announced": "2026-09-08",
+  "termStart": "2026-09",
+  "expiry": {
+    "precision": "month",
+    "value": "2028-03"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "Rs 1.2 crore per match",
+      "amount": 12000000,
+      "currency": "INR",
+      "basis": "per-match",
+      "matches": 35,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Sportscape Magazine (reported bid)",
+      "sourceIds": [
+        "s3",
+        "s2"
+      ],
+      "note": "Indian Television reports the same Rs 1.2 crore per match for a 35-match package."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bcci.tv/news/article/bcci-announces-campa-sbi-life-and-chatgpt-as-associate-partners-for-india-home-cricket",
+      "outlet": "BCCI",
+      "headline": "BCCI announces Campa, SBI Life and ChatGPT as Associate Partners for India Home Cricket",
+      "date": "2026-09-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://indiantelevision.com/mam/bcci-names-campa-cola-sbi-life-and-chatgpt-as-associate-partners/",
+      "outlet": "Indian Television",
+      "headline": "BCCI names Campa Cola SBI Life and ChatGPT as associate partners",
+      "date": "2026-09-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportscapemagazine.com/blog/bcci-names-campa-cola-chatgpt-and-sbi-life-associate-partners-for-35-matches",
+      "outlet": "Sportscape Magazine",
+      "headline": "BCCI Names Campa Cola, ChatGPT and SBI Life Associate Partners for 35 Matches",
+      "date": "2026-09-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.crictracker.com/cricket-news/bcci-announces-associate-partners-for-india-home-cricket-8297/",
+      "outlet": "CricTracker",
+      "headline": "BCCI announces Associate Partners for India Home Cricket",
+      "date": "2026-09-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "ChatGPT is one of three associate partners, alongside Campa and SBI Life, for two home seasons from the September 2026 West Indies series to March 2028; the BCCI puts the three deals' combined value at over ₹130 crore, 44% up on the previous cycle. The release covers 'India Home Cricket' without separating men's and women's matches.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: BCCI release; per-match bid from Sportscape Magazine and Indian Television."
+    }
+  ]
+}

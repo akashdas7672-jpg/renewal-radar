@@ -1,0 +1,61 @@
+{
+  "id": "joma-brentford-kit-2025",
+  "title": "Joma becomes Brentford's kit partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "joma",
+  "properties": [
+    "brentford"
+  ],
+  "seller": "brentford-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2025-05-21",
+  "termStart": "2025-07",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brentfordfc.com/en/news/club-news-brentford-announce-joma-as-new-official-kit-partner",
+      "outlet": "Brentford FC",
+      "headline": "Brentford announce Joma as new official kit partner",
+      "date": "2025-05-21",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year deal from July 2025 covering men's, B, academy and women's teams; terms undisclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Brentford release; 2026/27 supplier confirmed by GiveMeSport."
+    }
+  ]
+}

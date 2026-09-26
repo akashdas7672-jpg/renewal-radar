@@ -1,0 +1,62 @@
+{
+  "id": "kp-snacks-england-cricket-sleeve",
+  "title": "KP Snacks’ Tyrrells brand is a sleeve sponsor on England cricket shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "kp-snacks",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "sleeve",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/analysis/stadiums-and-venues/ashes-2025-26-england-australia-broadcasters-sponsors-business-cricket-ecb/",
+      "outlet": "SportsPro",
+      "headline": "The Ashes: Breaking down the business of cricket’s oldest rivalry",
+      "date": "2025-11-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/",
+      "outlet": "ECB",
+      "headline": "ECB (official site partner listing)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SportsPro lists KP-owned Tyrrells, with IG, as sleeve sponsors on England shirts for 2025/26; KP Snacks is also listed among the ECB’s official partners in 2026. The ECB listing is undated, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from SportsPro and the ECB site partner listing."
+    }
+  ]
+}

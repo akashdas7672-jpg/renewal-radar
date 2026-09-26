@@ -1,0 +1,71 @@
+{
+  "id": "noon-newcastle-united-sleeve-2022",
+  "title": "noon is Newcastle United's sleeve partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "noon",
+  "properties": [
+    "newcastle-united"
+  ],
+  "seller": "newcastle-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2022-06-27",
+  "termStart": "2022/23",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.newcastleunited.com/en/news/noon.com-becomes-newcastle-uniteds-official-sleeve-partner",
+      "outlet": "Newcastle United",
+      "headline": "noon.com becomes Newcastle United's official sleeve partner",
+      "date": "2022-06-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.newcastleunited.com/en/partners",
+      "outlet": "Newcastle United",
+      "headline": "Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Sleeve partner since 2022/23 and now listed as a primary partner; renewal terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): 2022 club release, club partners page and Score and Change."
+    }
+  ]
+}

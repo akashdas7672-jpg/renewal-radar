@@ -1,0 +1,15 @@
+{
+  "id": "liverpool-women",
+  "name": "Liverpool Women",
+  "aliases": [
+    "Liverpool FC Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "liverpool"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "bj88-bournemouth-front-of-shirt-2024",
+  "title": "BJ88 front-of-shirt sponsorship of Bournemouth (2024/25–2025/26)",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "bj88",
+  "properties": [
+    "bournemouth"
+  ],
+  "seller": "bournemouth-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.gambleboost.com/casino-news/premier-league-clubs-with-gambling-sponsors-in-2025-26/",
+      "outlet": "GambleBoost",
+      "headline": "Premier League Clubs with Gambling Sponsors in 2025/26",
+      "date": "2025-08-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.footyheadlines.com/2025/12/gambling-sponsor-ban-bournemouth.html",
+      "outlet": "Footy Headlines",
+      "headline": "Gambling Sponsor Ban: Bournemouth Announces New Main Shirt Sponsor",
+      "date": "2025-12-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Online casino brand on Bournemouth's shirt front for 2024/25 and 2025/26; the club ended the association ahead of the ban.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hollywoodbets",
+  "name": "Hollywoodbets",
+  "aliases": [
+    "Hollywood Bets"
+  ],
+  "kind": "brand",
+  "country": "ZA",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand; left Brentford's shirt front after 2025/26 and stayed on as the club's official betting partner.",
+      "sourceUrl": "https://www.brentfordfc.com/en/news/article/club-news-brentford-fc-partnership-extension-hollywoodbets-official-betting-partner"
+    }
+  ]
+}

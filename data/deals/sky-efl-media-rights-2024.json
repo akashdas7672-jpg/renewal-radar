@@ -1,0 +1,69 @@
+{
+  "id": "sky-efl-media-rights-2024",
+  "title": "Sky Sports' five-year EFL domestic broadcast deal (2024/25 to 2028/29)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sky",
+  "properties": [
+    "efl",
+    "efl-championship",
+    "efl-league-one",
+    "efl-league-two",
+    "efl-cup",
+    "efl-trophy"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2023-05-05",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£935m",
+      "amount": 935000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "mixed",
+      "producedBy": "party",
+      "producer": "EFL and Sky (joint announcement)",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Made up of £895m in guaranteed payments and £40m in marketing benefits."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.skygroup.sky/article/efl-announces-landmark-broadcasting-deal-with-sky-sports",
+      "outlet": "Sky Group",
+      "headline": "EFL announces landmark broadcasting deal with Sky Sports",
+      "date": "2023-05-05",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Exclusive UK rights to 1,059 EFL matches a season across league, play-offs, Carabao Cup and EFL Trophy.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Sky Group release."
+    }
+  ]
+}

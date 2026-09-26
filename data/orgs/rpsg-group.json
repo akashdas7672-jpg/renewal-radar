@@ -1,0 +1,13 @@
+{
+  "id": "rpsg-group",
+  "name": "RP-Sanjiv Goenka Group",
+  "aliases": [
+    "RPSG Group",
+    "RPSG"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "conglomerate",
+  "risk": [],
+  "notes": "Indian conglomerate; owns Lucknow Super Giants (IPL) and holds 70% of Manchester Super Giants (The Hundred)."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "microsoft",
+  "name": "Microsoft",
+  "aliases": [
+    "Microsoft Surface"
+  ],
+  "kind": "company",
+  "country": "US",
+  "category": "technology",
+  "risk": []
+}

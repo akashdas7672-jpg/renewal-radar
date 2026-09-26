@@ -1,0 +1,62 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "nike-london-city-lionesses-kit",
+  "title": "Nike kit deal with London City Lionesses extended four years from 2027/28",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "nike",
+  "properties": [
+    "london-city-lionesses"
+  ],
+  "seller": "london-city-lionesses-fc",
+  "dealType": "kit",
+  "announced": "2026-09-03",
+  "termStart": null,
+  "expiry": {
+    "precision": "season",
+    "value": "2030/31",
+    "note": "Four-year extension beginning with the 2027/28 season."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.londoncitylionesses.com/post/london-city-lionesses-and-nike-announce-landmark-multi-year-deal",
+      "outlet": "London City Lionesses",
+      "headline": "London City Lionesses and Nike announce landmark multi-year deal",
+      "date": "2026-09-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.londoncitylionesses.com/post/london-city-unveil-away-kit-for-2026-27-season",
+      "outlet": "London City Lionesses",
+      "headline": "London City unveil Away Kit for 2026/27 season",
+      "date": "2026-09-18",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Nike already supplies the kit (the 2026/27 away kit is Nike); alongside the shirt deal the club agreed a four-year extension of the technical partnership from 2027/28.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: London City Lionesses releases."
+    }
+  ]
+}

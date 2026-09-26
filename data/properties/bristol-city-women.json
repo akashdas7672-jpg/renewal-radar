@@ -1,0 +1,13 @@
+{
+  "id": "bristol-city-women",
+  "name": "Bristol City Women",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl2",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "bristol-city"
+}

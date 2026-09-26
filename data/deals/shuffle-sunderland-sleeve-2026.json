@@ -1,0 +1,60 @@
+{
+  "id": "shuffle-sunderland-sleeve-2026",
+  "title": "Shuffle becomes Sunderland's sleeve sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "shuffle",
+  "properties": [
+    "sunderland"
+  ],
+  "seller": "sunderland-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2026-09-11",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.safc.com/news/2026/september/11/sunderland-afc-and-shuffle-join-forces-in-new-global-sleeve-partnership/",
+      "outlet": "Sunderland AFC",
+      "headline": "Sunderland AFC and Shuffle join forces in new global sleeve partnership",
+      "date": "2026-09-11",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "New gambling sleeve sponsor for 2026/27. The club page could not be read in full; headline and date are taken from its URL.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club page (URL only) and Score and Change listing."
+    }
+  ]
+}

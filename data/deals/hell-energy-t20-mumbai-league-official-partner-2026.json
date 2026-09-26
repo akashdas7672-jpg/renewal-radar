@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "hell-energy-t20-mumbai-league-official-partner-2026",
+  "title": "HELL Energy named official energy drink partner of the T20 Mumbai League",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "hell-energy",
+  "properties": [
+    "t20-mumbai-league"
+  ],
+  "seller": "mumbai-cricket-association",
+  "competition": "t20-mumbai",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-06-02",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "season 4 (2026) named; no term stated"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportzpower.com/t20-mumbai-league-onboards-hell-as-energy-drink-partner/",
+      "outlet": "SportzPower",
+      "headline": "T20 Mumbai League onboards HELL as energy drink partner",
+      "date": "2026-06-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/hell-energy-expands-indian-sports-portfolio-with-t20-mumbai-league-deal/",
+      "outlet": "SportsMint Media",
+      "headline": "HELL Energy expands Indian sports portfolio with T20 Mumbai League deal",
+      "date": "2026-06-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "notes": "Official energy drink partner for season 4 (2026), including the women’s league. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportzPower, SportsMint)."
+    }
+  ]
+}

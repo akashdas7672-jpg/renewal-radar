@@ -1,0 +1,15 @@
+{
+  "id": "west-ham-united-women",
+  "name": "West Ham United Women",
+  "aliases": [
+    "West Ham Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "west-ham-united"
+}

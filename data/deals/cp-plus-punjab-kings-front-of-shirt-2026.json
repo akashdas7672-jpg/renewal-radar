@@ -1,0 +1,82 @@
+{
+  "id": "cp-plus-punjab-kings-front-of-shirt-2026",
+  "title": "CP PLUS becomes Punjab Kings' title sponsor for IPL 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "cp-plus",
+  "properties": [
+    "punjab-kings"
+  ],
+  "seller": "kph-dream-cricket",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-03-05",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://cpplusworld.com/news/245",
+      "outlet": "CP PLUS",
+      "headline": "Punjab Kings announce CP PLUS as new Title Sponsor for IPL 2026",
+      "date": "2026-03-05",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-punjab-kings/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Punjab Kings",
+      "date": "2026-05-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.sportbusiness.com/news/punjab-kings-replaces-dream11-with-cp-plus/",
+      "outlet": "SportBusiness",
+      "headline": "Punjab Kings replaces Dream11 with CP Plus",
+      "date": "2026-09-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": true,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Title sponsor for IPL 2026; SportBusiness headlined it as replacing Dream11 (paywalled, publication date not seen, access date used). Term and value not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: CP PLUS release, SportsMint and Outlook India rosters, SportBusiness headline."
+    }
+  ]
+}

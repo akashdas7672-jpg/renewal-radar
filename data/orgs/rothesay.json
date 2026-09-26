@@ -1,0 +1,12 @@
+{
+  "id": "rothesay",
+  "name": "Rothesay",
+  "aliases": [
+    "Rothesay Life"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "insurance",
+  "risk": [],
+  "notes": "UK pensions insurer."
+}

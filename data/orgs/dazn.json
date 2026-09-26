@@ -1,0 +1,11 @@
+{
+  "id": "dazn",
+  "name": "DAZN",
+  "aliases": [
+    "DAZN Group"
+  ],
+  "kind": "broadcaster",
+  "country": "UK",
+  "category": "streaming",
+  "risk": []
+}

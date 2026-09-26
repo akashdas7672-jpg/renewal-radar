@@ -1,0 +1,11 @@
+{
+  "id": "chelsea-fc",
+  "name": "Chelsea Football Club",
+  "aliases": [
+    "Chelsea FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

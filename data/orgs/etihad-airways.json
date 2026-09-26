@@ -1,0 +1,11 @@
+{
+  "id": "etihad-airways",
+  "name": "Etihad Airways",
+  "aliases": [
+    "Etihad"
+  ],
+  "kind": "brand",
+  "country": "AE",
+  "category": "airline-travel",
+  "risk": []
+}

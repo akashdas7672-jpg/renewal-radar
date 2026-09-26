@@ -1,0 +1,15 @@
+{
+  "id": "brighton-women",
+  "name": "Brighton & Hove Albion Women",
+  "aliases": [
+    "Brighton Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "brighton"
+}

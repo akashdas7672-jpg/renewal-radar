@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "microsoft-manchester-united-women-back-of-shirt-2026",
+  "title": "Microsoft Surface on the back of Manchester United Women's shirts for 2026/27",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "microsoft",
+  "properties": [
+    "manchester-united-women"
+  ],
+  "seller": "manchester-united-fc",
+  "dealType": "back-of-shirt",
+  "announced": "2026-07-17",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.yardbarker.com/soccer/articles/manchester_united_officially_announce_new_shirt_sponsor_for_202627_season/s1_17737_44072614",
+      "outlet": "Yardbarker",
+      "headline": "Manchester United officially announce new shirt sponsor for 2026/27 season",
+      "date": "2026-07-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Surface branding, tied to the Snapdragon partnership, appears on the women's shirts throughout the season but only in domestic cups for the men. A Qualcomm post on the tie-up was seen but its text did not load.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Yardbarker report."
+    }
+  ]
+}

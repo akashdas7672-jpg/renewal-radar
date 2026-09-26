@@ -1,0 +1,123 @@
+{
+  "id": "washington-freedom-welsh-fire-ownership-2025",
+  "title": "Washington Freedom owner Sanjay Govil takes 50% of Welsh Fire",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "washington-freedom",
+  "properties": [
+    "welsh-fire"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-07-30",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£40 million",
+      "amount": 40000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Wisden",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "stake price",
+      "note": "Wisden gave the stake as 49 percent; the ECB confirmed 50%."
+    },
+    {
+      "id": "f2",
+      "stated": "100% valuation of £67.5 million",
+      "amount": 67500000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPNcricinfo",
+      "sourceIds": [
+        "s5"
+      ],
+      "component": "100% valuation",
+      "note": "Valuation of the whole team, not the price of the stake."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.wisden.com/cricket-news/the-hundred-auction-who-has-bought-which-team",
+      "outlet": "Wisden",
+      "headline": "The Hundred auction: Who has bought which team?",
+      "date": "2025-02-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.espn.ph/cricket/story/_/id/43807080/gmr-agree-deal-southern-brave-conclude-hundred-sell-off",
+      "outlet": "ESPNcricinfo",
+      "headline": "GMR agree deal for Southern Brave to conclude Hundred sell-off",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Govil’s Washington Freedom bought the ECB’s 49% plus 1% from Glamorgan, which keeps 50%; completed 30 Jul 2025. Wisden’s £40m stake price implies a higher value than ESPNcricinfo’s £67.5m valuation.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from ECB releases and the ESPNcricinfo explainer; figures from Wisden and ESPNcricinfo."
+    }
+  ]
+}

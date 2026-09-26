@@ -1,0 +1,101 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "Rs 106.88 crore",
+      "amount": 1068800000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 6,
+      "form": "cash",
+      "producedBy": "party",
+      "producer": "Mumbai Cricket Association (as reported by SportzPower and SportsMint)",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "Rs 12.21 crore",
+      "amount": 122100000,
+      "currency": "INR",
+      "basis": "per-season",
+      "component": "first season",
+      "form": "cash",
+      "producedBy": "party",
+      "producer": "Mumbai Cricket Association (as reported by SportzPower)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "aspect-sports-navi-mumbai-t20-mumbai-ownership-2026",
+  "title": "Aspect Sports wins the T20 Mumbai League’s ninth franchise, Navi Mumbai",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "aspect-sports",
+  "properties": [
+    "navi-mumbai-t20-mumbai"
+  ],
+  "seller": "mumbai-cricket-association",
+  "competition": "t20-mumbai",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-09-23",
+  "termStart": "2027",
+  "expiry": {
+    "precision": "year",
+    "value": "2032",
+    "note": "derived: six-year term, team expected to enter from the 2027 edition"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportzpower.com/t20-mumbai-league-adds-navi-mumbai-as-9th-franchise-for-rs-106-88-crore/",
+      "outlet": "SportzPower",
+      "headline": "T20 Mumbai League adds Navi Mumbai as 9th franchise for Rs 106.88 crore",
+      "date": "2026-09-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/mca-awards-ninth-t20-mumbai-league-franchise-to-aspect-sports-for-inr-106-88-crore/",
+      "outlet": "SportsMint Media",
+      "headline": "MCA awards ninth T20 Mumbai League franchise to Aspect Sports for INR 106.88 crore",
+      "date": "2026-09-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.tribuneindia.com/news/mca-expands-t20-mumbai-league/mca-expands-t20-mumbai-league-with-ninth-franchise",
+      "outlet": "The Tribune",
+      "headline": "MCA expands T20 Mumbai League with ninth franchise",
+      "date": "2026-09-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "notes": "Franchise operating rights awarded by tender for six years; the team is expected to join from 2027. Aspect Sports is owned by Aspect Global Ventures. SportzPower dates the news 23 September; other outlets 24 September.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportzPower, SportsMint, The Tribune)."
+    }
+  ]
+}

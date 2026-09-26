@@ -1,0 +1,60 @@
+{
+  "id": "sintex-wpl-official-partner-2025",
+  "title": "Sintex is a WPL premier partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sintex",
+  "properties": [
+    "wpl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "official-partner",
+  "announced": "2025-02-14",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afaqs.com/news/mktg/sintex-partners-with-bcci-as-associate-sponsor-for-wpl-2025-8720182",
+      "outlet": "afaqs!",
+      "headline": "Sintex partners with BCCI as associate sponsor for WPL 2025",
+      "date": "2025-02-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wplt20.com/en/news/104/1289",
+      "outlet": "WPLT20.com (BCCI)",
+      "headline": "Women’s Premier League onboards new commercial partners for 2026–27 seasons",
+      "date": "2025-11-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Signed for WPL 2025 as its second straight year with the league; the November 2025 BCCI release lists Sintex as an existing premier partner. Term not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: afaqs! report plus the 2025 WPL release."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "jersey-mikes-efl-trophy-title-2026",
+  "title": "Jersey Mike's becomes EFL Trophy title sponsor in five-year deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "jersey-mikes",
+  "properties": [
+    "efl-trophy"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2026-09-22",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2030/31"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£5 million",
+      "amount": 5000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Football Today",
+      "sourceIds": [
+        "s2",
+        "s4"
+      ],
+      "note": "Footy Headlines reported 'approximately £5 million' over five years before the announcement."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sports.yahoo.com/articles/jersey-mikes-start-sponsorship-efl-102649852.html",
+      "outlet": "BBC Sport (via Yahoo Sports)",
+      "headline": "Jersey Mike's start sponsorship of EFL Trophy",
+      "date": "2026-09-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://ca.sports.yahoo.com/news/efl-trophy-gets-american-makeover-100000029.html",
+      "outlet": "Football Today (via Yahoo Sports)",
+      "headline": "EFL Trophy gets American makeover as Jersey Mike's takes naming rights",
+      "date": "2026-09-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/09/23/jersey-mikes-subs-fuel-the-efl-trophy-with-5-year-deal/",
+      "outlet": "Inside World Football",
+      "headline": "Jersey Mike's subs fuel the EFL Trophy with 5-year deal",
+      "date": "2026-09-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.footyheadlines.com/4833024089/efl-trophy-set-to-become-jersey-mike-s-trophy.html",
+      "outlet": "Footy Headlines",
+      "headline": "EFL Trophy Set to Become 'Jersey Mike's Trophy'",
+      "date": "2026-09-15",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "vertu-motors-efl-trophy-title-2023"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Renamed the Jersey Mike's Trophy with immediate effect, running to the end of 2030/31 as the US sandwich chain enters the UK. The fee is reported, not confirmed by the EFL.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: BBC and Football Today reports via Yahoo, Inside World Football; EFL partners listing. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

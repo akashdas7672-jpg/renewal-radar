@@ -1,0 +1,11 @@
+{
+  "id": "monzo",
+  "name": "Monzo",
+  "aliases": [
+    "Monzo Bank"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "banking-finance",
+  "risk": []
+}

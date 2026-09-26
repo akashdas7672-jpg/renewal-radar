@@ -1,0 +1,133 @@
+{
+  "id": "knighthead-capital-birmingham-phoenix-ownership-2025",
+  "title": "Knighthead Capital takes 49% of Birmingham Phoenix",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "knighthead-capital",
+  "properties": [
+    "birmingham-phoenix"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-07-30",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£40 million",
+      "amount": 40000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Wisden",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "49% stake price"
+    },
+    {
+      "id": "f2",
+      "stated": "UK£40 million",
+      "amount": 40000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s5",
+        "s6"
+      ],
+      "component": "49% stake price"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.wisden.com/cricket-news/the-hundred-auction-who-has-bought-which-team",
+      "outlet": "Wisden",
+      "headline": "The Hundred auction: Who has bought which team?",
+      "date": "2025-02-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.sportspro.com/analysis/finance-investment/birmingham-phoenix-chose-strategy-over-cash-in-hundreds-franchise-sell-off/",
+      "outlet": "SportsPro",
+      "headline": "Why Birmingham Phoenix chose strategy over cash in the Hundred’s franchise sell-off",
+      "date": "2026-08-11",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/birmingham-phoenix-skechers-shirt-sponsor-march-2026/",
+      "outlet": "SportsPro",
+      "headline": "Birmingham Phoenix tie up Skechers shirt sponsorship",
+      "date": "2026-03-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Knighthead, owners of Birmingham City FC, bought the ECB’s 49% and Warwickshire keeps majority control; completed 30 Jul 2025. SportsPro reports Mark Bellingham later took 1.2% of the franchise for cash and services.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from ECB releases and the ESPNcricinfo explainer; price from Wisden and SportsPro."
+    }
+  ]
+}

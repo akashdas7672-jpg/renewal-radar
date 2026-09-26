@@ -1,0 +1,114 @@
+{
+  "id": "visit-rwanda-aston-villa-front-of-shirt-2026",
+  "title": "Visit Rwanda becomes Aston Villa's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "visit-rwanda",
+  "properties": [
+    "aston-villa"
+  ],
+  "seller": "aston-villa-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-14",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29",
+    "note": "Inside World Football reports a three-year deal; the club and Visit Rwanda published no end date."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "up to UK£20 million (US$26.7 million) each year if bonuses are met",
+      "amount": 20000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "The Athletic (reported by SportsPro)",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "Maximum including bonuses."
+    },
+    {
+      "id": "f2",
+      "stated": "a reported £20 million per season",
+      "amount": 20000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Inside World Football",
+      "sourceIds": [
+        "s4"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.avfc.co.uk/news/2026/july/14/news-aston-villa-announce-visit-rwanda-partnership/",
+      "outlet": "Aston Villa",
+      "headline": "Aston Villa announce Visit Rwanda partnership",
+      "date": "2026-07-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://visitrwanda.com/visit-rwanda-and-aston-villa-launch-landmark-front-of-shirt-partnership/",
+      "outlet": "Visit Rwanda",
+      "headline": "Visit Rwanda and Aston Villa Launch Landmark Front of Shirt Partnership",
+      "date": "2026-07-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/aston-villa-visit-rwanda-shirt-principal-sponsorship-july-2026/",
+      "outlet": "SportsPro",
+      "headline": "Aston Villa sign ‘UK£20m-a-year’ Visit Rwanda shirt sponsorship despite sportswashing concerns",
+      "date": "2026-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.insideworldfootball.com/2026/07/15/visit-rwanda-leave-arsenals-sleeve-but-land-on-front-of-villas-shirt/",
+      "outlet": "Inside World Football",
+      "headline": "Visit Rwanda leave Arsenal's sleeve but land on front of Villa's shirt",
+      "date": "2026-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "betano-aston-villa-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Official front-of-shirt, tourism and coffee partner, on men's, women's and youth shirts. Replaces betting brand Betano, which moved to the sleeve.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

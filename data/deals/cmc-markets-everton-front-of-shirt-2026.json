@@ -1,0 +1,113 @@
+{
+  "id": "cmc-markets-everton-front-of-shirt-2026",
+  "title": "CMC Markets becomes Everton's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "cmc-markets",
+  "properties": [
+    "everton"
+  ],
+  "seller": "everton-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-01",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; term not published."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "said to be worth £30m",
+      "amount": 30000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Sky News (Mark Kleinman), as reported by City AM",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "City AM says the length of the deal was not disclosed."
+    },
+    {
+      "id": "f2",
+      "stated": "around £30 million ($40.5 million) a year",
+      "amount": 30000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Inside World Football",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-announces-multi-year-main-club-partnership-with-everton-fc",
+      "outlet": "CMC Markets",
+      "headline": "CMC Markets announces multi-year main club partnership with Everton FC",
+      "date": "2026-07-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cityam.com/everton-line-up-cmc-markets-as-shirt-sponsor-in-30m-deal/",
+      "outlet": "City AM",
+      "headline": "Everton line up CMC Markets as shirt sponsor in £30m deal",
+      "date": "2026-04-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/07/02/everton-sign-up-with-cmc-markets-as-stake-move-to-sleeve/",
+      "outlet": "Inside World Football",
+      "headline": "Everton sign up with CMC Markets as Stake move to sleeve",
+      "date": "2026-07-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.sportcal.com/news/everton-add-cmc-markets-as-main-sponsor-stake-shifts-to-sleeve-deal/",
+      "outlet": "Sportcal",
+      "headline": "Everton add CMC Markets as main sponsor, Stake shifts to sleeve deal",
+      "date": "2026-07-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "stake-everton-front-of-shirt-2022"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year main club partnership putting CMC Markets on the front of Everton's men's, women's and under-21 shirts. The £30m figure is reported both as a total and as an annual value.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

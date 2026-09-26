@@ -1,0 +1,21 @@
+{
+  "id": "sky-bet",
+  "name": "Sky Bet",
+  "aliases": [
+    "SkyBet"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Sports betting and gaming brand (part of Flutter Entertainment); title partner of the EFL.",
+      "sourceUrl": "https://www.flutter.com/news-and-insights/press-releases/sky-bet-signs-five-year-title-partnership-extension-with-the-english-football-league/"
+    }
+  ],
+  "website": "https://www.skybet.com/"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "commonwealth-games-2030",
+  "name": "Commonwealth Games 2030 (Amdavad)",
+  "aliases": ["Amdavad 2030", "Ahmedabad 2030", "Centenary Commonwealth Games"],
+  "formerNames": [],
+  "kind": "event",
+  "country": "IN",
+  "sport": "multi-sport",
+  "competition": "multi-sport-in",
+  "gender": "both",
+  "owners": ["commonwealth-sport"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "coral",
+  "name": "Coral",
+  "aliases": [],
+  "kind": "brand",
+  "country": "UK",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand owned by Entain."
+    }
+  ],
+  "notes": "Entain brand."
+}

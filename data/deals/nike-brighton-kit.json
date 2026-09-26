@@ -1,0 +1,60 @@
+{
+  "id": "nike-brighton-kit",
+  "title": "Nike is Brighton's kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "nike",
+  "properties": [
+    "brighton"
+  ],
+  "seller": "brighton-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brightonandhovealbion.com/media-article/a-nod-to-1983-for-2026-27",
+      "outlet": "Brighton & Hove Albion",
+      "headline": "A nod to 1983 for 2026/27!",
+      "date": "2026-07-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club's 2026/27 kit launch names Nike as technical partner; contract terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Brighton 2026/27 kit launch."
+    }
+  ]
+}

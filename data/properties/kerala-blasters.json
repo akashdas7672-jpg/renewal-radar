@@ -1,0 +1,17 @@
+{
+  "id": "kerala-blasters",
+  "name": "Kerala Blasters FC",
+  "aliases": [
+    "Kerala Blasters",
+    "KBFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "owners": [
+    "magnum-sports"
+  ]
+}

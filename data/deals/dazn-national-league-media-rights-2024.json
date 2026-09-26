@@ -1,0 +1,49 @@
+{
+  "id": "dazn-national-league-media-rights-2024",
+  "title": "DAZN's seven-year National League broadcast deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "dazn",
+  "properties": [
+    "national-league"
+  ],
+  "seller": "national-league-ltd",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2024-07-30",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "year",
+    "value": "2031",
+    "note": "Seven-year agreement 'until 2031'."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/broadcast-ott/dazn-national-league-football-tv-streaming-rights-tnt-sports/",
+      "outlet": "SportsPro",
+      "headline": "DAZN signs global semi-pro soccer streaming deal with England's National League",
+      "date": "2024-07-30",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Linear and digital rights across the National League's three divisions, replacing TNT Sports as domestic partner. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro report (announcement date taken from the report)."
+    }
+  ]
+}

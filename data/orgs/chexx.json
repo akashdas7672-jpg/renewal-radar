@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "Chexx Bet"
+  ],
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand; Crystal Palace's sleeve sponsor for 2026/27, where gambling branding is still permitted."
+    }
+  ],
+  "id": "chexx",
+  "name": "CHEXX",
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "notes": "Betting brand; HQ country not verified."
+}

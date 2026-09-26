@@ -1,0 +1,60 @@
+{
+  "id": "skechers-mumbai-indians-women-kit-2024",
+  "title": "Skechers is Mumbai Indians (WPL) kit partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "skechers",
+  "properties": [
+    "mumbai-indians-women"
+  ],
+  "seller": "indiawin-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "kit",
+  "announced": "2024-02-23",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/skechers-joins-mumbai-indians-mens-and-womens-team-as-official-kit-partner/",
+      "outlet": "SportsMint Media",
+      "headline": "Skechers joins Mumbai Indians' men's and women's team as official kit partner",
+      "date": "2024-02-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.mumbaiindians.com/",
+      "outlet": "Mumbai Indians",
+      "headline": "Mumbai Indians official website (partners section)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Kit deal announced in 2024 for the men's and women's teams; the MI website still lists Skechers as a women's-team associate partner. Term not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint 2024 report plus MI website."
+    }
+  ]
+}

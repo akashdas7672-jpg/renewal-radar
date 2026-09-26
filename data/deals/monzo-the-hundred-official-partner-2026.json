@@ -1,0 +1,61 @@
+{
+  "id": "monzo-the-hundred-official-partner-2026",
+  "title": "Monzo becomes The Hundred’s Official Banking Partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "monzo",
+  "properties": [
+    "the-hundred"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-06-22",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.thehundred.com/news/4522392/the-hundred-and-monzo-announce-major-new-partnership",
+      "outlet": "The Hundred",
+      "headline": "The Hundred and Monzo announce major new partnership",
+      "date": "2026-06-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportcal.com/sponsorship/monzo-in-as-latest-partner-of-the-hundred/",
+      "outlet": "Sportcal",
+      "headline": "Monzo in as latest partner of The Hundred",
+      "date": "2026-06-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Monzo’s first cricket deal: branding on DRS, big screens and broadcast at all eight venues, plus fan zones. It will present the player auction from 2027.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from The Hundred release (date from the ECB mirror) and Sportcal."
+    }
+  ]
+}

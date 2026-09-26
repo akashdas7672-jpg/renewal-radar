@@ -1,0 +1,60 @@
+{
+  "id": "city-football-group-mumbai-city-ownership-2019",
+  "title": "City Football Group exits Mumbai City FC; founding owners take full control",
+  "status": "terminated",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "city-football-group",
+  "properties": [
+    "mumbai-city"
+  ],
+  "seller": "mumbai-city-fc",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": null,
+  "termStart": "2019",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term. Ended by divestment."
+  },
+  "endedOn": "2025-12-26",
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mumbaicityfc.com/news/ownership-update",
+      "outlet": "Mumbai City FC",
+      "headline": "OWNERSHIP UPDATE",
+      "date": "2025-12-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/finance-investment/city-football-group-mumbai-sale-ownership-indian-super-league-january-2026/",
+      "outlet": "SportsPro",
+      "headline": "City Football Group exits Mumbai City amid Indian Super League uncertainty",
+      "date": "2026-01-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "CFG bought 65% of the club in 2019 and sold out after a commercial review, citing uncertainty over the ISL's future; founding owners Ranbir Kapoor and Bimal Parekh resumed full control. No price was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (corridor): exit recorded from the club's ownership update and SportsPro."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "firefox-wrexham-front-of-shirt-2026",
+  "title": "Firefox signs multi-year front-of-shirt deal with Wrexham",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "firefox",
+  "properties": [
+    "wrexham"
+  ],
+  "seller": "wrexham-afc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-08",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; term not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.si.com/soccer/wrexham-land-major-shirt-sponsorship-deal-more-changes",
+      "outlet": "Sports Illustrated",
+      "headline": "Wrexham Land Major Shirt Sponsorship Deal, With More Changes to Come",
+      "date": "2026-07-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Mozilla's browser goes on the front of Wrexham's men's and women's first-team shirts and becomes Official Web Browser Partner. Financial terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Sports Illustrated report (club release page could not be read)."
+    }
+  ]
+}

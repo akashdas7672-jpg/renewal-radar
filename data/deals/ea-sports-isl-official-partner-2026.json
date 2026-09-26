@@ -1,0 +1,59 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "ea-sports-isl-official-partner-2026",
+  "title": "EA Sports signs new four-year ISL licensing deal for the EA Sports FC games",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "ea-sports",
+  "properties": [
+    "isl"
+  ],
+  "seller": "isl-managing-committee",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2026-07-13",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Four-year licensing agreement; end date not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://khelnow.com/football/ea-sports-fc-27-isl-new-deal",
+      "outlet": "Khel Now",
+      "headline": "EXCLUSIVE: EA Sports signs new four-year deal with ISL; East Bengal to miss FC 27 licensing",
+      "date": "2026-07-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.mumbaicityfc.com/",
+      "outlet": "Mumbai City FC",
+      "headline": "Mumbai City FC official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Keeps the ISL in the EA Sports FC franchise with an annual value reported as more than 26% above the previous deal (no amount published); East Bengal is not part of the FC 27 licensing. The undated Mumbai City FC partner list (s2), which shows EA Sports as an associate partner, carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Khel Now exclusive."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sky-new-zealand-england-cricket-media-rights-2026",
+  "title": "Sky NZ buys New Zealand rights to English cricket through 2030",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sky-new-zealand",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2026-05-07",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2030",
+    "note": "Through the 2030 English summer"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportcal.com/news/sky-nz-in-english-cricket-rights-deal-through-2030/",
+      "outlet": "Sportcal",
+      "headline": "Sky NZ in English cricket rights deal through 2030",
+      "date": "2026-05-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Exclusive New Zealand rights to all England men’s and women’s home internationals and English domestic cricket, including the 2027 Ashes. The announced date is Sportcal’s report date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Sportcal."
+    }
+  ]
+}

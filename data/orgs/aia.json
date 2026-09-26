@@ -1,0 +1,11 @@
+{
+  "id": "aia",
+  "name": "AIA",
+  "aliases": [
+    "AIA Group"
+  ],
+  "kind": "company",
+  "country": "HK",
+  "category": "insurance",
+  "risk": []
+}

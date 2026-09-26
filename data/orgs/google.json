@@ -1,0 +1,13 @@
+{
+  "id": "google",
+  "name": "Google",
+  "aliases": [
+    "Google Gemini",
+    "Gemini",
+    "Alphabet"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "technology",
+  "risk": []
+}

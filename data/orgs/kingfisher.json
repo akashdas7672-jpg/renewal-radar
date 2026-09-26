@@ -1,0 +1,14 @@
+{
+  "id": "kingfisher",
+  "name": "Kingfisher",
+  "aliases": [
+    "Kingfisher Packaged Drinking Water",
+    "Kingfisher Premium Packaged Drinking Water"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "parent": "united-breweries",
+  "category": "alcohol",
+  "risk": [],
+  "notes": "Beer brand; its IPL and WPL deals are in the name of Kingfisher packaged drinking water."
+}

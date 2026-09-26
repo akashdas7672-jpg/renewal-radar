@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "fast-and-up-mp-league-t20-official-partner-2026",
+  "title": "Fast&Up named official energy partner of the Madhya Pradesh League",
+  "status": "active",
+  "counterparty": "fast-and-up",
+  "properties": [
+    "mp-league-t20"
+  ],
+  "seller": "madhya-pradesh-cricket-association",
+  "competition": "mp-league",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-06-02",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "season 3 (2026) named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/fastup-fuels-mpl-scindia-cup-season-3-through-new-energy-partnership/",
+      "outlet": "SportsMint Media",
+      "headline": "Fast&Up fuels MPL Scindia Cup Season 3 through new energy partnership",
+      "date": "2026-06-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Official energy partner for season 3. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

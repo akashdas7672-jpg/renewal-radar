@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "qualcomm-manchester-united-women-front-of-shirt",
+  "title": "Snapdragon (Qualcomm) on the front of Manchester United Women's shirts",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "qualcomm",
+  "properties": [
+    "manchester-united-women"
+  ],
+  "seller": "manchester-united-fc",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not stated on the sources used."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.manutd.com/en/partners/global/snapdragon",
+      "outlet": "Manchester United",
+      "headline": "Snapdragon | Manchester United",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.yardbarker.com/soccer/articles/manchester_united_officially_announce_new_shirt_sponsor_for_202627_season/s1_17737_44072614",
+      "outlet": "Yardbarker",
+      "headline": "Manchester United officially announce new shirt sponsor for 2026/27 season",
+      "date": "2026-07-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "United's partner page names Qualcomm, with the Snapdragon brand, as principal shirt partner for the men's, women's and academy teams; Snapdragon stays on the shirt for 2026/27. The partner page shows no date, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Manchester United partner page plus Yardbarker."
+    }
+  ]
+}

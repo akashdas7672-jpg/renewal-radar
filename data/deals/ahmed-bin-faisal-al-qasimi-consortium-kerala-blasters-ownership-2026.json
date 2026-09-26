@@ -1,0 +1,62 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "a proposed investment of ₹100 crore",
+      "amount": 1000000000,
+      "currency": "INR",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Manorama Online (as cited by The Bridge)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "ahmed-bin-faisal-al-qasimi-consortium-kerala-blasters-ownership-2026",
+  "title": "UAE-linked consortium reported set to buy Kerala Blasters from Magnum Sports",
+  "status": "intent",
+  "origin": "news",
+  "counterparty": "ahmed-bin-faisal-al-qasimi-consortium",
+  "properties": [
+    "kerala-blasters"
+  ],
+  "seller": "magnum-sports",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-09-26",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity acquisition; no term."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thebridge.in/sports-market/kerala-blasters-set-for-takeover-57826",
+      "outlet": "The Bridge",
+      "headline": "Kerala Blasters set for takeover by Dubai-based consortium",
+      "date": "2026-09-26",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "The Bridge, citing The New Indian Express and Manorama Online, says an announcement was expected by 28 September 2026; stake size was not reported. Magnum Sports has owned the club since 2016.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: The Bridge report of an expected takeover; not yet confirmed by the parties."
+    }
+  ]
+}

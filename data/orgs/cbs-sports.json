@@ -1,0 +1,13 @@
+{
+  "id": "cbs-sports",
+  "name": "CBS Sports",
+  "aliases": [
+    "Paramount+",
+    "CBS Sports Network",
+    "CBS Sports Golazo Network"
+  ],
+  "kind": "broadcaster",
+  "country": "US",
+  "category": "media-broadcast",
+  "risk": []
+}

@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "reebok-northeast-united-kit-2026",
+  "title": "Reebok returns to Indian football as NorthEast United FC kit partner",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "reebok",
+  "properties": [
+    "northeast-united"
+  ],
+  "seller": "northeast-united-fc",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2026-09-05",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thebridge.in/football/reebok-returns-to-indian-football-northeast-united-fc-partnership-57478",
+      "outlet": "The Bridge",
+      "headline": "Reebok returns to Indian football with NorthEast United FC partnership",
+      "date": "2026-09-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Reebok unveiled NorthEast United's new-season kit in Mumbai; term and fee were not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: The Bridge report."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "nike-chelsea-kit-2017",
+  "title": "Nike's 15-year Chelsea kit deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "nike",
+  "properties": [
+    "chelsea"
+  ],
+  "seller": "chelsea-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": "2017",
+  "expiry": {
+    "precision": "year",
+    "value": "2032"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "a reported £60 million per season",
+      "amount": 60000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "GiveMeSport (citing reports)",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "GiveMeSport describes a 15-year agreement from 2017 running to 2032.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): GiveMeSport; the original announcement could not be retrieved."
+    }
+  ]
+}

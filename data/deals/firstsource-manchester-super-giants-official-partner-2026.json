@@ -1,0 +1,27 @@
+{
+  "id": "firstsource-manchester-super-giants-official-partner-2026",
+  "title": "Firstsource joins Manchester Super Giants as official partner for The Hundred 2026",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "firstsource",
+  "properties": ["manchester-super-giants"],
+  "seller": "manchester-super-giants-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-08-04",
+  "termStart": "2026",
+  "expiry": { "precision": "year", "value": "2026", "note": "Shirt branding for the remainder of the 2026 tournament only." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://sportsmintmedia.com/the-hundred-firstsource-joins-manchester-super-giants-as-official-partner/", "outlet": "SportsMint Media", "headline": "The Hundred: Firstsource joins Manchester Super Giants as official partner", "date": "2026-08-04", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": ["2026"],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Mid-tournament deal putting Firstsource branding on the men's and women's playing shirts; both companies sit in the RPSG Group, which owns 70% of the team. No fee disclosed.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (corridor): verified from SportsMint Media." }]
+}

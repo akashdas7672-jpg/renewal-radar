@@ -1,0 +1,72 @@
+{
+  "id": "circle-chelsea-front-of-shirt-2026",
+  "title": "Circle (USDC) becomes Chelsea's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "circle",
+  "properties": [
+    "chelsea"
+  ],
+  "seller": "chelsea-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-08-28",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Described as long-term; term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.chelseafc.com/en/news/article/chelsea-football-club-announces-circle-internet-group-as-principal-partner",
+      "outlet": "Chelsea FC",
+      "headline": "Chelsea Football Club announces Circle Internet Group as Principal Partner",
+      "date": "2026-08-28",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.circle.com/pressroom/chelsea-fc-and-circle-bring-usdc-brand-to-the-global-game",
+      "outlet": "Circle",
+      "headline": "Chelsea FC and Circle Bring USDC Brand to the Global Game",
+      "date": "2026-08-28",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.footyheadlines.com/5192462568/chelsea-announce-usdc-as-new-front-of-shirt-sponsor-from-26-27-season.html",
+      "outlet": "Footy Headlines",
+      "headline": "Chelsea Announce USDC as New Front-of-Shirt Sponsor From 26-27 Season",
+      "date": "2026-08-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Circle and USDC branding on the front of men's, women's and academy shirts from the first home game of 2026/27. The Chelsea page is undated, so Circle's same-day release date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

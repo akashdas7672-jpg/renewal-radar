@@ -1,0 +1,63 @@
+{
+  "id": "temporal-crystal-palace-front-of-shirt-2026",
+  "title": "Temporal becomes Crystal Palace's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "temporal",
+  "properties": [
+    "crystal-palace"
+  ],
+  "seller": "crystal-palace-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-05-21",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year per Footy Headlines; term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://temporal.io/blog/crystal-palace-partnership",
+      "outlet": "Temporal",
+      "headline": "A brand partnership built for the long run",
+      "date": "2026-05-21",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/5901068635/crystal-palace-name-temporal-as-new-front-of-shirt-sponsor.html",
+      "outlet": "Footy Headlines",
+      "headline": "Crystal Palace Name Temporal as New Front-of-Shirt Sponsor",
+      "date": "2026-05-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "net88-crystal-palace-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Software company Temporal takes the front of Palace's shirts from 2026/27, replacing NET88. No value disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

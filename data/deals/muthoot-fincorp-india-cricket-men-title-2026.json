@@ -1,0 +1,44 @@
+{
+  "id": "muthoot-fincorp-india-cricket-men-title-2026",
+  "title": "Muthoot FinCorp becomes title sponsor of India home cricket to March 2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "muthoot-fincorp",
+  "properties": ["india-cricket-men", "india-cricket-women"],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "both",
+  "dealType": "title",
+  "announced": "2026-09-26",
+  "termStart": "2026-09-27",
+  "expiry": { "precision": "month", "value": "2028-03" },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "₹171 Crore",
+      "amount": 1710000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 2,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Sportscape Magazine",
+      "sourceIds": ["s3"],
+      "note": "Sportscape puts it at ₹4.85 crore per match for about 35 matches; AdvertisingReporter cites media reports of between ₹150 crore and ₹170 crore. The BCCI disclosed no figure."
+    }
+  ],
+  "sources": [
+    { "id": "s1", "url": "https://www.bcci.tv/news/article/bcci-announces-muthoot-fincorp-as-title-sponsor-for-india-home-cricket", "outlet": "BCCI", "headline": "BCCI announces Muthoot FinCorp as Title Sponsor for India Home Cricket", "date": "2026-09-26", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://www.crictracker.com/cricket-news/bcci-onboards-muthoot-fincorp-as-title-sponsor-for-india-home-cricket-0102/", "outlet": "CricTracker", "headline": "Muthoot FinCorp named BCCI title sponsor for India home cricket", "date": "2026-09-26", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s3", "url": "https://www.sportscapemagazine.com/blog/bcci-goes-for-gold-as-muthoot-fincorp-bags-indias-home-season-title-rights", "outlet": "Sportscape Magazine", "headline": "BCCI Goes for Gold As Muthoot Fincorp Bags India's Home Season Title Rights", "date": "2026-09-24", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s4", "url": "https://www.advertisingreporter.com/media/muthoot-fincorp-bags-bcci-home-cricket-title-sponsorship-rights-until-2028/", "outlet": "AdvertisingReporter", "headline": "Muthoot FinCorp bags BCCI home cricket title sponsorship rights until 2028", "date": "2026-09-26", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": ["2026"],
+  "replaces": ["idfc-first-bank-india-cricket-men-title-2023"],
+  "lastVerified": "2026-09-26",
+  "notes": "Covers all international series in India (senior men's and women's, India A/B and U-19 sides) and BCCI domestic tournaments, starting with the ODI against West Indies in Thiruvananthapuram on 27 Sep 2026. It takes over the slot IDFC FIRST Bank held from 2023.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill: BCCI release; value from Sportscape Magazine." }]
+}

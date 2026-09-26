@@ -1,0 +1,108 @@
+{
+  "id": "gmr-group-southern-brave-ownership-2025",
+  "title": "GMR Group takes 49% of Southern Brave",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "gmr-group",
+  "properties": [
+    "southern-brave"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-07-30",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£98 million (100%)",
+      "amount": 98000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPNcricinfo (reported valuation)",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "100% valuation",
+      "note": "Valuation of the whole team, not the price of the 49% stake."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.utilitabowl.com/cricket/news/gmr-group-acquires-49-stake-in-southern-brave-as-the-hundred-secures-landmark-investment-for-cricket/",
+      "outlet": "Hampshire Cricket / Utilita Bowl",
+      "headline": "GMR Group Acquires 49% Stake In Southern Brave As The Hundred Secures Landmark Investment For Cricket",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.espn.ph/cricket/story/_/id/43807080/gmr-agree-deal-southern-brave-conclude-hundred-sell-off",
+      "outlet": "ESPNcricinfo",
+      "headline": "GMR agree deal for Southern Brave to conclude Hundred sell-off",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.seattleorcas.com/news/seattle-orcas-co-owners-deepen-partnership-with-gmr-sports-with-investment-in-the-hundreds-southern-brave",
+      "outlet": "Seattle Orcas",
+      "headline": "Seattle Orcas Co-Owners Deepen Partnership with GMR Sports with Investment in The Hundred’s Southern Brave",
+      "date": "2026-01-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "GMR, already majority owners of Hampshire Cricket, bought the ECB’s 49% stake; completed 30 Jul 2025. Seattle Orcas co-owners S. Somasegar and Sanjay Parthasarathy announced an undisclosed investment in Southern Brave alongside GMR Sports on 20 Jan 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Hampshire/Utilita Bowl and ECB releases; valuation from ESPNcricinfo."
+    }
+  ]
+}

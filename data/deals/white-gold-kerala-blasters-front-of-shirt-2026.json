@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "white-gold-kerala-blasters-front-of-shirt-2026",
+  "title": "White Gold becomes Kerala Blasters' title partner and front-of-shirt sponsor",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "white-gold",
+  "properties": [
+    "kerala-blasters"
+  ],
+  "seller": "kerala-blasters-fc",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-02-27",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2025-26 season; the club still listed White Gold Money as title partner in September 2026."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://keralablastersfc.in/blasters-announce-white-gold-as-official-title-partner/",
+      "outlet": "Kerala Blasters FC",
+      "headline": "Blasters Announce White Gold as Official Title Partner",
+      "date": "2026-02-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.keralablastersfc.in/",
+      "outlet": "Kerala Blasters FC",
+      "headline": "Kerala Blasters FC official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "The club calls White Gold its title partner, with the brand on the front of the jersey; it was also named official gold-buying partner and no fee was disclosed. The undated club partner list (s2) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Kerala Blasters release."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "US$6 million (approximately ₹57 crore)",
+      "amount": 6000000,
+      "currency": "USD",
+      "basis": "total",
+      "termYears": 4,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "US$1.5 million (approximately ₹15 crore) per season",
+      "amount": 1500000,
+      "currency": "USD",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "sportradar-isl-official-partner-2026",
+  "title": "ISL clubs sign four-year data and integrity deal with Sportradar",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "sportradar",
+  "properties": [
+    "isl"
+  ],
+  "seller": "isl-managing-committee",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2026-07-31",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2029/30"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://khelnow.com/football/isl-sportradar-new-four-year-deal",
+      "outlet": "Khel Now",
+      "headline": "Exclusive: ISL & Sportradar sign new four-year deal worth over ₹57 crore",
+      "date": "2026-07-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-nivia-sports-isl-new-deal-official-ball-partner",
+      "outlet": "Khel Now",
+      "headline": "Nivia retains ISL ball rights after beating competition from two foreign brands",
+      "date": "2026-08-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Sportradar stays the ISL's official data and integrity partner from 2026-27 to 2029-30; Khel Now says the value is about 21% above the 2024-25 full-season agreement. Khel Now calls it the second major commercial deal secured by the clubs since they took over the league's commercial rights.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Khel Now exclusive; no party release found."
+    }
+  ]
+}

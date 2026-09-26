@@ -1,0 +1,20 @@
+{
+  "id": "efl-trophy",
+  "name": "EFL Trophy",
+  "aliases": [
+    "Jersey Mike's Trophy",
+    "Vertu Trophy"
+  ],
+  "formerNames": [
+    {
+      "name": "Vertu Trophy",
+      "until": "2026-09-22"
+    }
+  ],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "owners": []
+}

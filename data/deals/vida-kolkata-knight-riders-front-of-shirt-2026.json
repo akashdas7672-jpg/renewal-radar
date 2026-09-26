@@ -1,0 +1,75 @@
+{
+  "id": "vida-kolkata-knight-riders-front-of-shirt-2026",
+  "title": "Vida replaces Dream11 as Kolkata Knight Riders' front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "vida",
+  "properties": [
+    "kolkata-knight-riders"
+  ],
+  "seller": "knight-riders-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-12-16",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2028",
+    "note": "Three-season deal from 2026."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/kolkata-knight-riders-vida-shirt-sponsor-ipl-dream11-december-2025/",
+      "outlet": "SportsPro",
+      "headline": "Kolkata Knight Riders name Vida new shirt sponsor as Dream11 exits IPL",
+      "date": "2025-12-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kkr.in/",
+      "outlet": "Kolkata Knight Riders",
+      "headline": "Kolkata Knight Riders official website (partners section)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [
+    "dream11-kolkata-knight-riders-front-of-shirt"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-season front-of-jersey title partnership with Hero MotoCorp's electric brand; no value published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro report, KKR website and Outlook India roster."
+    }
+  ]
+}

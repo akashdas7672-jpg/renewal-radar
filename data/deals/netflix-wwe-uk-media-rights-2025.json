@@ -1,0 +1,28 @@
+{
+  "id": "netflix-wwe-uk-media-rights-2025",
+  "title": "Netflix becomes the exclusive home of WWE Raw and WWE's other shows in the UK",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "netflix",
+  "properties": ["wwe-uk"],
+  "seller": "wwe",
+  "country": "UK",
+  "sport": "wrestling",
+  "competition": "wwe-uk",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2024-01-23",
+  "termStart": "2025-01",
+  "expiry": { "precision": "year", "value": "2034", "note": "TKO's filing gives an initial 10-year term from January 2025, with a Netflix option to extend by 10 years and to opt out after five." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "http://about.netflix.com/en/news/netflix-to-become-new-home-of-wwe-raw-beginning-2025", "outlet": "Netflix", "headline": "Netflix to Become New Home of WWE 'Raw' Beginning 2025", "date": "2024-01-23", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://www.sec.gov/Archives/edgar/data/1973266/000119312524012600/d715345d8k.htm", "outlet": "TKO Group Holdings (SEC Form 8-K)", "headline": "TKO Group Holdings, Inc. - Form 8-K", "date": "2024-01-23", "kind": "filing", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Part of the global Netflix-WWE agreement: Raw exclusively in the US, Canada, UK and Latin America from January 2025, plus all WWE shows and specials outside the US. The filing's 'in excess of $5 billion' covers the whole global agreement, so no UK-only figure is recorded.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Netflix release and TKO's Form 8-K." }]
+}

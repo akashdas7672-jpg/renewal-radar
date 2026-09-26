@@ -1,0 +1,15 @@
+{
+  "id": "tottenham-hotspur-women",
+  "name": "Tottenham Hotspur Women",
+  "aliases": [
+    "Spurs Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "tottenham-hotspur"
+}

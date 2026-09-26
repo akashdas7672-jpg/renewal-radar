@@ -1,0 +1,13 @@
+{
+  "id": "indiawin-sports",
+  "name": "Indiawin Sports",
+  "aliases": [
+    "Indiawin Sports Pvt Ltd"
+  ],
+  "kind": "franchise-group",
+  "country": "IN",
+  "parent": "reliance-industries",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Reliance subsidiary that owns Mumbai Indians (IPL and WPL)."
+}

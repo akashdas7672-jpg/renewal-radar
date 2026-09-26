@@ -1,0 +1,72 @@
+{
+  "id": "hero-fincorp-delhi-capitals-front-of-shirt-2024",
+  "title": "Hero FinCorp is Delhi Capitals' front-of-shirt title partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "hero-fincorp",
+  "properties": [
+    "delhi-capitals"
+  ],
+  "seller": "jsw-gmr-cricket",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-03-20",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/delhi-capitals-gear-up-for-ipl-2024-with-hero-fincorp-as-title-partner/",
+      "outlet": "SportsMint Media",
+      "headline": "Delhi Capitals gear up for IPL 2024 with Hero FinCorp as title partner",
+      "date": "2024-03-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-delhi-capitals/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Delhi Capitals",
+      "date": "2026-05-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year title partnership from 2024 with the logo on the front of playing and training jerseys; still listed for 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint 2024 report plus 2026 SportsMint and Outlook India rosters."
+    }
+  ]
+}

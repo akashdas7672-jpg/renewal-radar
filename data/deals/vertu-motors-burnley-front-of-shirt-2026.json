@@ -1,0 +1,63 @@
+{
+  "id": "vertu-motors-burnley-front-of-shirt-2026",
+  "title": "Vertu becomes Burnley's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "vertu-motors",
+  "properties": [
+    "burnley"
+  ],
+  "seller": "burnley-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-08-14",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2026/27 season; term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.burnleyfootballclub.com/media-article/burnley-football-club-announces-vertu-as-official-front-of-shirt-principal-partner",
+      "outlet": "Burnley FC",
+      "headline": "BURNLEY FOOTBALL CLUB ANNOUNCES VERTU AS OFFICIAL FRONT OF SHIRT PRINCIPAL PARTNER",
+      "date": "2026-08-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.insideworldfootball.com/2026/08/18/burnley-ditch-shirt-sponsor-after-just-42-days/",
+      "outlet": "Inside World Football",
+      "headline": "Burnley ditch shirt sponsor after just 42 days",
+      "date": "2026-08-18",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "finotive-one-burnley-front-of-shirt-2026"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Automotive retailer Vertu replaced Finotive One on the front of the shirt for Burnley's 2026/27 Championship season. Fans could swap Finotive-branded shirts.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

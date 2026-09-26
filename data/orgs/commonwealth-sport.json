@@ -1,0 +1,10 @@
+{
+  "id": "commonwealth-sport",
+  "name": "Commonwealth Sport",
+  "aliases": ["Commonwealth Games Federation", "CGF"],
+  "kind": "governing-body",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://www.commonwealthsport.com/"
+}

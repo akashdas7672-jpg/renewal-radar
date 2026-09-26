@@ -1,0 +1,48 @@
+{
+  "id": "halo-spfl-official-partner-2025",
+  "title": "HALO becomes Official Technology Partner of the SPFL, Scottish FA and SWPL",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "halo",
+  "properties": [
+    "spfl"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2025-11-14",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Three-year partnership; start and end not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spfl.co.uk/news/halo-becomes-official-spfl-tech-partner",
+      "outlet": "SPFL",
+      "headline": "HALO becomes official SPFL tech partner",
+      "date": "2025-11-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Joint deal with the Scottish FA, SPFL and SWPL, described as seven-figure; no exact value published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SPFL release."
+    }
+  ]
+}

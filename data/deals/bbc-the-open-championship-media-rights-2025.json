@@ -1,0 +1,27 @@
+{
+  "id": "bbc-the-open-championship-media-rights-2025",
+  "title": "BBC keeps The Open highlights and radio rights to 2027",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "bbc",
+  "properties": ["the-open-championship"],
+  "seller": "the-r-and-a",
+  "country": "UK",
+  "sport": "golf",
+  "competition": "golf-uk",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2025-07-21",
+  "termStart": "2025",
+  "expiry": { "precision": "year", "value": "2027", "note": "Reported as covering The Open from 2025 to 2027." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://sportsmintmedia.com/bbc-retains-broadcast-rights-to-the-open-championship-until-2027-in-multi-year-deal/", "outlet": "SportsMint Media", "headline": "BBC retains broadcast rights to The Open Championship until 2027 in multi-year deal", "date": "2025-07-21", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year deal with The R&A for free-to-air TV highlights, digital clips and full radio coverage. No fee disclosed; neither the BBC nor the R&A release could be retrieved, so the announcement date is the report's date.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from SportsMint Media; party release not retrieved." }]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "delhi-premier-league-t20",
+  "name": "Delhi Premier League",
+  "aliases": [
+    "DPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "owners": [
+    "delhi-district-cricket-association"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cawston-press-england-cricket-official-partner-2026",
+  "title": "Cawston Press becomes England cricket’s official soft drinks partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "cawston-press",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-04-29",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportcal.com/news/cricket-australia-partners-with-cricviz-ecb-lands-cawston-press-as-sponsor/",
+      "outlet": "Sportcal",
+      "headline": "Cricket Australia partners with CricViz, ECB lands Cawston Press as sponsor",
+      "date": "2026-04-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/about/who-we-are/our-partners",
+      "outlet": "ECB",
+      "headline": "Our partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year deal as official soft drinks and drinks-break partner for England men’s and women’s internationals, with perimeter LED and co-branded retail products. The announced date is Sportcal’s report date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Sportcal and the ECB partner page."
+    }
+  ]
+}

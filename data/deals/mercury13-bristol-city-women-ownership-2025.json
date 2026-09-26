@@ -1,0 +1,48 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl2",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "mercury13-bristol-city-women-ownership-2025",
+  "title": "Mercury13 agrees to buy a majority stake in Bristol City Women",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "mercury13",
+  "properties": [
+    "bristol-city-women"
+  ],
+  "seller": "bristol-city-fc",
+  "dealType": "ownership",
+  "announced": "2025-09-18",
+  "termStart": "2025-09",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no end date."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bcfc.co.uk/news/mercury13-acquire-majority-stake-in-bristol-city-women/",
+      "outlet": "Bristol City FC",
+      "headline": "Mercury13 acquire majority stake in Bristol City Women",
+      "date": "2025-09-18",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Women's-only club stake sold by Bristol City and Bristol Sport; the Lansdown family keeps a minority holding. The release said completion was subject to league approval, and no price was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Bristol City release."
+    }
+  ]
+}

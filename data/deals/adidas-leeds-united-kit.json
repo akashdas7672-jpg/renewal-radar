@@ -1,0 +1,60 @@
+{
+  "id": "adidas-leeds-united-kit",
+  "title": "adidas extends Leeds United kit partnership",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adidas",
+  "properties": [
+    "leeds-united"
+  ],
+  "seller": "leeds-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2024-10-30",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.leedsunited.com/en/news/leeds-united-announce-partnership-extension-with-adidas",
+      "outlet": "Leeds United",
+      "headline": "Leeds United announce partnership extension with adidas",
+      "date": "2024-10-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "adidas continues as official kit partner for all Leeds teams; length and value of the extension not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Leeds release; 2026/27 supplier confirmed by GiveMeSport."
+    }
+  ]
+}

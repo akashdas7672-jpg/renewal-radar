@@ -1,0 +1,73 @@
+{
+  "id": "vitality-england-cricket-title-2018",
+  "title": "Vitality is title partner of England’s home IT20s",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "vitality",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "title",
+  "announced": "2018-02-07",
+  "termStart": "2018",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Original 2018 IT20 deal was two years; later renewal terms not found"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/617915/vitality-announced-as-new-title-partner-for-t20-cricket",
+      "outlet": "ECB",
+      "headline": "Vitality announced as new title partner for T20 cricket",
+      "date": "2018-02-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/england/men",
+      "outlet": "ECB",
+      "headline": "England Men (fixtures and results)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/analysis/stadiums-and-venues/ashes-2025-26-england-australia-broadcasters-sponsors-business-cricket-ecb/",
+      "outlet": "SportsPro",
+      "headline": "The Ashes: Breaking down the business of cricket’s oldest rivalry",
+      "date": "2025-11-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "England’s home men’s and women’s T20 internationals have carried the Vitality name since 2018, including the 2026 men’s Vitality IT20s against Sri Lanka. SportsPro adds that Vitality’s logo sits on the lower back of England shirts.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the 2018 ECB release, the ECB fixtures page and SportsPro."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dream11",
+  "name": "Dream11",
+  "aliases": ["Dream Sports", "Dream11 (Sporta Technologies)"],
+  "kind": "brand",
+  "country": "IN",
+  "category": "real-money-gaming",
+  "risk": [
+    {
+      "kind": "real-money-gaming",
+      "restrictions": ["in-proga-2025"],
+      "note": "Fantasy-sports operator; stopped paid contests after the Online Gaming Bill passed in August 2025 and exited its BCCI India-team deal.",
+      "sourceUrl": "https://www.wionews.com/sports/online-gaming-bill-will-not-indulge-with-such-organisations-in-future-bcci-ends-partnership-with-dream-11-1756113547718"
+    }
+  ],
+  "website": "https://www.dream11.com/"
+}

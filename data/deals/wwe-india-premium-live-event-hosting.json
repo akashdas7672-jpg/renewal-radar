@@ -1,0 +1,60 @@
+{
+  "id": "wwe-india-premium-live-event-hosting",
+  "title": "WWE plans a flagship premium live event in India in 2026 or 2027",
+  "status": "intent",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "wwe",
+  "properties": [
+    "wwe-india"
+  ],
+  "seller": "wwe",
+  "country": "IN",
+  "sport": "wrestling",
+  "competition": "wwe-in",
+  "gender": "both",
+  "dealType": "hosting",
+  "announced": "2025-03-29",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2027",
+    "note": "Target window only: Nick Khan said WWE was pencilling out 2026 and 2027; no date, venue or host partner has been published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fightful.com/wrestling/nick-khan-says-wwe-s-goal-host-flagship-show-india-2026-or-2027/",
+      "outlet": "Fightful",
+      "headline": "Nick Khan Says WWE's Goal Is To Host A Flagship Show From India In 2026 Or 2027",
+      "date": "2025-03-29",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportstiger.com/news/wwe-planning-to-host-major-premium-live-event-in-india-confirms-president-nick-khan",
+      "outlet": "SportsTiger",
+      "headline": "WWE planning to host major premium live event in India; confirms President Nick Khan",
+      "date": "2025-03-29",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "WWE President Nick Khan told the Hindustan Times that a flagship event in India was the goal, citing Netflix naming India its top priority market. The Hindustan Times interview itself could not be retrieved.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (watchlist): Nick Khan's stated plan, via Fightful and SportsTiger; no announced event found."
+    }
+  ]
+}

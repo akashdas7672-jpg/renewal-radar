@@ -1,0 +1,60 @@
+{
+  "id": "kajaria-ceramics-royal-challengers-bengaluru-women-front-of-shirt",
+  "title": "Kajaria Ceramics is RCB Women's title sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "kajaria-ceramics",
+  "properties": [
+    "royal-challengers-bengaluru-women"
+  ],
+  "seller": "royal-challengers-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/wpl-2026-sponsors-watch-royal-challengers-bengaluru/",
+      "outlet": "SportsMint Media",
+      "headline": "WPL 2026 Sponsors Watch: Royal Challengers Bengaluru",
+      "date": "2026-02-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.royalchallengers.com/",
+      "outlet": "Royal Challengers Bengaluru",
+      "headline": "Royal Challengers Bengaluru official website (partners section)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Continuing as title sponsor for WPL 2026. Start date and term not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint WPL 2026 roster plus RCB website."
+    }
+  ]
+}

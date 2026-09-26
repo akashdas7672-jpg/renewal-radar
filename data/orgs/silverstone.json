@@ -1,0 +1,11 @@
+{
+  "id": "silverstone",
+  "name": "Silverstone",
+  "aliases": ["Silverstone Circuits Limited", "Silverstone Circuit"],
+  "kind": "company",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://www.silverstone.co.uk/",
+  "notes": "Promoter of the British Grand Prix; owned by the British Racing Drivers' Club (BRDC)."
+}

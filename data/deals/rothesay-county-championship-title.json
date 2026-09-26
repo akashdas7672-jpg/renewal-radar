@@ -1,0 +1,73 @@
+{
+  "id": "rothesay-county-championship-title",
+  "title": "Rothesay is title sponsor of the County Championship",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "rothesay",
+  "properties": [
+    "county-championship"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county-championship",
+  "gender": "men",
+  "dealType": "title",
+  "announced": null,
+  "termStart": "2025",
+  "expiry": {
+    "precision": "year",
+    "value": "2027",
+    "note": "Title sponsor for three years from the 2025 season"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.rothesay.com/cricket",
+      "outlet": "Rothesay",
+      "headline": "Rothesay and cricket",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4408073/rothesay-county-championship-fixtures-2026",
+      "outlet": "ECB",
+      "headline": "Rothesay County Championship fixtures 2026",
+      "date": "2025-11-24",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ecb.co.uk/news/4176124",
+      "outlet": "ECB",
+      "headline": "Rothesay County Championship and Metro Bank One Day Cup 2025 fixtures revealed",
+      "date": "2024-11-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The ECB said in Nov 2024 that Rothesay would title-sponsor the Championship for the next three years, starting in 2025; it sits alongside Rothesay’s Test title deal. Rothesay’s cricket page is undated, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the ECB Nov 2024 fixtures release, the 2026 fixtures release and Rothesay’s cricket page."
+    }
+  ]
+}

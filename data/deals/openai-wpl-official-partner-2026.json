@@ -1,0 +1,72 @@
+{
+  "id": "openai-wpl-official-partner-2026",
+  "title": "ChatGPT joins the WPL as a premier partner for 2026 and 2027",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "openai",
+  "properties": [
+    "wpl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "official-partner",
+  "announced": "2025-11-26",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2027"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wplt20.com/en/news/104/1289",
+      "outlet": "WPLT20.com (BCCI)",
+      "headline": "Women’s Premier League onboards new commercial partners for 2026–27 seasons",
+      "date": "2025-11-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/wpl-womens-premier-league-sponsors-partners-chatgpt-bcci-november-2025/",
+      "outlet": "SportsPro",
+      "headline": "WPL adds ChatGPT as premier partner for next two seasons",
+      "date": "2025-11-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.afaqs.com/news/media/wpl-onboards-four-new-sponsors-for-2026-27-seasons-deal-brings-in-rs-48-crore-10815927",
+      "outlet": "afaqs!",
+      "headline": "ChatGPT, Kingfisher, CEAT, Bisleri: WPL onboards new sponsors for 2026-27 seasons",
+      "date": "2025-11-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "One of four WPL deals the BCCI said were collectively worth ₹48 crore for 2026 and 2027; no per-partner value was published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: BCCI/WPL release plus SportsPro and afaqs! reports."
+    }
+  ]
+}

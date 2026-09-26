@@ -1,0 +1,27 @@
+{
+  "id": "cga-india-commonwealth-games-2030-hosting",
+  "title": "Amdavad, India, ratified as host of the 2030 Centenary Commonwealth Games",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "cga-india",
+  "properties": ["commonwealth-games-2030"],
+  "seller": "commonwealth-sport",
+  "country": "IN",
+  "sport": "multi-sport",
+  "competition": "multi-sport-in",
+  "gender": "both",
+  "dealType": "hosting",
+  "announced": null,
+  "termStart": null,
+  "expiry": { "precision": "year", "value": "2030", "note": "One-off hosting of the 2030 Games; no dates published on the source page." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://www.commonwealthsport.com/news/4408937/amdavad-india-confirmed-as-host-of-the-2030-centenary-games", "outlet": "Commonwealth Sport", "headline": "Amdavad, India confirmed as host of the 2030 Centenary Games", "date": "2026-09-26", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Delegates of the 74 Commonwealth members ratified India's bid at the Commonwealth Sport General Assembly in Glasgow; CGA India leads delivery with the host city. The release page shows no publication date, so the access date is used and the announcement date is left blank.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Commonwealth Sport release." }]
+}

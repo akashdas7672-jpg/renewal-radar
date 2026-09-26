@@ -1,0 +1,83 @@
+{
+  "id": "mittal-family-rajasthan-royals-ownership-2026",
+  "title": "Lakshmi Mittal's family agrees to buy 75% of Rajasthan Royals",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mittal-family",
+  "properties": [
+    "rajasthan-royals"
+  ],
+  "seller": "emerging-media-ventures",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-05-05",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "US$1.65 billion",
+      "amount": 1650000000,
+      "currency": "USD",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/finance-investment/rajasthan-royals-ipl-lakshmi-mittal-takeover-may-2026/",
+      "outlet": "SportsPro",
+      "headline": "IPL's Rajasthan Royals bought by Lakshmi Mittal for US$1.65bn",
+      "date": "2026-05-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/finance-investment/rajasthan-royals-sale-ownership-bidders-ipl-january-2026/",
+      "outlet": "SportsPro",
+      "headline": "Rajasthan Royals sale advances with 'US$1.3bn' bid",
+      "date": "2026-01-29",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/finance-investment/ipl-rcb-rajasthan-royals-cricket-sale-march-2026/",
+      "outlet": "SportsPro",
+      "headline": "Blitzer consortium acquires IPL's RCB for US$1.8bn as Rajasthan Royals 'sold' for US$1.6bn",
+      "date": "2026-03-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Mittal family to own 75% and Adar Poonawalla 18%, with the rest among existing investors; subject to regulatory approval when reported. An earlier US$1.63bn agreement with a Kal Somani-led group collapsed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro reports on the bidding, the Somani agreement and the Mittal deal."
+    }
+  ]
+}

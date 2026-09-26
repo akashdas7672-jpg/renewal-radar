@@ -1,0 +1,17 @@
+{
+  "id": "mp-league-t20",
+  "name": "Madhya Pradesh League (MPL T20 Scindia Cup)",
+  "aliases": [
+    "MPL T20 Scindia Cup",
+    "Aditya Birla Group MPL T20 Scindia Cup"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "mp-league",
+  "gender": "both",
+  "owners": [
+    "madhya-pradesh-cricket-association"
+  ]
+}

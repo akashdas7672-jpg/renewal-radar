@@ -1,0 +1,147 @@
+{
+  "id": "tech-titans-london-spirit-ownership-2025",
+  "title": "Tech Titans consortium takes 49% of London Spirit",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "tech-titans",
+  "properties": [
+    "london-spirit"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-07-30",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£145 million",
+      "amount": 145000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Wisden",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "49% stake price"
+    },
+    {
+      "id": "f2",
+      "stated": "£145 million",
+      "amount": 145000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Sportcal",
+      "sourceIds": [
+        "s5"
+      ],
+      "component": "49% stake price"
+    },
+    {
+      "id": "f3",
+      "stated": "£295m valuation",
+      "amount": 295000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPNcricinfo",
+      "sourceIds": [
+        "s6"
+      ],
+      "component": "100% valuation",
+      "note": "Valuation of the whole team, not the price of the 49% stake."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.wisden.com/cricket-news/the-hundred-auction-who-has-bought-which-team",
+      "outlet": "Wisden",
+      "headline": "The Hundred auction: Who has bought which team?",
+      "date": "2025-02-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.sportcal.com/news/oval-invincibles-become-mi-london-last-hundred-stake-sale-goes-through/",
+      "outlet": "Sportcal",
+      "headline": "Oval Invincibles become MI London, last Hundred stake sale goes through",
+      "date": "2025-12-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://africa.espn.com/cricket/story/_/id/43793627/todd-boehly-beats-kkr-owners-trent-rockets-stake",
+      "outlet": "ESPNcricinfo",
+      "headline": "Todd Boehly beats KKR owners to Trent Rockets stake",
+      "date": "2025-02-11",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "A consortium of Silicon Valley tech entrepreneurs bidding as Cricket Investor Holdings bought the ECB’s 49%, and MCC keeps 51%. It was the highest-valued of the eight teams; completed 30 Jul 2025.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from ECB releases and the ESPNcricinfo explainer; figures from Wisden, Sportcal and ESPNcricinfo."
+    }
+  ]
+}

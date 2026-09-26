@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "jiostar-bengal-t20-league-media-rights-2026",
+  "title": "JioHotstar named streaming partner of the Bengal T20 League 2026",
+  "status": "active",
+  "counterparty": "jiostar",
+  "properties": [
+    "bengal-t20-league"
+  ],
+  "seller": "cricket-association-of-bengal",
+  "competition": "bengal-pro-t20",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2026-05-28",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://mediabrief.com/bengal-t20-league-2026-announces-broadcast-partnership-with-jiohotstar-and-unveils-fixtures/",
+      "outlet": "MediaBrief",
+      "headline": "Bengal T20 League 2026 announces broadcast partnership with JioHotstar and unveils fixtures",
+      "date": "2026-05-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/bengal-t20-league-announces-jiohotstar-as-streaming-partner-for-2026-season/",
+      "outlet": "SportsMint Media",
+      "headline": "Bengal T20 League announces JioHotstar as streaming partner for 2026 season",
+      "date": "2026-05-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Official streaming partner for 2026. SportsMint separately says Number 10 Sports streamed the women’s league, so the rights may not be exclusive for every match. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (MediaBrief, SportsMint)."
+    }
+  ]
+}

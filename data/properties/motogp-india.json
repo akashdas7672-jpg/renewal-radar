@@ -1,0 +1,12 @@
+{
+  "id": "motogp-india",
+  "name": "MotoGP (India)",
+  "aliases": ["MotoGP India"],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "motorsport",
+  "competition": "motogp-in",
+  "gender": "men",
+  "owners": ["dorna-sports"]
+}

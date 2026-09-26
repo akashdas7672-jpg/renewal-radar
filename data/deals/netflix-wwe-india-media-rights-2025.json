@@ -1,0 +1,28 @@
+{
+  "id": "netflix-wwe-india-media-rights-2025",
+  "title": "Netflix becomes the exclusive home of WWE in India from 1 April 2025",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "netflix",
+  "properties": ["wwe-india"],
+  "seller": "wwe",
+  "country": "IN",
+  "sport": "wrestling",
+  "competition": "wwe-in",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2025-03-08",
+  "termStart": "2025-04-01",
+  "expiry": { "precision": "year", "value": "2034", "note": "India falls under the 10-year global Netflix-WWE agreement that began in January 2025 (per MediaBrief); no India-specific end date is published." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "http://about.netflix.com/en/news/netflix-becomes-the-exclusive-home-for-wwe-in-india", "outlet": "Netflix", "headline": "Netflix Becomes the Exclusive Home for WWE in India Starting April 1", "date": "2025-03-08", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://mediabrief.com/netflix-secures-media-rights-for-wwe-content-in-india/", "outlet": "MediaBrief", "headline": "Netflix secures media rights for WWE content in India", "date": "2024-12-24", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "India joined the Netflix deal three months after other markets because Sony Pictures Networks India held WWE rights until March 2025; Raw, SmackDown, NXT and premium live events stream with Hindi commentary. The global agreement's value is not broken out for India.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Netflix release and MediaBrief." }]
+}

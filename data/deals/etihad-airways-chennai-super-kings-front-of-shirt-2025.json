@@ -1,0 +1,71 @@
+{
+  "id": "etihad-airways-chennai-super-kings-front-of-shirt-2025",
+  "title": "Etihad Airways is Chennai Super Kings' front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "etihad-airways",
+  "properties": [
+    "chennai-super-kings"
+  ],
+  "seller": "chennai-super-kings-cricket-ltd",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-01-31",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/ipl-2025-chennai-super-kings-enhance-partnership-with-etihad-airways/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2025: Chennai Super Kings enhance partnership with Etihad Airways",
+      "date": "2025-01-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-chennai-super-kings/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Chennai Super Kings",
+      "date": "2026-05-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Etihad moved from the back of the CSK shirt (2024) to the front for 2025; still the principal sponsor in 2026. Term not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint 2025 report plus Outlook India and SportsMint 2026 rosters."
+    }
+  ]
+}

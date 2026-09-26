@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "federal-bank-kerala-cricket-league-title-2024",
+  "title": "Federal Bank remains title sponsor of the Kerala Cricket League (season 3, 2026)",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "federal-bank",
+  "properties": [
+    "kerala-cricket-league"
+  ],
+  "seller": "kerala-cricket-association",
+  "competition": "kerala-cricket-league",
+  "gender": "men",
+  "dealType": "title",
+  "announced": null,
+  "termStart": "2024",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.keralacricketassociation.com/2026/07/kerala-cricket-league-season-3-aavesham-ini-vere-level/",
+      "outlet": "Kerala Cricket Association",
+      "headline": "Kerala Cricket League Season 3",
+      "date": "2026-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://keralacricketleague.com/",
+      "outlet": "Kerala Cricket League (official site)",
+      "headline": "Federal Bank Kerala Cricket League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "notes": "Federal Bank has been title sponsor since the first season (2024); the association names it in the season-3 title. Term and value not published. The official site’s “powered by Toonz Media group” line may be a website credit, so it is not recorded as a deal.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (KCA release, league site)."
+    }
+  ]
+}

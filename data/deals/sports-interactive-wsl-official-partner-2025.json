@@ -1,0 +1,60 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "sports-interactive-wsl-official-partner-2025",
+  "title": "Football Manager licenses the WSL and WSL 2 in a multi-year deal",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "sports-interactive",
+  "properties": [
+    "wsl",
+    "wsl2"
+  ],
+  "dealType": "official-partner",
+  "announced": "2025-09-17",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.footballmanager.com/news/barclays-wsl-and-barclays-wsl2-debut-fm26",
+      "outlet": "Football Manager",
+      "headline": "Barclays WSL and Barclays WSL2 to debut in FM26",
+      "date": "2025-09-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wslfootball.com/news/an-unmissable-addition-barclays-wsl-and-wsl2-to-debut-in-fm26",
+      "outlet": "WSL Football",
+      "headline": "An unmissable addition: Barclays WSL and WSL2 to debut in FM26",
+      "date": "2025-09-18",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Licensing partnership: both leagues fully licensed in Football Manager 26 with official player photos, club logos and kits. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Sports Interactive and WSL Football releases."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bc-game-leicester-city-front-of-shirt-2025",
+  "title": "BC.GAME returns as Leicester City's principal partner for 2025/26",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "bc-game",
+  "properties": [
+    "leicester-city"
+  ],
+  "seller": "leicester-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-10-17",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-bc-game-official-principal-partner",
+      "outlet": "Leicester City",
+      "headline": "BC.GAME Returns As Leicester City's Official Principal Partner",
+      "date": "2025-10-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "One-season Official Principal Partner deal with branding on men's first-team shirts; the release says BC.GAME is not accessible to UK users. A 2026/27 renewal was not confirmed from a primary source.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Leicester City release."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aston-villa-women",
+  "name": "Aston Villa Women",
+  "aliases": [
+    "Aston Villa WFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "aston-villa"
+}

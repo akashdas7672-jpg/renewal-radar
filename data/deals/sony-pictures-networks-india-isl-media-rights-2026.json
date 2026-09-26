@@ -1,0 +1,59 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "sony-pictures-networks-india-isl-media-rights-2026",
+  "title": "Sony Pictures Networks India televises ISL 2025-26 under a sublicence from FanCode",
+  "status": "expired",
+  "origin": "news",
+  "counterparty": "sony-pictures-networks-india",
+  "properties": [
+    "isl"
+  ],
+  "seller": "fancode",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-02-14",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.tribuneindia.com/news/sports/sony-sports-network-india-gets-broadcast-rights-for-isl-2025-26/",
+      "outlet": "The Tribune (ANI)",
+      "headline": "Sony Sports Network India gets broadcast rights for ISL 2025-26",
+      "date": "2026-02-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.indiansuperleague.com/",
+      "outlet": "Indian Super League",
+      "headline": "Indian Super League official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "FanCode sublicensed linear TV rights to SPNI, exclusive in India (primary channel Sony Sports Ten 2) and non-exclusive in six neighbouring countries; no fee was published. The undated ISL website partner list (s2) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: ANI report via The Tribune; ISL site lists Sony as official broadcast partner."
+    }
+  ]
+}

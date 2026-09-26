@@ -1,0 +1,74 @@
+{
+  "id": "midnite-wolverhampton-wanderers-front-of-shirt-2026",
+  "title": "Midnite becomes Wolves' front-of-shirt sponsor after relegation",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "midnite",
+  "properties": [
+    "wolverhampton-wanderers"
+  ],
+  "seller": "wolverhampton-wanderers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-06-03",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2026/27 season; no longer term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wolves.co.uk/news/club/20260603-midnite-become-principal-partner-of-wolves/",
+      "outlet": "Wolverhampton Wanderers",
+      "headline": "Midnite become principal partner of Wolves",
+      "date": "2026-06-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.insideworldfootball.com/2026/06/04/wolverhampton-wanderers-midnite-sponsorship-deal/",
+      "outlet": "Inside World Football",
+      "headline": "Wolverhampton Wanderers unveil Midnite as principal partner",
+      "date": "2026-06-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/07/03/bookmaker-midnite-goes-all-in-on-efl-with-middlesbrough-sheffield-utd-and-wolves-shirt-deals/",
+      "outlet": "Inside World Football",
+      "headline": "Bookmaker Midnite goes all-in on EFL with Middlesbrough, Sheffield Utd and Wolves shirt deals",
+      "date": "2026-07-03",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "debet-wolverhampton-wanderers-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Relegated to the Championship, where the Premier League's front-of-shirt ban does not apply, Wolves replaced DEBET with UK bookmaker Midnite on men's and women's first-team shirts.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

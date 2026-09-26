@@ -1,0 +1,58 @@
+{
+  "id": "ea-sports-premier-league-official-partner",
+  "title": "EA Sports is the Premier League's lead partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ea-sports",
+  "properties": [
+    "premier-league"
+  ],
+  "seller": "premier-league",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.premierleague.com/en/about/partners",
+      "outlet": "Premier League",
+      "headline": "Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/analysis/finance-investment/premier-league-2026-27-season-tv-rights-sponsors-finances-valuations/",
+      "outlet": "SportsPro",
+      "headline": "US$7bn team valuations, a streaming pilot and sponsor overhaul: The business of the 2026/27 Premier League season",
+      "date": "2026-08-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as the Premier League's Lead Partner (EA Sports FC) on its partners page (no date shown, so the access date is used). Announcement date and terms not verified.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (league partner): Premier League partners page and SportsPro 2026/27 season analysis."
+    }
+  ]
+}

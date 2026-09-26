@@ -1,0 +1,48 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "cbs-sports-wsl-media-rights-2026",
+  "title": "CBS Sports and Paramount+ take US rights to the WSL through 2029/30",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "cbs-sports",
+  "properties": [
+    "wsl"
+  ],
+  "dealType": "media-rights",
+  "announced": "2026-05-28",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2029/30"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wslfootball.com/news/cbs-sports-announces-rights-agreement-for-barclayswsl",
+      "outlet": "WSL Football",
+      "headline": "CBS Sports to be the new home of Barclays WSL in the U.S from next season",
+      "date": "2026-05-28",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "International (US) rights: Paramount+ streams 183 matches a season and CBS Sports Network airs a weekly game. Billed as a record US deal; no value disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: WSL Football release."
+    }
+  ]
+}

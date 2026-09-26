@@ -1,0 +1,48 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "coca-cola-india-football-women-official-partner-2026",
+  "title": "Coca-Cola becomes official sponsor of India's women's national football team",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "coca-cola",
+  "properties": [
+    "india-football-women"
+  ],
+  "seller": "aiff",
+  "competition": "aiff-india",
+  "gender": "women",
+  "dealType": "official-partner",
+  "announced": "2026-01-10",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Three-year partnership; end date not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thebridge.in/football/coca-cola-sponsor-indian-womens-national-football-team-55663",
+      "outlet": "The Bridge",
+      "headline": "Coca-Cola named official sponsor of Indian women's U17 football team",
+      "date": "2026-01-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Three-year partnership unveiled at the FIFA World Cup Trophy Tour event in New Delhi; the headline names the U17 women's team but the article body says the Indian Women's National Football Team. No fee was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: The Bridge report."
+    }
+  ]
+}

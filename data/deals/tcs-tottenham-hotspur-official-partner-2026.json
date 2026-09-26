@@ -1,0 +1,27 @@
+{
+  "id": "tcs-tottenham-hotspur-official-partner-2026",
+  "title": "TCS becomes Tottenham Hotspur's official digital transformation partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "tcs",
+  "properties": ["tottenham-hotspur"],
+  "seller": "tottenham-hotspur-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2026-06-16",
+  "termStart": "2026",
+  "expiry": { "precision": "undisclosed", "note": "multi-year" },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://sportsmintmedia.com/spurs-partner-with-tcs-to-accelerate-digital-transformation-strategy/", "outlet": "SportsMint Media", "headline": "Spurs partner with TCS to accelerate digital transformation strategy", "date": "2026-06-16", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year technology partnership covering AI, data and cloud work on the club's digital platforms; no fee or end date disclosed. TCS also appears in the partner carousel on the club website, but the club's own announcement could not be retrieved.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (corridor): verified from SportsMint Media." }]
+}

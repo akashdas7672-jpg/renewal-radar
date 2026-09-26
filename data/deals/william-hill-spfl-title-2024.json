@@ -1,0 +1,87 @@
+{
+  "id": "william-hill-spfl-title-2024",
+  "title": "William Hill's five-year SPFL title sponsorship",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "william-hill",
+  "properties": [
+    "spfl",
+    "spfl-premiership"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2024-06-07",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29",
+    "note": "Five-year deal from the start of 2024/25; end season derived."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "as much as £10 million",
+      "amount": 10000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Sportcal",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spfl.co.uk/news/william-hill-and-spfl-agree-landmark-title-spons",
+      "outlet": "SPFL",
+      "headline": "William Hill and SPFL agree landmark title sponsorship deal",
+      "date": "2024-06-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportcal.com/sponsorship/record-william-hill-title-sponsorship-to-cover-all-four-spfl-tiers/",
+      "outlet": "Sportcal",
+      "headline": "'Record' William Hill title sponsorship to cover all four SPFL tiers",
+      "date": "2024-06-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/news/betting/spfl-scottish-premiership-william-title-sponsor-cinch/",
+      "outlet": "SportsPro",
+      "headline": "SPFL goes all in with record-breaking William Hill title sponsorship",
+      "date": "2024-06-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Title sponsor of all four SPFL divisions and Official Betting Partner, taking over after Cinch ended its deal two years early. Sportcal's figure is 'understood', not confirmed by the SPFL.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SPFL release, Sportcal value, SportsPro context."
+    }
+  ]
+}

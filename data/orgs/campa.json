@@ -1,0 +1,10 @@
+{
+  "id": "campa",
+  "name": "Campa",
+  "aliases": ["Campa Cola", "Reliance Consumer Products"],
+  "kind": "brand",
+  "country": "IN",
+  "parent": "reliance-industries",
+  "category": "food-beverage",
+  "risk": []
+}

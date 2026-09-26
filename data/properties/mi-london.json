@@ -13,5 +13,8 @@
   "sport": "cricket",
   "competition": "the-hundred",
   "gender": "both",
-  "owners": []
+  "owners": [
+    "reliance-industries",
+    "surrey-ccc"
+  ]
 }

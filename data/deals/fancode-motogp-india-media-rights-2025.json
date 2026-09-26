@@ -1,0 +1,27 @@
+{
+  "id": "fancode-motogp-india-media-rights-2025",
+  "title": "FanCode takes exclusive MotoGP streaming rights in India for three years",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "fancode",
+  "properties": ["motogp-india"],
+  "seller": "dorna-sports",
+  "country": "IN",
+  "sport": "motorsport",
+  "competition": "motogp-in",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2025-02-04",
+  "termStart": "2025",
+  "expiry": { "precision": "year", "value": "2027", "note": "Three-year agreement starting in 2025." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://sportsmintmedia.com/motogp-finds-new-home-on-fancode/", "outlet": "SportsMint Media", "headline": "MotoGP finds new home on FanCode", "date": "2025-02-04", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Exclusive digital streaming rights in India to MotoGP sprints and Grands Prix. No fee disclosed; India itself has no race on the 2026 MotoGP calendar.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from SportsMint Media." }]
+}

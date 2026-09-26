@@ -1,0 +1,15 @@
+{
+  "id": "crystal-palace-women",
+  "name": "Crystal Palace Women",
+  "aliases": [
+    "Palace Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "crystal-palace"
+}

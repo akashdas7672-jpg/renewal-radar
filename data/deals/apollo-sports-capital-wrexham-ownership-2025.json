@@ -1,0 +1,48 @@
+{
+  "id": "apollo-sports-capital-wrexham-ownership-2025",
+  "title": "Apollo Sports Capital buys a minority stake in Wrexham",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "apollo-sports-capital",
+  "properties": [
+    "wrexham"
+  ],
+  "seller": "wrexham-afc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2025-12-09",
+  "termStart": "2025-12",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no term."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.privateequitywire.co.uk/wrexham-owners-sell-minority-stake-to-us-pe-firm-apollo-sports-capital/",
+      "outlet": "Private Equity Wire",
+      "headline": "Wrexham owners sell minority stake to US PE firm Apollo Sports Capital",
+      "date": "2025-12-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Owners Ryan Reynolds and Rob McElhenney sold an undisclosed minority stake to the US private equity firm to support growth and stadium redevelopment. Stake size and price not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Private Equity Wire report."
+    }
+  ]
+}

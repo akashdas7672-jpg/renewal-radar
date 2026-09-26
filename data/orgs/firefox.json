@@ -1,0 +1,12 @@
+{
+  "id": "firefox",
+  "name": "Firefox",
+  "aliases": [
+    "Mozilla Firefox",
+    "Mozilla"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "technology",
+  "risk": []
+}

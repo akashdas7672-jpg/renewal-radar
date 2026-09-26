@@ -1,0 +1,44 @@
+{
+  "id": "apollo-tyres-india-cricket-men-front-of-shirt-2025",
+  "title": "Apollo Tyres replaces Dream11 as lead (jersey) sponsor of India's men's and women's teams",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "apollo-tyres",
+  "properties": ["india-cricket-men", "india-cricket-women"],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2025-09-16",
+  "termStart": "2025-09",
+  "expiry": { "precision": "month", "value": "2028-03" },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "Rs 579.06 crore",
+      "amount": 5790600000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 2.5,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "DNA India (reported winning bid)",
+      "sourceIds": ["s4", "s3"],
+      "note": "DNA breaks the bid down as Rs 4.5 crore per bilateral game and Rs 1.72 crore per ICC match across 121 bilateral and 21 ICC matches; SportsPro reports the same ₹579.06 crore. The BCCI disclosed no figure."
+    }
+  ],
+  "sources": [
+    { "id": "s1", "url": "https://www.bcci.tv/articles/2025/news/55556259/bcci-announces-apollo-tyres-as-new-lead-sponsor-of-team-india", "outlet": "BCCI", "headline": "BCCI announces Apollo Tyres as new lead Sponsor of Team India", "date": "2025-09-16", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://corporate.apollotyres.com/press-and-media/news/corporate/BCCI-sponsorship/", "outlet": "Apollo Tyres", "headline": "Apollo Tyres Announced as Lead Sponsor of Team India in Historic 3-Year Strategic Partnership with BCCI", "date": "2026-09-26", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s3", "url": "https://www.sportspro.com/news/bcci-apollo-tyres-indian-cricket-team-title-jersey-sponsorship-dream11-september-2025/", "outlet": "SportsPro", "headline": "BCCI signs Apollo Tyres as new lead sponsor in record ‘US$66m’ deal", "date": "2025-09-17", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s4", "url": "https://www.dnaindia.com/cricket/report-rs-1-to-rs-579-crore-deal-with-bcci-a-look-at-apollo-tyres-journey-of-becoming-team-india-jersey-sponsor-3180463", "outlet": "DNA India", "headline": "Rs 1 worth to Rs 579 crore deal with BCCI: A look at Apollo Tyres' journey of becoming Team India jersey sponsor", "date": "2025-09-17", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": ["2025", "2026"],
+  "replaces": ["dream11-india-cricket-men-front-of-shirt-2023"],
+  "lastVerified": "2026-09-26",
+  "notes": "The BCCI says the deal runs two and a half years to March 2028 on men's and women's jerseys in all formats, succeeding Dream11; Apollo's own release calls it a 3-year partnership. The Apollo page shows no date, so its access date is used.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill: BCCI and Apollo Tyres releases; value from DNA India and SportsPro." }]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sky-new-zealand",
+  "name": "Sky New Zealand",
+  "aliases": [
+    "Sky NZ",
+    "Sky Sport NZ"
+  ],
+  "kind": "broadcaster",
+  "country": "NZ",
+  "category": "media-broadcast",
+  "risk": []
+}

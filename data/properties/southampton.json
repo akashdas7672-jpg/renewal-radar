@@ -1,0 +1,14 @@
+{
+  "id": "southampton",
+  "name": "Southampton",
+  "aliases": [
+    "Saints"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

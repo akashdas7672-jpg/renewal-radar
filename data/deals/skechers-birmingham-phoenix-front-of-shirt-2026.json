@@ -1,0 +1,61 @@
+{
+  "id": "skechers-birmingham-phoenix-front-of-shirt-2026",
+  "title": "Skechers becomes Birmingham Phoenix front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "skechers",
+  "properties": [
+    "birmingham-phoenix"
+  ],
+  "seller": "birmingham-phoenix-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2026-03-06",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/birmingham-phoenix-skechers-shirt-sponsor-march-2026/",
+      "outlet": "SportsPro",
+      "headline": "Birmingham Phoenix tie up Skechers shirt sponsorship",
+      "date": "2026-03-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/analysis/finance-investment/birmingham-phoenix-chose-strategy-over-cash-in-hundreds-franchise-sell-off/",
+      "outlet": "SportsPro",
+      "headline": "Why Birmingham Phoenix chose strategy over cash in the Hundred’s franchise sell-off",
+      "date": "2026-08-11",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Skechers branding on the front of the men’s and women’s playing shirts from 2026. The slot previously carried KP’s Butterkist brand under the ECB’s central deal.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from SportsPro."
+    }
+  ]
+}

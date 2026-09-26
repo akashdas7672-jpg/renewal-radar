@@ -1,0 +1,11 @@
+{
+  "id": "arsenal-fc",
+  "name": "Arsenal Football Club",
+  "aliases": [
+    "Arsenal FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

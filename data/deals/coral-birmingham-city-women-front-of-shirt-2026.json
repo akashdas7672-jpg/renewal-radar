@@ -1,0 +1,72 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "coral-birmingham-city-women-front-of-shirt-2026",
+  "title": "Coral becomes Birmingham City's front-of-shirt sponsor, men's and women's teams",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "coral",
+  "properties": [
+    "birmingham-city-women"
+  ],
+  "seller": "birmingham-city-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-27",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.gamblingnews.com/news/birmingham-city-welcomes-entains-coral-as-front-of-shirt-sponsor-in-2026-27/",
+      "outlet": "Gambling News",
+      "headline": "Birmingham City Welcomes Entain's Coral as Front-of-Shirt Sponsor in 2026/27",
+      "date": "2026-07-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/birmingham-city-accelerate-commercial-growth-through-coral-and-sodick-europe-alliances/",
+      "outlet": "SportsMint Media",
+      "headline": "Birmingham City accelerate commercial growth through Coral and Sodick Europe alliances",
+      "date": "2026-07-30",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sbcnews.co.uk/marketing/2026/07/27/coral-sponsors-birmingham/",
+      "outlet": "SBC News",
+      "headline": "Birmingham City's Coral deal marks a 100-year first",
+      "date": "2026-07-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Coral, previously the club's betting partner, steps up to principal partner on the men's and women's shirts; outlets call it the brand's first front-of-shirt deal. No term or fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Gambling News and SportsMint reports (SBC News page seen in search results; fetch blocked)."
+    }
+  ]
+}

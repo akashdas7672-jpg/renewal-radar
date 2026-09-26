@@ -1,0 +1,143 @@
+{
+  "id": "reliance-industries-mi-london-ownership-2025",
+  "title": "Reliance takes 49% of Oval Invincibles, renamed MI London",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "reliance-industries",
+  "properties": [
+    "mi-london"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-12-03",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "GBP 60.27 million",
+      "amount": 60270000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "party",
+      "producer": "Reliance Industries disclosure, as reported by Angel One",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "49% stake price"
+    },
+    {
+      "id": "f2",
+      "stated": "£60 million",
+      "amount": 60000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Wisden",
+      "sourceIds": [
+        "s5"
+      ],
+      "component": "49% stake price"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ril.com/sites/default/files/2025-12/MR_RIL_and_Surrey_announce_their_partnership_in_Oval_Invincibles_franchise_in_The_Hundred.pdf",
+      "outlet": "Reliance Industries",
+      "headline": "Reliance Industries Limited and Surrey announce their partnership in Oval Invincibles franchise in The Hundred",
+      "date": "2025-12-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4413484/the-hundred-team-partnerships-completed",
+      "outlet": "ECB",
+      "headline": "The Hundred team partnerships completed",
+      "date": "2025-12-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.angelone.in/news/stocks/reliance-industries-share-price-in-focus-as-subsidiary-acquires-49-percent-stake-in-oval-invincibles",
+      "outlet": "Angel One",
+      "headline": "Reliance Industries Share Price in Focus as Subsidiary Acquires 49% Stake in Oval Invincibles",
+      "date": "2025-12-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.wisden.com/cricket-news/the-hundred-auction-who-has-bought-which-team",
+      "outlet": "Wisden",
+      "headline": "The Hundred auction: Who has bought which team?",
+      "date": "2025-02-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.kiaoval.com/surrey-reliance-announce-partnership-oval-invincibles-hundred/",
+      "outlet": "Surrey CCC",
+      "headline": "Surrey and Reliance Industries Limited announce partnership in Oval Invincibles franchise in The Hundred",
+      "date": "2025-12-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Reliance Strategic Business Ventures, a wholly owned RIL subsidiary, bought the ECB’s 49% and Surrey keeps 51%; it was the last of the eight sales to complete (3 Dec 2025). Both the men’s and women’s teams play as MI London from 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Reliance/Surrey release and ECB completion release; price from Angel One (RIL disclosure) and Wisden."
+    }
+  ]
+}

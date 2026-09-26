@@ -1,0 +1,13 @@
+{
+  "id": "everton-women",
+  "name": "Everton Women",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "everton"
+}

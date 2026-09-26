@@ -1,0 +1,171 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "approximately ₹2,129 crore over 20 years",
+      "amount": 21290000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 20,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "The Bridge (same total and 20-year term also reported by RevSportz, Khel Now, agency copy in The Shillong Times, Nagaland Post and TMV)",
+      "sourceIds": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "₹64.39 crore",
+      "amount": 643900000,
+      "currency": "INR",
+      "basis": "per-season",
+      "component": "year one",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s4"
+      ],
+      "note": "Year-one commitment; the tender required a 5% annual increase."
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "genius-sports-isl-media-rights-2026",
+  "title": "Genius Sports tops AIFF tender for ISL and Federation Cup commercial rights with ₹2,129 crore bid",
+  "status": "proposed",
+  "origin": "news",
+  "counterparty": "genius-sports",
+  "properties": [
+    "isl"
+  ],
+  "seller": "aiff",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-03-27",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Tender term was 15 years with an optional five-year extension; the bid was not converted into a signed deal."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/article/aiff-opens-bids-for-commercial-rights-of-club-competitions",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF opens bids for RFP for commercial rights of club competitions",
+      "date": "2026-03-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://thebridge.in/football/aiff-commercial-rights-tender-genius-sports-isl-56213",
+      "outlet": "The Bridge",
+      "headline": "₹2,129 crore on the table, but why do ISL clubs still see the Genius sports bid as a problem?",
+      "date": "2026-03-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://revsportz.in/aiff-opens-commercial-rights-bids-%E2%82%B92129-crore-offer-from-genius-sports-leads-race/",
+      "outlet": "RevSportz",
+      "headline": "AIFF Opens Commercial Rights Bids; ₹2,129 Crore Offer from Genius Sports Leads Race",
+      "date": "2026-03-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://khelnow.com/football/indian-football-isl-genius-sports-capri-sports-iwl-rights",
+      "outlet": "Khel Now",
+      "headline": "Genius Sports bids highest for ISL; Capri Sports secure IWL commercial rights",
+      "date": "2026-03-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://theshillongtimes.com/2026/03/28/rs-2100-cr-bid-leads-isl-rights-race/",
+      "outlet": "The Shillong Times (agencies)",
+      "headline": "Rs 2100 cr bid leads ISL rights race",
+      "date": "2026-03-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://nagalandpost.com/genius-sports-bids-rs-2129-cr-for-isl-federation-cup-commercial-rights/",
+      "outlet": "Nagaland Post",
+      "headline": "Genius Sports bids Rs. 2129 cr for ISL, Federation Cup commercial rights",
+      "date": "2026-03-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s7",
+      "url": "https://tmv.in/article/indian-footballs-commercial-future-in-play-londons-genius-sports-rs-2129-cr-bid-tops-date=2026-03-29",
+      "outlet": "TMV",
+      "headline": "Indian football’s commercial future in play: London’s Genius Sports’ Rs 2,129 cr bid tops",
+      "date": "2026-03-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.the-aiff.com/article/aiff-isl-clubs-and-genius-sports-discuss-future-roadmap",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF, ISL Clubs, and Genius Sports discuss future roadmap",
+      "date": "2026-04-23",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.the-aiff.com/article/aiff-isl-clubs-outline-club-led-commercial-model-for-indian-super-league",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF, ISL clubs outline club-led commercial model for Indian Super League",
+      "date": "2026-07-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Every outlet checked reports ₹2,129 crore as a 20-year total (15 years plus an optional five), starting at about ₹64 crore in year one; no outlet reporting it as an annual figure was found. ISL clubs objected to the bid's structure and in July 2026 the AIFF agreed instead that the clubs would hold the league's commercial rights.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: AIFF bid-opening release plus The Bridge, RevSportz, Khel Now and agency figures."
+    }
+  ]
+}

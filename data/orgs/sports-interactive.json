@@ -1,0 +1,11 @@
+{
+  "id": "sports-interactive",
+  "name": "Sports Interactive",
+  "aliases": [
+    "Football Manager"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "gaming",
+  "risk": []
+}

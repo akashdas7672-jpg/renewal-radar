@@ -1,0 +1,12 @@
+{
+  "id": "darsley-park",
+  "name": "The Knox",
+  "aliases": ["Darsley Park", "Newcastle United training ground"],
+  "formerNames": [{ "name": "Darsley Park", "until": "2026-07-01" }],
+  "kind": "venue",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "owners": []
+}

@@ -1,0 +1,83 @@
+{
+  "id": "w88-sunderland-front-of-shirt-2025",
+  "title": "W88 front-of-shirt sponsorship of Sunderland (2025/26)",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "w88",
+  "properties": [
+    "sunderland"
+  ],
+  "seller": "sunderland-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.gambleboost.com/casino-news/premier-league-clubs-with-gambling-sponsors-in-2025-26/",
+      "outlet": "GambleBoost",
+      "headline": "Premier League Clubs with Gambling Sponsors in 2025/26",
+      "date": "2025-08-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.footyheadlines.com/1362815121/sunderland-is-the-only-premier-league-club-without-a-front-of-shirt-sponsor.html",
+      "outlet": "Footy Headlines",
+      "headline": "Sunderland is The Only Premier League Club Without A Front-of-Shirt Sponsor",
+      "date": "2026-08-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.insideworldfootball.com/2026/09/14/shuffle-take-sunderlands-sleeve-slot-but-front-of-shirt-still-open/",
+      "outlet": "Inside World Football",
+      "headline": "Shuffle take Sunderland's sleeve slot, but front-of-shirt still open",
+      "date": "2026-09-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Described by GambleBoost as a record-breaking deal for 2025/26. The 2026/27 ban forced the club to drop W88, and the shirt front was still unsold in mid-September 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

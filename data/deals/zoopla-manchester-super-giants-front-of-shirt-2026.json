@@ -1,0 +1,50 @@
+{
+  "id": "zoopla-manchester-super-giants-front-of-shirt-2026",
+  "title": "Zoopla becomes Manchester Super Giants front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "zoopla",
+  "properties": [
+    "manchester-super-giants"
+  ],
+  "seller": "manchester-super-giants-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-23",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportcal.com/news/manchester-super-giants-and-southern-brave-strike-front-of-shirt-deals/",
+      "outlet": "Sportcal",
+      "headline": "Manchester Super Giants and Southern Brave strike front-of-shirt deals",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "UK property website Zoopla goes on the front of the men’s and women’s shirts in the team’s first season under RPSG ownership.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Sportcal (announced the day before its 24 Jul report)."
+    }
+  ]
+}

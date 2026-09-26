@@ -1,0 +1,61 @@
+{
+  "id": "expedia-liverpool-sleeve-2023",
+  "title": "Expedia extends Liverpool sleeve deal by four years",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "expedia",
+  "properties": [
+    "liverpool"
+  ],
+  "seller": "liverpool-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2023-03-10",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Four-year extension announced March 2023; end season not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.liverpoolfc.com/news/lfc-and-expedia-extend-partnership-further-four-years",
+      "outlet": "Liverpool FC",
+      "headline": "LFC and Expedia extend partnership for further four years",
+      "date": "2023-03-10",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Principal partner and sleeve sponsor for the men's and women's teams; a four-year extension from 2023 points to renewal around 2027.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): LFC release; 2026/27 sleeve listed by Score and Change."
+    }
+  ]
+}

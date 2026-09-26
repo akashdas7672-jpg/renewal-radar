@@ -1,0 +1,14 @@
+{
+  "id": "birmingham-city-women",
+  "name": "Birmingham City Women",
+  "aliases": [
+    "Birmingham City WFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": []
+}

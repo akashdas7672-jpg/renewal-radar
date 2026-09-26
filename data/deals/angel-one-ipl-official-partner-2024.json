@@ -1,0 +1,62 @@
+{
+  "id": "angel-one-ipl-official-partner-2024",
+  "title": "Angel One is an IPL official partner for five years from 2024",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "angel-one",
+  "properties": [
+    "ipl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2024-03-20",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "year",
+    "value": "2028",
+    "note": "Five years from 2024 per the IPL release."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.iplt20.com/news/3995/my11circle-angel-one-rupay-ceat-join-forces-as-official-partners-for-tata-ipl",
+      "outlet": "IPLT20.com",
+      "headline": "My11Circle, Angel One, RuPay & CEAT join forces as Official Partners for TATA IPL",
+      "date": "2024-03-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.iplt20.com/our-sponsors",
+      "outlet": "IPLT20.com",
+      "headline": "Our Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed among the IPL premier partners on IPLT20.com.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: IPLT20.com 2024 release and sponsors page."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "t20-mumbai-league",
+  "name": "T20 Mumbai League",
+  "aliases": [
+    "Nuvama Private T20 Mumbai League",
+    "T20 Mumbai Women’s League"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "t20-mumbai",
+  "gender": "both",
+  "owners": [
+    "mumbai-cricket-association"
+  ]
+}

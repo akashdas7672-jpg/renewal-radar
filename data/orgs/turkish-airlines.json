@@ -1,0 +1,9 @@
+{
+  "id": "turkish-airlines",
+  "name": "Turkish Airlines",
+  "aliases": [],
+  "kind": "brand",
+  "country": "TR",
+  "category": "airline-travel",
+  "risk": []
+}

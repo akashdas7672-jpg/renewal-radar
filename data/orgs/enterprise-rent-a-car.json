@@ -1,0 +1,12 @@
+{
+  "id": "enterprise-rent-a-car",
+  "name": "Enterprise Rent-A-Car",
+  "aliases": [
+    "Enterprise",
+    "Enterprise Mobility"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "automotive",
+  "risk": []
+}

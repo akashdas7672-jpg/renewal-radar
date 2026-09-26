@@ -1,0 +1,21 @@
+{
+  "id": "players-cup",
+  "name": "The Players Cup",
+  "aliases": [
+    "Subway Players Cup",
+    "Women's League Cup",
+    "Subway Women's League Cup"
+  ],
+  "formerNames": [
+    {
+      "name": "Women's League Cup",
+      "until": "2026-07"
+    }
+  ],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": []
+}

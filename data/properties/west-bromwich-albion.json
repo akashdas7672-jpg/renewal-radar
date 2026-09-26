@@ -1,0 +1,15 @@
+{
+  "id": "west-bromwich-albion",
+  "name": "West Bromwich Albion",
+  "aliases": [
+    "West Brom",
+    "Albion"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

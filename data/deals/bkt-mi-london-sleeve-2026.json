@@ -1,0 +1,50 @@
+{
+  "id": "bkt-mi-london-sleeve-2026",
+  "title": "BKT takes MI London sleeve sponsorship",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "bkt",
+  "properties": [
+    "mi-london"
+  ],
+  "seller": "mi-london-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "sleeve",
+  "announced": "2026-05-28",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportcal.com/news/bkt-expands-cricket-sponsorship-portfolio-through-mi-london-sleeve-deal/",
+      "outlet": "Sportcal",
+      "headline": "BKT expands cricket sponsorship portfolio through MI London sleeve deal",
+      "date": "2026-05-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Indian tyre maker BKT is an official partner with sleeve rights on the men’s and women’s MI London shirts. BKT was sleeve partner of all eight Hundred teams in 2024.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Sportcal (unveiled the day before its 29 May report)."
+    }
+  ]
+}

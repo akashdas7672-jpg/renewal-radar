@@ -1,0 +1,72 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "rsk-group-charlton-athletic-women-front-of-shirt-2025",
+  "title": "RSK is sole front-of-shirt sponsor of Charlton's men's and women's first teams",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "rsk-group",
+  "properties": [
+    "charlton-athletic-women"
+  ],
+  "seller": "charlton-athletic-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2025-05-22",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Original 2022 partnership was a five-year deal; the term of the 2025 expansion was not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://rskgroup.com/news/rsk-proudly-announces-charlton-athletic-partnership/",
+      "outlet": "RSK Group",
+      "headline": "RSK announces Charlton Athletic partnership",
+      "date": "2025-05-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://constructionwave.co.uk/2025/05/29/rsk-group-to-become-sole-shirt-sponsor-of-championship-bound-football-club-charlton-athletic-next-season/",
+      "outlet": "Construction Wave",
+      "headline": "RSK Group to become sole shirt sponsor of Championship-bound football club Charlton Athletic next season",
+      "date": "2025-05-30",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cafc.co.uk/news/202627-reebok-away-kit-revealed",
+      "outlet": "Charlton Athletic",
+      "headline": "2026/27 Reebok away kit revealed",
+      "date": "2026-08-19",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "RSK became sole front-of-shirt sponsor for both first teams from 2025/26; the club's 2026/27 away-kit launch says RSK continue on the front and was modelled by women's players.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: RSK release plus Charlton 2026/27 kit launch."
+    }
+  ]
+}

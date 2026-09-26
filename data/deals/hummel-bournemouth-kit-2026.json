@@ -1,0 +1,73 @@
+{
+  "id": "hummel-bournemouth-kit-2026",
+  "title": "Hummel replaces Umbro as AFC Bournemouth kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "hummel",
+  "properties": [
+    "bournemouth"
+  ],
+  "seller": "bournemouth-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2026-05-04",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2030/31",
+    "note": "Five-year deal from 2026/27; end season derived from the stated term."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afcb.co.uk/news/2026/may/04/afc-bournemouth-announce-club-record-kit-deal-with-hummel/",
+      "outlet": "AFC Bournemouth",
+      "headline": "AFC Bournemouth announce club-record kit deal with hummel",
+      "date": "2026-05-04",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.insideworldfootball.com/2026/05/07/bournemouth-ink-five-year-deal-sportswear-manufacturer-hummel/",
+      "outlet": "Inside World Football",
+      "headline": "Bournemouth ink five-year deal with sportswear manufacturer Hummel",
+      "date": "2026-05-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.thekitman.co.uk/afc-bournemouth-announces-record-breaking-hummel-kit-deal-for-2026-27/",
+      "outlet": "The Kitman",
+      "headline": "AFC Bournemouth Announces Record-Breaking Hummel Kit Deal for 2026/27",
+      "date": "2026-05-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Club-record, five-year kit deal after a competitive tender; value undisclosed. The club page could not be fully fetched; headline and date are from the search listing and URL.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club headline plus Inside World Football and The Kitman."
+    }
+  ]
+}

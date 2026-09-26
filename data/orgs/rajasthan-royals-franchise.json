@@ -1,0 +1,10 @@
+{
+  "id": "rajasthan-royals-franchise",
+  "name": "Rajasthan Royals (franchise company)",
+  "aliases": [],
+  "kind": "franchise-group",
+  "country": "IN",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "The company that owns and operates Rajasthan Royals; legal entity name not verified in this backfill."
+}

@@ -1,0 +1,74 @@
+{
+  "id": "indeed-brentford-front-of-shirt-2026",
+  "title": "Indeed becomes Brentford's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "indeed",
+  "properties": [
+    "brentford"
+  ],
+  "seller": "brentford-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-04-20",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brentfordfc.com/en/news/article/club-news-brentford-announces-indeed-new-principal-front-of-shirt-partner",
+      "outlet": "Brentford FC",
+      "headline": "Brentford announces Indeed as new principal and front-of-shirt partner",
+      "date": "2026-04-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportcal.com/sponsorship/brentford-upgrade-indeed-to-shirt-sponsor-ahead-of-betting-ban/",
+      "outlet": "Sportcal",
+      "headline": "Brentford upgrade Indeed to shirt sponsor ahead of betting ban",
+      "date": "2026-04-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/04/23/brentford-partner-indeed-uk-betting-sponsor-ban-looms-large/",
+      "outlet": "Inside World Football",
+      "headline": "Brentford partner with Indeed as UK betting sponsor ban looms large",
+      "date": "2026-04-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "hollywoodbets-brentford-front-of-shirt-2025"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Training-wear partner since 2025 upgraded to principal and front-of-shirt partner on men's, women's and academy kits. Replaces betting brand Hollywoodbets.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

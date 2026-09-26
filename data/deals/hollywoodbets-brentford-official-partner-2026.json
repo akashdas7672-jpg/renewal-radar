@@ -1,0 +1,48 @@
+{
+  "id": "hollywoodbets-brentford-official-partner-2026",
+  "title": "Hollywoodbets stays as Brentford's official betting partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "hollywoodbets",
+  "properties": [
+    "brentford"
+  ],
+  "seller": "brentford-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2026-08-14",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Five-year extension; end date not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brentfordfc.com/en/news/article/club-news-brentford-fc-partnership-extension-hollywoodbets-official-betting-partner",
+      "outlet": "Brentford FC",
+      "headline": "Brentford FC agree five-year partnership extension with Hollywoodbets",
+      "date": "2026-08-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "After leaving the shirt front, Hollywoodbets extended for five years as official betting partner with in-stadium matchday branding.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

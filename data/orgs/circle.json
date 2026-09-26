@@ -1,0 +1,13 @@
+{
+  "id": "circle",
+  "name": "Circle",
+  "aliases": [
+    "Circle Internet Group",
+    "USDC"
+  ],
+  "kind": "company",
+  "country": "US",
+  "category": "crypto",
+  "risk": [],
+  "notes": "Issuer of the USDC stablecoin."
+}

@@ -1,0 +1,53 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "kragbuzz-sports-delhi-premier-league-kit-2026",
+  "title": "KragBuzz Sports kits out four Delhi Premier League teams",
+  "status": "active",
+  "counterparty": "kragbuzz-sports",
+  "properties": [
+    "east-delhi-riders",
+    "south-delhi-superstarz",
+    "west-delhi-lions",
+    "central-delhi-queens"
+  ],
+  "seller": "delhi-district-cricket-association",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": "2026-08-06",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/kragbuzz-sports-deepens-investment-in-delhi-premier-league-with-four-team-apparel-deals/",
+      "outlet": "SportsMint Media",
+      "headline": "KragBuzz Sports deepens investment in Delhi Premier League with four team apparel deals",
+      "date": "2026-08-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Apparel partner for East Delhi Riders, South Delhi Superstarz, West Delhi Lions and the women’s side Central Delhi Queens. Recorded as one deal covering four teams; the seller is shown as the league’s association because the teams’ own operating companies weren’t named. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

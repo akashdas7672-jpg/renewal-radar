@@ -1,0 +1,48 @@
+{
+  "id": "ea-sports-spfl-official-partner-2025",
+  "title": "SPFL renews EA SPORTS FC licensing partnership",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "ea-sports",
+  "properties": [
+    "spfl"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2025-09-10",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; term not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spfl.co.uk/news/spfl-renews-ea-sports-fc-partnership",
+      "outlet": "SPFL",
+      "headline": "SPFL renews EA SPORTS FC partnership",
+      "date": "2025-09-10",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "New multi-year licensing deal announced ahead of EA SPORTS FC 26. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SPFL release."
+    }
+  ]
+}

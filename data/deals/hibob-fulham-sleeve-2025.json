@@ -1,0 +1,60 @@
+{
+  "id": "hibob-fulham-sleeve-2025",
+  "title": "HiBob extends Fulham sleeve partnership",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "hibob",
+  "properties": [
+    "fulham"
+  ],
+  "seller": "fulham-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2025-12-15",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fulhamfc.com/news/2025/december/15/fulham-fc-announces-extended-partnership-with-hibob-as-official-sleeve-partner---principal-partner/",
+      "outlet": "Fulham FC",
+      "headline": "Fulham FC announces extended partnership with HiBob as Official Sleeve Partner & Principal Partner",
+      "date": "2025-12-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Extended partnership naming HiBob official sleeve partner and principal partner; the article body could not be retrieved, so term and value are unknown.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Fulham release headline and date; 2026/27 sleeve listed by Score and Change."
+    }
+  ]
+}

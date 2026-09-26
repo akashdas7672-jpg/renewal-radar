@@ -1,0 +1,72 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "nuvama-private-t20-mumbai-league-title-2026",
+  "title": "Nuvama Private becomes title sponsor of the T20 Mumbai League and the first T20 Mumbai Women’s League",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "nuvama-private",
+  "properties": [
+    "t20-mumbai-league"
+  ],
+  "seller": "mumbai-cricket-association",
+  "competition": "t20-mumbai",
+  "gender": "both",
+  "dealType": "title",
+  "announced": "2026-05-26",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term stated"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/mca-ropes-in-nuvama-private-as-title-sponsor-for-t20-mumbai-league-2026-and-the-first-t20-mumbai-womens-league/",
+      "outlet": "SportsMint Media",
+      "headline": "MCA ropes in Nuvama Private as title sponsor for T20 Mumbai League 2026 and the first T20 Mumbai Women’s League",
+      "date": "2026-05-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportzpower.com/nuvama-pvt-title-sponsor-for-t20-mumbai-league-t20-mumbai-womens-league/",
+      "outlet": "SportzPower",
+      "headline": "Nuvama Pvt title sponsor for T20 Mumbai League, T20 Mumbai Women’s League",
+      "date": "2026-05-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.medianews4u.com/mumbai-cricket-association-signs-nuvama-private-as-title-sponsor-for-t20-mumbai-league-2026-and-inaugural-t20-mumbai-womens-league/",
+      "outlet": "MediaNews4U",
+      "headline": "Mumbai Cricket Association signs Nuvama Private as title sponsor for T20 Mumbai League 2026 and inaugural T20 Mumbai Women’s League",
+      "date": "2026-05-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "notes": "Covers the 2026 men’s league and the first women’s league. Terms and length not disclosed. The 2025 edition had no named title sponsor (Megha Engineering was “powered by” partner and Dream11 fantasy partner, per SportsMint’s 2025 Sponsors Watch); no source says Nuvama replaced either.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint, SportzPower, MediaNews4U)."
+    }
+  ]
+}

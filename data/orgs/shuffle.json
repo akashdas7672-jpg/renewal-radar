@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "Shuffle.com"
+  ],
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Gambling brand; Sunderland's sleeve sponsor for 2026/27, where gambling branding is still permitted."
+    }
+  ],
+  "id": "shuffle",
+  "name": "Shuffle",
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "notes": "Gambling brand; HQ country not verified."
+}

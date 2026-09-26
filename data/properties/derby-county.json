@@ -1,0 +1,14 @@
+{
+  "id": "derby-county",
+  "name": "Derby County",
+  "aliases": [
+    "The Rams"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

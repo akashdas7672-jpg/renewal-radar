@@ -1,0 +1,50 @@
+{
+  "id": "jiostar-the-hundred-media-rights-2026",
+  "title": "JioStar takes India rights to The Hundred 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "jiostar",
+  "properties": [
+    "the-hundred"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed; reported for the 2026 season"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportcal.com/media/whisper-supports-bbc-for-the-hundred-coverage-as-jio-picks-up-india-rights/",
+      "outlet": "Sportcal",
+      "headline": "Whisper supports BBC for The Hundred coverage as Jio picks up India rights",
+      "date": "2026-07-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "JioStar shows all 68 games of the 2026 Hundred in India on Star Sports and JioHotstar. The exact announcement date was not found; Sportcal reported it on 22 Jul 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Sportcal."
+    }
+  ]
+}

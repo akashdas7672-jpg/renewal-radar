@@ -1,0 +1,61 @@
+{
+  "id": "puma-delhi-capitals-women-kit-2024",
+  "title": "Puma is Delhi Capitals (WPL) kit partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "puma",
+  "properties": [
+    "delhi-capitals-women"
+  ],
+  "seller": "jsw-gmr-cricket",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "kit",
+  "announced": "2024-02-16",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/puma-secures-multi-year-deal-as-official-kit-partner-of-delhi-capitals-for-ipl-and-wpl/",
+      "outlet": "SportsMint Media",
+      "headline": "Puma secures multi-year deal as official kit partner of Delhi Capitals for IPL and WPL",
+      "date": "2024-02-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/wpl-2026-sponsors-watch-delhi-capitals/",
+      "outlet": "SportsMint Media",
+      "headline": "WPL 2026 Sponsors Watch: Delhi Capitals",
+      "date": "2026-01-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year kit deal from 2024 covering the IPL and WPL sides; Puma is still on the WPL 2026 partner list.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint 2024 report plus WPL 2026 roster."
+    }
+  ]
+}

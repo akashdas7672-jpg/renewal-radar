@@ -1,0 +1,14 @@
+{
+  "id": "swansea-city",
+  "name": "Swansea City",
+  "aliases": [
+    "Swans"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

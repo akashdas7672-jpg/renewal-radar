@@ -1,0 +1,11 @@
+{
+  "id": "wtw",
+  "name": "WTW",
+  "aliases": [
+    "Willis Towers Watson"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "insurance",
+  "risk": []
+}

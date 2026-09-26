@@ -1,0 +1,17 @@
+{
+  "id": "kerala-cricket-league",
+  "name": "Kerala Cricket League",
+  "aliases": [
+    "Federal Bank Kerala Cricket League",
+    "KCL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "kerala-cricket-league",
+  "gender": "men",
+  "owners": [
+    "kerala-cricket-association"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "cmc-markets-everton-women-front-of-shirt-2026",
+  "title": "CMC Markets becomes Everton's front-of-shirt sponsor, including Everton Women",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "cmc-markets",
+  "properties": [
+    "everton-women"
+  ],
+  "seller": "everton-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-01",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.marketscreener.com/news/cmc-markets-announces-multi-year-main-club-partnership-with-everton-fc-ce7f5fddd088fe27",
+      "outlet": "CMC Markets (via MarketScreener)",
+      "headline": "CMC Markets announces multi-year main club partnership with Everton FC",
+      "date": "2026-07-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "CMC Markets' release says it becomes front-of-shirt sponsor across Everton's senior men's, women's and under-21 teams on all kits in a multi-year main club partnership. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: CMC Markets release (republished by MarketScreener)."
+    }
+  ]
+}

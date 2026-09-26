@@ -1,0 +1,72 @@
+{
+  "id": "dream11-kolkata-knight-riders-front-of-shirt",
+  "title": "Dream11 no longer Kolkata Knight Riders' front-of-shirt sponsor after the gaming ban",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "dream11",
+  "properties": [
+    "kolkata-knight-riders"
+  ],
+  "seller": "knight-riders-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Last season on the shirt was IPL 2025; ended after Dream11 stopped paid contests in August 2025. Original term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/kolkata-knight-riders-vida-shirt-sponsor-ipl-dream11-december-2025/",
+      "outlet": "SportsPro",
+      "headline": "Kolkata Knight Riders name Vida new shirt sponsor as Dream11 exits IPL",
+      "date": "2025-12-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://revsportz.in/fantasy-sports-platforms-pulling-out-of-deals-with-ipl-franchises-effects-to-be-felt-in-indian-sporting-ecosystem/",
+      "outlet": "RevSportz",
+      "headline": "Fantasy sports platforms pulling out of deals with IPL franchises — effects to be felt in Indian sporting ecosystem",
+      "date": "2025-08-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kkr.in/",
+      "outlet": "Kolkata Knight Riders",
+      "headline": "Kolkata Knight Riders official website (partners section)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SportsPro lists Kolkata Knight Riders as one of four teams with Dream11 on the shirt front in 2025. RevSportz also named KKR among Dream11's shirt deals, and the KKR website still lists Dream11 (now free-to-play) as an official partner in 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro December 2025 report on the Dream11 exits."
+    }
+  ]
+}

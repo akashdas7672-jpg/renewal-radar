@@ -1,0 +1,101 @@
+{
+  "id": "sky-bet-efl-title-2024",
+  "title": "Sky Bet's EFL title partnership extended to 2028/29",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sky-bet",
+  "properties": [
+    "efl",
+    "efl-championship",
+    "efl-league-one",
+    "efl-league-two"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2023-06-07",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "up to UK£73 million",
+      "amount": 73000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.flutter.com/news-and-insights/press-releases/sky-bet-signs-five-year-title-partnership-extension-with-the-english-football-league/",
+      "outlet": "Flutter Entertainment",
+      "headline": "Sky Bet signs five-year title partnership extension with the English Football League",
+      "date": "2023-06-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.efl.com/news/2023/june/sky-bet-signs-five-year-title-partnership-extension-with-efl/",
+      "outlet": "EFL",
+      "headline": "Sky Bet signs five-year title partnership extension with EFL",
+      "date": "2023-06-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/news/efl-sky-bet-title-sponsor-2029-fee/",
+      "outlet": "SportsPro",
+      "headline": "EFL and Sky Bet agree record 'UK£73m' title sponsorship extension",
+      "date": "2023-06-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Five-year extension of a title partnership first agreed in 2013; Flutter cites a 50% rights-fee increase plus £6m for an EFL community fund. The EFL partners page (undated, accessed 2026-09-26) still lists Sky Bet as title partner.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Flutter and EFL releases, SportsPro value; current listing on the EFL partners page. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

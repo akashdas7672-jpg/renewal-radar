@@ -1,0 +1,22 @@
+{
+  "id": "my11circle",
+  "name": "My11Circle",
+  "aliases": [
+    "Games24x7",
+    "My 11 Circle"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "real-money-gaming",
+  "risk": [
+    {
+      "kind": "real-money-gaming",
+      "restrictions": [
+        "in-proga-2025"
+      ],
+      "note": "Real-money fantasy-sports platform run by Games24x7; told the BCCI it could not continue its IPL official-partner deal after the 2025 Act hit its business.",
+      "sourceUrl": "https://www.sportspro.com/analysis/finance-investment/ipl-2026-commercial-preview-tv-rights-sponsorship-team-sales/"
+    }
+  ],
+  "notes": "Fantasy-sports brand of Games24x7."
+}

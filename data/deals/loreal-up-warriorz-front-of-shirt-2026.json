@@ -1,0 +1,49 @@
+{
+  "id": "loreal-up-warriorz-front-of-shirt-2026",
+  "title": "L'Oréal Professionnel named UP Warriorz title sponsor for WPL 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "loreal",
+  "properties": [
+    "up-warriorz"
+  ],
+  "seller": "capri-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "front-of-shirt",
+  "announced": "2025-12-26",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/up-warriorz-acquire-loreal-professionnel-as-title-sponsor-for-season-4/",
+      "outlet": "SportsMint Media",
+      "headline": "UP Warriorz acquire L'Oréal Professionnel as title sponsor for season 4",
+      "date": "2025-12-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Named title sponsor for the franchise's fourth season; the source does not state the jersey position, and the SportsMint WPL 2026 roster for UP Warriorz does not list the brand.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint announcement report only; placement unconfirmed."
+    }
+  ]
+}

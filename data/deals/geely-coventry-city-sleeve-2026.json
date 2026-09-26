@@ -1,0 +1,60 @@
+{
+  "id": "geely-coventry-city-sleeve-2026",
+  "title": "Geely Auto UK becomes Coventry City's sleeve sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "geely",
+  "properties": [
+    "coventry-city"
+  ],
+  "seller": "coventry-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2026-08-21",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ccfc.co.uk/news/2026/august/21/coventry-city-fc-announces-geely-auto-uk-as-official-sleeve-partner-and-official-vehicle-partner/",
+      "outlet": "Coventry City FC",
+      "headline": "Coventry City FC announces Geely Auto UK as Official Sleeve Partner and Official Vehicle Partner",
+      "date": "2026-08-21",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportcal.com/news/newcastle-coventry-secure-major-sponsorships-ahead-of-new-season/",
+      "outlet": "Sportcal",
+      "headline": "Newcastle, Coventry secure major sponsorships ahead of new season",
+      "date": "2026-08-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Geely Auto logo on the sleeve of all men's first-team playing shirts for 2026/27; also official vehicle partner. Term and value undisclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club headline plus Sportcal."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "stake-everton-front-of-shirt-2022",
+  "title": "Stake front-of-shirt sponsorship of Everton (2022/23–2025/26)",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "stake",
+  "properties": [
+    "everton"
+  ],
+  "seller": "everton-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2022-06-09",
+  "termStart": "2022/23",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "reportedly paying UK£10 million (US$12.6 million) a year",
+      "amount": 10000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro (unattributed report)",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "said to be worth more than £10m a year",
+      "amount": 10000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "City AM",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "Lower bound."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://casinobeats.com/2022/06/09/stake-com-inks-club-record-sponsorship-deal-with-everton-fc/",
+      "outlet": "CasinoBeats",
+      "headline": "Stake.com inks club-record sponsorship deal with Everton FC",
+      "date": "2022-06-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/betting/stake-uk-gambling-betting-licence-investigation-everton-february-2025/",
+      "outlet": "SportsPro",
+      "headline": "Everton shirt sponsor Stake exits UK market amid Gambling Commission investigation",
+      "date": "2025-02-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.cityam.com/everton-line-up-cmc-markets-as-shirt-sponsor-in-30m-deal/",
+      "outlet": "City AM",
+      "headline": "Everton line up CMC Markets as shirt sponsor in £30m deal",
+      "date": "2026-04-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.insideworldfootball.com/2026/07/01/stake-moves-to-everton-sleeve-as-cmc-markets-takes-front-of-shirt-sponsorship/",
+      "outlet": "Inside World Football",
+      "headline": "Stake moves to Everton sleeve as CMC Markets takes front of shirt sponsorship",
+      "date": "2026-07-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Club-record deal; Stake was Everton's principal sponsor for four seasons from 2022/23. Stake moved to the sleeve for 2026/27.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

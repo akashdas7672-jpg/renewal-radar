@@ -1,0 +1,52 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "kragbuzz-sports-up-t20-kit-2026",
+  "title": "KragBuzz Sports becomes clothing partner of three UP T20 League teams",
+  "status": "active",
+  "counterparty": "kragbuzz-sports",
+  "properties": [
+    "noida-kings",
+    "kashi-rudras",
+    "kanpur-superstars"
+  ],
+  "seller": "uttar-pradesh-cricket-association",
+  "competition": "up-t20",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2026-08-27",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/kragbuzz-sports-partners-with-three-up-t20-league-teams-as-official-clothing-partners/",
+      "outlet": "SportsMint Media",
+      "headline": "KragBuzz Sports partners with three UP T20 League teams as official clothing partners",
+      "date": "2026-08-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Official clothing partner for Noida Kings, Kashi Rudras and Kanpur Superstars. Recorded as one deal covering three teams; team operating companies weren’t named, so the league’s association is shown as seller. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "tata-steel",
+  "name": "Tata Steel",
+  "aliases": [],
+  "kind": "company",
+  "country": "IN",
+  "parent": "tata-group",
+  "category": "industrial",
+  "risk": []
+}

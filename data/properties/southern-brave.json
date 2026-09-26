@@ -8,5 +8,8 @@
   "sport": "cricket",
   "competition": "the-hundred",
   "gender": "both",
-  "owners": []
+  "owners": [
+    "gmr-group",
+    "hampshire-cricket"
+  ]
 }

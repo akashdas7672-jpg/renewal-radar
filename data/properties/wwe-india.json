@@ -1,0 +1,12 @@
+{
+  "id": "wwe-india",
+  "name": "WWE (India)",
+  "aliases": ["WWE"],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "wrestling",
+  "competition": "wwe-in",
+  "gender": "both",
+  "owners": ["wwe"]
+}

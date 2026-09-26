@@ -1,0 +1,60 @@
+{
+  "id": "sumup-manchester-united-sleeve-2026",
+  "title": "SumUp becomes Manchester United's sleeve partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sumup",
+  "properties": [
+    "manchester-united"
+  ],
+  "seller": "manchester-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": null,
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.manutd.com/en/news/sumup-is-united-official-sleeve-partner",
+      "outlet": "Manchester United",
+      "headline": "SumUp becomes United's Official Sleeve Partner",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Only the club page's headline could be read (no date shown, so the access date is used); term and value unknown.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club page headline and Score and Change listing."
+    }
+  ]
+}

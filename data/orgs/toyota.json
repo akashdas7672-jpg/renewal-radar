@@ -1,0 +1,12 @@
+{
+  "id": "toyota",
+  "name": "Toyota",
+  "aliases": [
+    "Toyota GB",
+    "Toyota (GB) PLC"
+  ],
+  "kind": "brand",
+  "country": "JP",
+  "category": "automotive",
+  "risk": []
+}

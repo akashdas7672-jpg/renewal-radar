@@ -1,0 +1,100 @@
+{
+  "id": "adidas-manchester-united-kit-2025",
+  "title": "adidas's ten-year Manchester United kit deal to 2035",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adidas",
+  "properties": [
+    "manchester-united"
+  ],
+  "seller": "manchester-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2023-07-31",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "year",
+    "value": "2035"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "at least £900m",
+      "amount": 900000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 10,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Footy Headlines",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "a reported £90 million per season",
+      "amount": 90000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "GiveMeSport (citing reports)",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.manutd.com/en/news/club-statement-adidas-and-man-utd-announce-new-long-term-partnership-extension",
+      "outlet": "Manchester United",
+      "headline": "adidas and United extend long-term partnership",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/2023/07/adidas-manchester-united-extend-adidas-kit-deal-until-2035-in-record-breaking-deal.html",
+      "outlet": "Footy Headlines",
+      "headline": "Manchester United Extend Adidas Deal Until 2035 In Biggest Kit Contract Ever, Surpassing Barcelona and Real Madrid",
+      "date": "2023-07-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Ten-year extension running from 2025 to 2035. The club statement's body and date could not be retrieved, so its source date is the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): club statement headline, Footy Headlines and GiveMeSport."
+    }
+  ]
+}

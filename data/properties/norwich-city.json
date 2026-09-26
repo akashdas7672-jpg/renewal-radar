@@ -1,0 +1,14 @@
+{
+  "id": "norwich-city",
+  "name": "Norwich City",
+  "aliases": [
+    "The Canaries"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

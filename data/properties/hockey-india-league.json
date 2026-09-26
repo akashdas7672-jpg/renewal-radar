@@ -1,0 +1,12 @@
+{
+  "id": "hockey-india-league",
+  "name": "Hockey India League",
+  "aliases": ["HIL"],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "hockey",
+  "competition": "hockey-in",
+  "gender": "both",
+  "owners": ["hockey-india"]
+}

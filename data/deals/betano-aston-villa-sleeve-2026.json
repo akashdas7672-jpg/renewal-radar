@@ -1,0 +1,99 @@
+{
+  "id": "betano-aston-villa-sleeve-2026",
+  "title": "Betano moves to Aston Villa's shirt sleeve",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "betano",
+  "properties": [
+    "aston-villa"
+  ],
+  "seller": "aston-villa-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": null,
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "reportedly doubled to 4 million GBP per season",
+      "amount": 4000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Footy Headlines (unattributed report)",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "£10 million per season",
+      "amount": 10000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "estimate",
+      "producer": "Unattributed estimates cited by Inside World Football",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.insideworldfootball.com/2026/07/24/betano-relocates-from-aston-villa-shirt-front-to-sleeve-patch/",
+      "outlet": "Inside World Football",
+      "headline": "Betano relocates from Aston Villa shirt front to sleeve patch",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/1328198634/aston-villa-announce-record-betano-sleeve-sponsorship.html",
+      "outlet": "Footy Headlines",
+      "headline": "Aston Villa Announce Record Betano Sleeve Sponsorship",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.eegaming.org/latest-news/2026/07/24/143197/aston-villa-extends-betano-partnership-through-2028-29-season/",
+      "outlet": "European Gaming",
+      "headline": "Aston Villa extends Betano partnership through 2028/29 season",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-season extension with Kaizen Gaming that moves Betano from the shirt front to the left sleeve, to the end of 2028/29. Reported values differ widely and none is confirmed by the club.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

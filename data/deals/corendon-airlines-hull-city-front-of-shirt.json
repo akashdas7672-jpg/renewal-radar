@@ -1,0 +1,61 @@
+{
+  "id": "corendon-airlines-hull-city-front-of-shirt",
+  "title": "Corendon Airlines front-of-shirt sponsorship of Hull City",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "corendon-airlines",
+  "properties": [
+    "hull-city"
+  ],
+  "seller": "hull-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published on the sources used."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/3649700196/hull-city-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Hull City 26-27 Third Kit Released",
+      "date": "2026-09-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Corendon is listed as promoted Hull City's 2026/27 shirt sponsor, and its logo appears on the third kit alongside sleeve sponsor McVitie's. The club announcement could not be retrieved; no term or value found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wwe-uk",
+  "name": "WWE (UK)",
+  "aliases": ["WWE"],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "wrestling",
+  "competition": "wwe-uk",
+  "gender": "both",
+  "owners": ["wwe"]
+}

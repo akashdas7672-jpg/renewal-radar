@@ -1,0 +1,10 @@
+{
+  "id": "isl-managing-committee",
+  "name": "ISL Managing Committee (club-led)",
+  "aliases": ["ISL clubs", "ISL SPV"],
+  "kind": "league-operator",
+  "country": "IN",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Club-led body through which the 14 ISL clubs hold and manage the league's commercial rights from 2026-27 under the July 2026 agreement with the AIFF; reported as operating through a special purpose vehicle whose name has not been published."
+}

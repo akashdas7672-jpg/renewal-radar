@@ -1,0 +1,48 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "nivia-isl-supplier-2026",
+  "title": "Nivia Sports retains ISL official ball and equipment rights on a two-year deal",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "nivia",
+  "properties": [
+    "isl"
+  ],
+  "seller": "isl-managing-committee",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "supplier",
+  "announced": "2026-08-13",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2027/28"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://khelnow.com/football/indian-football-nivia-sports-isl-new-deal-official-ball-partner",
+      "outlet": "Khel Now",
+      "headline": "Nivia retains ISL ball rights after beating competition from two foreign brands",
+      "date": "2026-08-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Two-year deal from 2026-27 covering match balls for the league and all 14 clubs plus referee kits and apparel; value undisclosed but Khel Now says it includes a cash component. Nivia beat two foreign brands to keep a role it has held since 2018-19.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Khel Now report; no party release found."
+    }
+  ]
+}

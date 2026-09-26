@@ -1,0 +1,12 @@
+{
+  "id": "formula-1-uk",
+  "name": "Formula 1 (UK & Ireland)",
+  "aliases": ["F1 UK"],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "motorsport",
+  "competition": "formula-1",
+  "gender": "men",
+  "owners": ["formula-1"]
+}

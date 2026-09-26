@@ -1,0 +1,11 @@
+{
+  "id": "manchester-united-fc",
+  "name": "Manchester United Football Club",
+  "aliases": [
+    "Manchester United FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

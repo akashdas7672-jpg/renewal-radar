@@ -1,0 +1,112 @@
+{
+  "id": "puma-manchester-city-kit-2025",
+  "title": "Manchester City extend Puma kit deal to 2035",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "puma",
+  "properties": [
+    "manchester-city"
+  ],
+  "seller": "manchester-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2025-07-15",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2035"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£100 million per-year",
+      "amount": 100000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPN (citing sources)",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "up to £1 billion",
+      "amount": 1000000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 10,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPN (citing sources)",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "Ten-year extension; 'up to' figure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://about.puma.com/en/newsroom/corporate-news/2025/15-07-2025-puma-and-manchester-city-announce-long-term-extension",
+      "outlet": "PUMA",
+      "headline": "PUMA and Manchester City announce long-term extension to successful global partnership",
+      "date": "2025-07-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://global.espn.com/football/story/_/id/45744564/man-city-extend-puma-partnership-10year-1bn-deal-sources",
+      "outlet": "ESPN",
+      "headline": "Man City extend Puma partnership in 10-year £1bn deal - sources",
+      "date": "2025-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/news/manchester-city-puma-kit-manufacturer-deal-extension-july-2025/",
+      "outlet": "SportsPro",
+      "headline": "Manchester City sign 'UK£1bn' Puma kit deal extension",
+      "date": "2025-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Puma's release calls it a long-term extension without terms; ESPN's sources put it at ten years to 2035. The partnership began in 2019/20.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Puma release plus ESPN and SportsPro reporting."
+    }
+  ]
+}

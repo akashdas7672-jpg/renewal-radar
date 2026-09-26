@@ -1,0 +1,108 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "₹1.10 crore annually",
+      "amount": 11000000,
+      "currency": "INR",
+      "basis": "per-season",
+      "component": "participation fee per club",
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "Paid by each of the 14 clubs to the AIFF in two ₹55 lakh instalments; the AIFF also receives 10% of the league's net profits."
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "isl-managing-committee-isl-media-rights-2026",
+  "title": "AIFF hands ISL commercial rights to the clubs in a four-year club-led model",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "isl-managing-committee",
+  "properties": [
+    "isl"
+  ],
+  "seller": "aiff",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-07-08",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Reported as a four-year arrangement; end date not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/article/aiff-isl-clubs-outline-club-led-commercial-model-for-indian-super-league",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF, ISL clubs outline club-led commercial model for Indian Super League",
+      "date": "2026-07-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-isl-2026-27-participation-fee-deadlines-revealed",
+      "outlet": "Khel Now",
+      "headline": "How much are clubs paying AIFF for ISL 2026-27? Participation fee, deadlines revealed",
+      "date": "2026-07-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://revsportz.in/aiff-has-asked-all-14-clubs-to-confirm-participation-and-pay-the-first-instalment-of-%E2%82%B955-lakh-by-july-20/",
+      "outlet": "RevSportz",
+      "headline": "AIFF has asked all 14 clubs to confirm participation and pay the first instalment of ₹55 lakh by July 20",
+      "date": "2026-07-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://khelnow.com/football/indian-football-isl-media-right-one-bid",
+      "outlet": "Khel Now",
+      "headline": "ISL receives only one bid for next four-season media rights cycle",
+      "date": "2026-08-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://khelnow.com/football/indian-football-isl-clubs-zee-sony-media-right",
+      "outlet": "Khel Now",
+      "headline": "Zee & Sony Sports in direct talks with ISL clubs over media rights",
+      "date": "2026-08-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Clubs hold the ISL's commercial rights through a special purpose vehicle while the AIFF keeps regulatory control, replacing the FSDL-era model after the March 2026 rights tender. The clubs' four-season media-rights tender drew one bid and talks with Zee and Sony were reported in August 2026; no 2026-27 broadcaster had been announced by 26 September 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: AIFF release; fee and term from Khel Now and RevSportz."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "crex-delhi-premier-league-t20-official-partner-2026",
+  "title": "CREX joins the Delhi Premier League 2026 as official fan engagement partner",
+  "status": "active",
+  "counterparty": "crex",
+  "properties": [
+    "delhi-premier-league-t20"
+  ],
+  "seller": "delhi-district-cricket-association",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2026-08-03",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afaqs.com/news/mktg/crex-joins-delhi-premier-league-2026-as-official-fan-engagement-partner-12222868",
+      "outlet": "afaqs!",
+      "headline": "CREX joins Delhi Premier League 2026 as official fan engagement partner",
+      "date": "2026-08-03",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/crex-deal-highlights-delhi-premier-leagues-growing-commercial-appeal/",
+      "outlet": "SportsMint Media",
+      "headline": "CREX deal highlights Delhi Premier League’s growing commercial appeal",
+      "date": "2026-08-03",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Official fan engagement partner. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (afaqs, SportsMint)."
+    }
+  ]
+}

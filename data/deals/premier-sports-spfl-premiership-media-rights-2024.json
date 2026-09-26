@@ -1,0 +1,48 @@
+{
+  "id": "premier-sports-spfl-premiership-media-rights-2024",
+  "title": "Premier Sports' live Scottish Premiership rights (20, now 22, matches a season)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "premier-sports",
+  "properties": [
+    "spfl-premiership"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl-premiership",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "STV describes a five-season contract signed in 2024; end season not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://news.stv.tv/sport/premier-sports-seal-deal-to-extend-league-cup-sponsorship-until-2031",
+      "outlet": "STV News",
+      "headline": "Premier Sports seal deal to extend League Cup sponsorship until 2031",
+      "date": "2025-07-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Rights to live Premiership matches in the UK and Ireland, raised from 20 to 22 a season in July 2025 with two post-split bottom-six games. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: STV report."
+    }
+  ]
+}

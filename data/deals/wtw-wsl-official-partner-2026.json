@@ -1,0 +1,51 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "wtw-wsl-official-partner-2026",
+  "title": "WTW becomes official insurance partner of the WSL and WSL 2",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "wtw",
+  "properties": [
+    "wsl",
+    "wsl2"
+  ],
+  "dealType": "official-partner",
+  "announced": "2026-09-02",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wslfootball.com/news/wtw-and-wsl-football-join-forces",
+      "outlet": "WSL Football",
+      "headline": "WTW and WSL Football join forces",
+      "date": "2026-09-02",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Multi-year partnership that includes developing insurance products for female athletes. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: WSL Football release."
+    }
+  ]
+}

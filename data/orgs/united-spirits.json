@@ -1,0 +1,14 @@
+{
+  "id": "united-spirits",
+  "name": "United Spirits",
+  "aliases": [
+    "United Spirits Limited",
+    "USL"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "parent": "diageo",
+  "category": "alcohol",
+  "risk": [],
+  "notes": "Diageo's Indian subsidiary; owned Royal Challengers Bengaluru until the 2026 sale."
+}

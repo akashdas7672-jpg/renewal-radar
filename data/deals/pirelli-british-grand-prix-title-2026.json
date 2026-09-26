@@ -1,0 +1,60 @@
+{
+  "id": "pirelli-british-grand-prix-title-2026",
+  "title": "Pirelli is title sponsor of the 2026 British Grand Prix",
+  "status": "expired",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "pirelli",
+  "properties": [
+    "british-grand-prix"
+  ],
+  "seller": "formula-1",
+  "country": "UK",
+  "sport": "motorsport",
+  "competition": "formula-1",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2025-10-31",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2026",
+    "note": "Announced for the 2026 race only, held at Silverstone on 5 July 2026; no later term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://press.pirelli.com/in-2026-pirelli-will-sponsor-the-longest-running-races-in-the-history-of-the-championship--the-formula-1-british-and-italian-grands-prix/",
+      "outlet": "Pirelli",
+      "headline": "In 2026, Pirelli will sponsor the longest-running races in the history of the championship – the FORMULA 1 BRITISH AND ITALIAN GRANDS PRIX",
+      "date": "2025-10-31",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.formula1.com/en/racing/2026/great-britain",
+      "outlet": "Formula 1",
+      "headline": "FORMULA 1 PIRELLI BRITISH GRAND PRIX 2026",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Pirelli, F1's tyre supplier, took the British and Italian Grand Prix titles for 2026 after Qatar Airways titled the 2024 and 2025 British races. Neither source says whether the title was sold by Formula 1 or by Silverstone (seller recorded as Formula 1); the F1 event page shows no publication date, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (watchlist): verified from the Pirelli release and the Formula 1 event page."
+    }
+  ]
+}

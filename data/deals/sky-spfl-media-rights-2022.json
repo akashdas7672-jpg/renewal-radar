@@ -1,0 +1,76 @@
+{
+  "id": "sky-spfl-media-rights-2022",
+  "title": "Sky Sports' SPFL broadcast extension to 2029",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sky",
+  "properties": [
+    "spfl",
+    "spfl-premiership"
+  ],
+  "seller": "spfl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2022-09-27",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2029",
+    "note": "Four-year extension 'until 2029'."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£150 million",
+      "amount": 150000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 4,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro (reported figure)",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://spfl.co.uk/news/press-release-new-deal-with-sky-sports",
+      "outlet": "SPFL",
+      "headline": "Press Release: New deal with Sky Sports",
+      "date": "2022-09-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/broadcast-ott/media-rights/spfl-sky-sport-tv-deal-2029-ppv/",
+      "outlet": "SportsPro",
+      "headline": "SPFL and Sky Sports agree '£150m' broadcast rights extension",
+      "date": "2022-09-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Up to 60 exclusive live SPFL matches a season from 2024/25, plus SWPL coverage. The SPFL did not publish a value; SportsPro's figure is reported.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SPFL release and SportsPro value."
+    }
+  ]
+}

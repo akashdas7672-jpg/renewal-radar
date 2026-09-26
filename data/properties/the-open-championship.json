@@ -1,0 +1,13 @@
+{
+  "id": "the-open-championship",
+  "name": "The Open",
+  "aliases": ["The Open Championship", "British Open"],
+  "formerNames": [],
+  "kind": "event",
+  "country": "UK",
+  "sport": "golf",
+  "competition": "golf-uk",
+  "gender": "men",
+  "owners": ["the-r-and-a"],
+  "website": "https://www.theopen.com/"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "navi-mumbai-t20-mumbai",
+  "name": "Navi Mumbai (T20 Mumbai League franchise)",
+  "aliases": [
+    "Navi Mumbai franchise"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "t20-mumbai",
+  "gender": "men",
+  "owners": [
+    "aspect-sports"
+  ]
+}

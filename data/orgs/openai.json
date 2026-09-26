@@ -1,0 +1,9 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "aliases": ["ChatGPT"],
+  "kind": "brand",
+  "country": "US",
+  "category": "technology",
+  "risk": []
+}

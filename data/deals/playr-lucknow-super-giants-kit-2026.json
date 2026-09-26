@@ -1,0 +1,49 @@
+{
+  "id": "playr-lucknow-super-giants-kit-2026",
+  "title": "playR takes over as Lucknow Super Giants' kit partner for 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "playr",
+  "properties": [
+    "lucknow-super-giants"
+  ],
+  "seller": "rpsg-group",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-lucknow-super-giants/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Lucknow Super Giants",
+      "date": "2026-05-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "playR took over as official clothing partner and made the 2026 kits. Announcement date and term not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint 2026 roster."
+    }
+  ]
+}

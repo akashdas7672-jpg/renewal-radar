@@ -1,0 +1,11 @@
+{
+  "id": "federal-bank",
+  "name": "Federal Bank",
+  "aliases": [
+    "The Federal Bank"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "banking-finance",
+  "risk": []
+}

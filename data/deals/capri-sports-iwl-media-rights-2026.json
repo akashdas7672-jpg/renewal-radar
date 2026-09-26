@@ -1,0 +1,123 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "₹150 crore for a 20-year cycle",
+      "amount": 1500000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 20,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "RevSportz",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "Bid value when bids were opened on 27 Mar 2026 (15 years plus optional five); the AIFF's September 2026 release gives no figure."
+    },
+    {
+      "id": "f2",
+      "stated": "₹4.54 crore",
+      "amount": 45400000,
+      "currency": "INR",
+      "basis": "per-season",
+      "component": "year one",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s4"
+      ],
+      "note": "Year-one commitment in the bid."
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "capri-sports-iwl-media-rights-2026",
+  "title": "Capri Sports takes 15-year commercial rights to the Indian Women's League and IWL 2",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "capri-sports",
+  "properties": [
+    "iwl"
+  ],
+  "seller": "aiff",
+  "competition": "iwl",
+  "gender": "women",
+  "dealType": "media-rights",
+  "announced": "2026-09-22",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "15-year partnership; start and end dates not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/article/aiff-capri-sports-enter-15-year-partnership-to-strengthen-iwl-and-iwl-2",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF, Capri Sports enter 15-year partnership to strengthen IWL and IWL 2",
+      "date": "2026-09-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.the-aiff.com/article/aiff-opens-bids-for-commercial-rights-of-club-competitions",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF opens bids for RFP for commercial rights of club competitions",
+      "date": "2026-03-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://revsportz.in/aiff-opens-commercial-rights-bids-%E2%82%B92129-crore-offer-from-genius-sports-leads-race/",
+      "outlet": "RevSportz",
+      "headline": "AIFF Opens Commercial Rights Bids; ₹2,129 Crore Offer from Genius Sports Leads Race",
+      "date": "2026-03-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://khelnow.com/football/indian-football-isl-genius-sports-capri-sports-iwl-rights",
+      "outlet": "Khel Now",
+      "headline": "Genius Sports bids highest for ISL; Capri Sports secure IWL commercial rights",
+      "date": "2026-03-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://theshillongtimes.com/2026/03/28/rs-2100-cr-bid-leads-isl-rights-race/",
+      "outlet": "The Shillong Times (agencies)",
+      "headline": "Rs 2100 cr bid leads ISL rights race",
+      "date": "2026-03-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Covers the commercial development and marketing rights of the IWL and IWL 2; Capri Sports was the only bidder for the women's package.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: AIFF partnership release; bid figures from RevSportz and Khel Now."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sun-tv-network",
+  "name": "Sun TV Network",
+  "aliases": [
+    "Sun TV Network Limited",
+    "Sun Group"
+  ],
+  "kind": "broadcaster",
+  "country": "IN",
+  "category": "media-broadcast",
+  "risk": [],
+  "notes": "Chennai-based media group; owns Sunrisers Hyderabad (IPL) and 100% of Sunrisers Leeds (The Hundred)."
+}

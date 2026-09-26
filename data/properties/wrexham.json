@@ -1,0 +1,14 @@
+{
+  "id": "wrexham",
+  "name": "Wrexham",
+  "aliases": [
+    "Wrexham AFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

@@ -1,0 +1,63 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "a nominal amount of Rs 100",
+      "amount": 100,
+      "currency": "INR",
+      "basis": "total",
+      "form": "cash",
+      "producedBy": "party",
+      "producer": "Tata Steel (reported by PTI)",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Token consideration for Tata Steel's equity in Jamshedpur Football & Sporting Private Limited."
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "churchill-brothers-fc-jamshedpur-fc-ownership-2026",
+  "title": "Tata Steel transfers Jamshedpur FC and its ISL licence to Churchill Brothers for ₹100",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "churchill-brothers-fc",
+  "properties": [
+    "jamshedpur-fc"
+  ],
+  "seller": "tata-steel",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-08-14",
+  "termStart": "2026-09",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity transfer; no term."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://thebridge.in/sports-market/tata-steel-transfer-jamshedpur-fc-ownership-churchill-brothers-57261",
+      "outlet": "The Bridge (PTI)",
+      "headline": "Tata Steel transfers Jamshedpur FC ownership to Churchill Brothers",
+      "date": "2026-08-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "The transfer of Tata Steel's shares in Jamshedpur Football & Sporting Pvt Ltd includes the ISL sporting licence, 12 players and two coaches, and is subject to conditions including AIFF approvals. Churchill Brothers were set to take the place in ISL 2026-27, taking over player and staff contracts from 1 September 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: PTI report of Tata Steel's statement."
+    }
+  ]
+}

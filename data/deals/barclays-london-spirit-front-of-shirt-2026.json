@@ -1,0 +1,50 @@
+{
+  "id": "barclays-london-spirit-front-of-shirt-2026",
+  "title": "Barclays becomes London Spirit’s principal partner and shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "barclays",
+  "properties": [
+    "london-spirit"
+  ],
+  "seller": "london-spirit-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2026-01-19",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/london-spirit-barclays-nike-shirt-kit-sponsorship-the-hundred-ecb-january-2026/",
+      "outlet": "SportsPro",
+      "headline": "London Spirit make Barclays and Nike first sponsors under new ownership",
+      "date": "2026-01-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "One of the first team-sold shirt deals after the ECB handed front-of-shirt inventory to the teams; Barclays is already premier sponsor of Lord’s. The report does not split men’s and women’s teams, so the team-wide gender is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from SportsPro."
+    }
+  ]
+}

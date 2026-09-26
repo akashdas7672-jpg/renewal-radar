@@ -1,0 +1,60 @@
+{
+  "id": "puma-royal-challengers-bengaluru-kit",
+  "title": "Puma makes Royal Challengers Bengaluru's matchday shirt",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "puma",
+  "properties": [
+    "royal-challengers-bengaluru"
+  ],
+  "seller": "royal-challengers-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/puma-india-launches-rcbeverywhere-featuring-virat-patidar-more/",
+      "outlet": "SportsMint Media",
+      "headline": "PUMA India launches #RCBEverywhere featuring Virat, Patidar & more",
+      "date": "2026-04-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.royalchallengers.com/",
+      "outlet": "Royal Challengers Bengaluru",
+      "headline": "Royal Challengers Bengaluru official website (partners section)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Puma produced the 2026 RCB matchday shirt; the RCB website lists Puma as an associate partner. Start date and term not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint report plus RCB website."
+    }
+  ]
+}

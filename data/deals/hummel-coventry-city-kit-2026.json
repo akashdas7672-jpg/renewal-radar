@@ -1,0 +1,72 @@
+{
+  "id": "hummel-coventry-city-kit-2026",
+  "title": "Coventry City extend hummel kit deal for Premier League return",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "hummel",
+  "properties": [
+    "coventry-city"
+  ],
+  "seller": "coventry-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2026-04-24",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "long-term"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ccfc.co.uk/news/2026/april/24/coventry-city-extend-long-term-partnership-with-hummel/",
+      "outlet": "Coventry City FC",
+      "headline": "Coventry City extend long-term partnership with hummel",
+      "date": "2026-04-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.insideworldfootball.com/2026/04/27/coventry-city-extend-hummel-kit-deal-ahead-return-premier-league/",
+      "outlet": "Inside World Football",
+      "headline": "Coventry City extend hummel kit deal ahead of their return to the Premier League",
+      "date": "2026-04-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Long-term extension ahead of the club's promotion season; terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club headline plus Inside World Football."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "rupay",
+  "name": "RuPay",
+  "aliases": [],
+  "kind": "brand",
+  "country": "IN",
+  "category": "fintech-payments",
+  "risk": [],
+  "notes": "Card network run by the National Payments Corporation of India."
+}

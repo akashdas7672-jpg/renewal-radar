@@ -13,5 +13,7 @@
   "sport": "cricket",
   "competition": "the-hundred",
   "gender": "both",
-  "owners": []
+  "owners": [
+    "sun-tv-network"
+  ]
 }

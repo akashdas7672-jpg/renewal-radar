@@ -1,0 +1,13 @@
+{
+  "id": "loreal",
+  "name": "L'Oréal",
+  "aliases": [
+    "L'Oréal Professionnel",
+    "L'Oreal Professionnel",
+    "L'Oreal"
+  ],
+  "kind": "brand",
+  "country": "FR",
+  "category": "fmcg",
+  "risk": []
+}

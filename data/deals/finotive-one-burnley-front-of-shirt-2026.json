@@ -1,0 +1,52 @@
+{
+  "id": "finotive-one-burnley-front-of-shirt-2026",
+  "title": "Finotive One's Burnley front-of-shirt deal, ended after 42 days",
+  "status": "terminated",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "finotive-one",
+  "properties": [
+    "burnley"
+  ],
+  "seller": "burnley-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-03",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Announced as a one-year agreement."
+  },
+  "endedOn": "2026-08-14",
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.insideworldfootball.com/2026/08/18/burnley-ditch-shirt-sponsor-after-just-42-days/",
+      "outlet": "Inside World Football",
+      "headline": "Burnley ditch shirt sponsor after just 42 days",
+      "date": "2026-08-18",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [
+    "96-com-burnley-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "One-year front-of-shirt and training-wear deal with a retail trading provider, terminated after 42 days without a public reason. The end date is taken as 14 Aug 2026, when Burnley named Vertu as replacement.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tech-titans",
+  "name": "Tech Titans",
+  "aliases": [
+    "Cricket Investor Holdings Limited"
+  ],
+  "kind": "investor",
+  "country": "US",
+  "category": "investment-firm",
+  "risk": [],
+  "notes": "Consortium of Silicon Valley tech entrepreneurs (bidding vehicle Cricket Investor Holdings Limited); holds 49% of London Spirit. Country reflects the consortium’s Silicon Valley base as described by ESPNcricinfo."
+}

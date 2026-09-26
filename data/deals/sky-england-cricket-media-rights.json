@@ -1,0 +1,77 @@
+{
+  "id": "sky-england-cricket-media-rights",
+  "title": "Sky holds UK rights to English cricket through 2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sky",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2028"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£1.1 billion (US$1.48 billion) four-year deal",
+      "amount": 1100000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 4,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/broadcast-ott/ecb-chair-richard-thompson-tv-sky-bbc-october-2025/",
+      "outlet": "SportsPro",
+      "headline": "ECB sees digital clips as important as live FTA cricket ahead of next broadcast deal",
+      "date": "2025-10-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/about/who-we-are/our-partners",
+      "outlet": "ECB",
+      "headline": "Our partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Sky’s current ECB deal runs through 2028, and England home Tests have been exclusively on pay-TV since 2006. The ECB was preparing for the next rights cycle in October 2025.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from SportsPro and the ECB partner page."
+    }
+  ]
+}

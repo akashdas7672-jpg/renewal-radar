@@ -1,0 +1,30 @@
+{
+  "id": "ministry-of-youth-affairs-and-sports-indian-grand-prix-hosting",
+  "title": "India's sports minister says the Indian Grand Prix will return; F1 says not in 2027",
+  "status": "intent",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "ministry-of-youth-affairs-and-sports",
+  "properties": ["indian-grand-prix"],
+  "seller": "formula-1",
+  "country": "IN",
+  "sport": "motorsport",
+  "competition": "formula-1-in",
+  "gender": "men",
+  "dealType": "hosting",
+  "announced": "2026-04-13",
+  "termStart": null,
+  "expiry": { "precision": "undisclosed", "note": "No hosting agreement exists. The minister first named 2027 at the Buddh International Circuit; by July 2026 he was reported to be targeting a race by 2028." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://www.outlookindia.com/sports/formula-1/india-grand-prix-2027-formula-one-comeback-plan-mansukh-mandaviya", "outlet": "Outlook India", "headline": "Formula One Return To India Gains Government Backing; Sources Say Unlikely For 2027", "date": "2026-04-13", "kind": "outlet", "claim": "intent", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://sports.yahoo.com/articles/f1-responds-shock-2027-indian-151515403.html", "outlet": "The Independent (via Yahoo Sports)", "headline": "F1 responds to shock 2027 Indian Grand Prix claim from government minister", "date": "2026-04-13", "kind": "outlet", "claim": "denies", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s3", "url": "https://www.planetf1.com/news/f1-india-2027-race-ruled-out-buddh-circuit-return-denied", "outlet": "PlanetF1", "headline": "F1 rules out India 2027 return despite Buddh circuit comeback claims", "date": "2026-04-13", "kind": "outlet", "claim": "denies", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s4", "url": "https://www.outlookindia.com/sports/sports-ministry-grants-nsf-status-to-fmsci-india-f1-return-2028", "outlet": "Outlook India", "headline": "India's F1 push: NSF Status Granted To Motor-Sport Body FMSCI By Sports Ministry", "date": "2026-07-24", "kind": "outlet", "claim": "intent", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Sports minister Mansukh Mandaviya said an Indian Grand Prix would return in 2027 with government help on the tax issues that ended the 2011-13 race; an F1 spokesperson told The Independent it won't race there in 2027. The Adani Group, set to acquire the Buddh circuit, has also signalled interest.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): minister's claim (Outlook India) against F1's on-record denial (The Independent, PlanetF1); derives Disputed." }]
+}

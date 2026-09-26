@@ -1,0 +1,61 @@
+{
+  "id": "adidas-aston-villa-kit-2024",
+  "title": "adidas becomes Aston Villa kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adidas",
+  "properties": [
+    "aston-villa"
+  ],
+  "seller": "aston-villa-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2024-05-21",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.insideworldfootball.com/2024/05/21/aston-villa-confirm-adidas-new-multi-year-kit-deal-beginning-next-season/",
+      "outlet": "Inside World Football",
+      "headline": "Aston Villa confirm Adidas for new multi-year kit deal beginning next season",
+      "date": "2024-05-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.givemesport.com/premier-league-kit-manufacturers-2026-27/",
+      "outlet": "GiveMeSport",
+      "headline": "Premier League Kit Manufacturers 2026/27",
+      "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year deal from 2024/25 replacing Castore; described as a club record but no value given.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Inside World Football; 2026/27 supplier confirmed by GiveMeSport."
+    }
+  ]
+}

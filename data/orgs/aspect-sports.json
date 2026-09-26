@@ -1,0 +1,13 @@
+{
+  "id": "aspect-sports",
+  "name": "Aspect Sports",
+  "aliases": [
+    "Aspects Sports"
+  ],
+  "kind": "franchise-group",
+  "country": "XX",
+  "parent": "aspect-global-ventures",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Headquarters not stated in the sources used; SportzPower spells it \"Aspects Sports\"."
+}

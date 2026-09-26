@@ -1,0 +1,11 @@
+{
+  "id": "everton-fc",
+  "name": "Everton Football Club",
+  "aliases": [
+    "Everton FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

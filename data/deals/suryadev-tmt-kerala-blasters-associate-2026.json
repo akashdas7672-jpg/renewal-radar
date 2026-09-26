@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "suryadev-tmt-kerala-blasters-associate-2026",
+  "title": "Suryadev TMT named Kerala Blasters' official associate partner",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "suryadev-tmt",
+  "properties": [
+    "kerala-blasters"
+  ],
+  "seller": "kerala-blasters-fc",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "associate",
+  "announced": "2026-01-17",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2025-26 season; still listed as an associate partner on the club site in September 2026."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://keralablastersfc.in/suryadev-tmt-appointed-official-associate-partner-of-kerala-blasters-fc/",
+      "outlet": "Kerala Blasters FC",
+      "headline": "Suryadev TMT Appointed Official Associate Partner of Kerala Blasters FC",
+      "date": "2026-01-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.keralablastersfc.in/",
+      "outlet": "Kerala Blasters FC",
+      "headline": "Kerala Blasters FC official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Associate partnership built around fan and community initiatives; no fee disclosed. The undated club partner list (s2) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Kerala Blasters release."
+    }
+  ]
+}

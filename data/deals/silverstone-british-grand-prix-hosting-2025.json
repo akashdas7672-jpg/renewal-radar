@@ -1,0 +1,28 @@
+{
+  "id": "silverstone-british-grand-prix-hosting-2025",
+  "title": "Silverstone keeps the British Grand Prix to 2034 with a 10-year extension",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "silverstone",
+  "properties": ["british-grand-prix"],
+  "seller": "formula-1",
+  "country": "UK",
+  "sport": "motorsport",
+  "competition": "formula-1",
+  "gender": "men",
+  "dealType": "hosting",
+  "announced": "2024-02-08",
+  "termStart": "2025",
+  "expiry": { "precision": "year", "value": "2034", "note": "Formula 1: the race stays on the calendar until 2034 inclusive." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://www.formula1.com/en/latest/article/british-grand-prix-to-enter-ninth-decade-with-new-10-year-deal-through-2034.42KhYNFxQuktQQs1OnSnUL", "outlet": "Formula 1", "headline": "British Grand Prix to enter ninth decade with new 10-year deal through 2034", "date": "2024-02-08", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://www.silverstone.co.uk/news/silverstone-confirmed-home-formula-1-british-grand-prix-until-2034", "outlet": "Silverstone", "headline": "SILVERSTONE CONFIRMED AS HOME OF THE FORMULA 1 BRITISH GRAND PRIX UNTIL 2034", "date": "2024-02-08", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Ten-year hosting extension agreed by Formula 1 with promoter Silverstone and its owner, the British Racing Drivers' Club; the 2024 race was the last under the previous deal. No fee was disclosed.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Formula 1 and Silverstone releases." }]
+}

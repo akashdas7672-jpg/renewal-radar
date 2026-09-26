@@ -1,0 +1,13 @@
+{
+  "id": "vida",
+  "name": "Vida",
+  "aliases": [
+    "VIDA"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "parent": "hero-motocorp",
+  "category": "automotive",
+  "risk": [],
+  "notes": "Electric-scooter brand of Hero MotoCorp."
+}

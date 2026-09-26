@@ -1,0 +1,61 @@
+{
+  "id": "football-manager-efl-official-partner-2025",
+  "title": "EFL and Football Manager extend licensing partnership for FM26",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "football-manager",
+  "properties": [
+    "efl"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2025-09-24",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Extension term not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.footballmanager.com/news/efl-and-football-manager-extend-winning-partnership",
+      "outlet": "Football Manager",
+      "headline": "EFL and Football Manager Extend Winning Partnership",
+      "date": "2025-09-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Keeps all 72 EFL clubs and five competitions licensed in Football Manager 26; the EFL lists Football Manager as an Official Supporter.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Football Manager release and EFL partners listing. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

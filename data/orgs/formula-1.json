@@ -1,0 +1,11 @@
+{
+  "id": "formula-1",
+  "name": "Formula 1",
+  "aliases": ["Formula One Group", "Formula One World Championship Limited", "FOM", "F1"],
+  "kind": "league-operator",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://corp.formula1.com/",
+  "notes": "Commercial rights holder of the FIA Formula One World Championship, run from London; ultimately owned by Liberty Media."
+}

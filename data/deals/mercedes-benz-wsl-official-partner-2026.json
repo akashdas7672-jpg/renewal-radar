@@ -1,0 +1,51 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "mercedes-benz-wsl-official-partner-2026",
+  "title": "Mercedes-Benz UK named official automotive partner of WSL Football",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "mercedes-benz",
+  "properties": [
+    "wsl",
+    "wsl2"
+  ],
+  "dealType": "official-partner",
+  "announced": "2026-01-07",
+  "termStart": "2026-01-07",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wslfootball.com/news/mercedes-benz-uk-named-official-automotive-partner-of-wsl-football",
+      "outlet": "WSL Football",
+      "headline": "Mercedes-Benz UK named Official Automotive Partner of WSL Football",
+      "date": "2026-01-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Exclusive multi-year deal covering both tiers; Mercedes-Benz UK also presented the first WSL promotion play-off. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: WSL Football release."
+    }
+  ]
+}

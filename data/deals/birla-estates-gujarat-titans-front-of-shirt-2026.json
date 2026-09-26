@@ -1,0 +1,84 @@
+{
+  "id": "birla-estates-gujarat-titans-front-of-shirt-2026",
+  "title": "Birla Estates replaces Dream11 as Gujarat Titans' principal sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "birla-estates",
+  "properties": [
+    "gujarat-titans"
+  ],
+  "seller": "torrent-group",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-11-13",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/gujarat-titans-announce-birla-estates-as-principal-sponsor-ahead-of-ipl-2026/",
+      "outlet": "SportsMint Media",
+      "headline": "Gujarat Titans announce Birla Estates as principal sponsor ahead of IPL 2026",
+      "date": "2025-11-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/kolkata-knight-riders-vida-shirt-sponsor-ipl-dream11-december-2025/",
+      "outlet": "SportsPro",
+      "headline": "Kolkata Knight Riders name Vida new shirt sponsor as Dream11 exits IPL",
+      "date": "2025-12-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-gujarat-titans/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Gujarat Titans",
+      "date": "2026-05-30",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [
+    "dream11-gujarat-titans-front-of-shirt"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Logo on the front of the GT jersey from IPL 2026; term and value not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint announcement report, SportsPro context and 2026 rosters."
+    }
+  ]
+}

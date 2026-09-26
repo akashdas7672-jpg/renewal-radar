@@ -1,0 +1,11 @@
+{
+  "id": "fortune",
+  "name": "Fortune",
+  "aliases": [
+    "Fortune Foods"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "food-beverage",
+  "risk": []
+}

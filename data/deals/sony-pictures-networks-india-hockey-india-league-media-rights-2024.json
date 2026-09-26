@@ -1,0 +1,27 @@
+{
+  "id": "sony-pictures-networks-india-hockey-india-league-media-rights-2024",
+  "title": "Sony Sports Network signs three-year Hockey India League TV deal",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "sony-pictures-networks-india",
+  "properties": ["hockey-india-league"],
+  "seller": "hockey-india",
+  "country": "IN",
+  "sport": "hockey",
+  "competition": "hockey-in",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2024-12-13",
+  "termStart": "2024-12-28",
+  "expiry": { "precision": "year", "value": "2027", "note": "Three-year pact from 28 December 2024; exact end date not published." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://sportsmintmedia.com/sony-sports-network-and-hil-sign-three-year-telecast-deal/", "outlet": "SportsMint Media", "headline": "Sony Sports Network and HIL sign three-year telecast deal", "date": "2024-12-13", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Television rights to the men's and women's leagues on Sony Sports Ten channels in English, Hindi, Tamil and Telugu. No fee disclosed; a Hockey India release was not found.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from SportsMint Media." }]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "red-bull-leeds-united-front-of-shirt",
+  "title": "Red Bull front-of-shirt sponsorship of Leeds United",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "red-bull",
+  "properties": [
+    "leeds-united"
+  ],
+  "seller": "leeds-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published on the sources used."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.footyheadlines.com/3013327813/leeds-united-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Leeds United 26-27 Third Kit Released",
+      "date": "2026-08-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Red Bull is listed as Leeds' 2026/27 shirt sponsor and its logo sits across the chest of the third kit. No term or value found on the sources used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

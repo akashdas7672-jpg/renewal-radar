@@ -1,0 +1,59 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "star-cement-i-league-title-2026",
+  "title": "Star Cement signs as title sponsor of the Indian Football League (formerly I-League) 2025-26",
+  "status": "expired",
+  "origin": "news",
+  "counterparty": "star-cement",
+  "properties": [
+    "i-league"
+  ],
+  "seller": "aiff",
+  "competition": "i-league",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2026-03-11",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/article/indian-football-league-lays-a-strong-foundation-for-the-future-with-star-cement",
+      "outlet": "All India Football Federation",
+      "headline": "Indian Football League lays a strong foundation for the future with Star Cement",
+      "date": "2026-03-11",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.the-aiff.com/article/indian-football-league-to-begin-on-february-27",
+      "outlet": "All India Football Federation",
+      "headline": "Indian Football League to begin on February 27",
+      "date": "2026-02-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "The AIFF says Star Cement signed on 11 March 2026 as title sponsor for the 2025-26 season of the second-tier league, which the AIFF now calls the Indian Football League; no fee or later renewal was published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: AIFF release."
+    }
+  ]
+}

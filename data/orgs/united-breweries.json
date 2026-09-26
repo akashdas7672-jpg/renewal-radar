@@ -1,0 +1,13 @@
+{
+  "id": "united-breweries",
+  "name": "United Breweries",
+  "aliases": [
+    "United Breweries Limited",
+    "UBL"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "alcohol",
+  "risk": [],
+  "notes": "Brewer of Kingfisher; part of Heineken."
+}

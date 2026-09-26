@@ -1,0 +1,11 @@
+{
+  "id": "herbalife",
+  "name": "Herbalife",
+  "aliases": [
+    "Herbalife India"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "fmcg",
+  "risk": []
+}

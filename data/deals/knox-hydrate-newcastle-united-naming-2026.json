@@ -1,0 +1,62 @@
+{
+  "id": "knox-hydrate-newcastle-united-naming-2026",
+  "title": "KNOX Hydrate takes naming rights to Newcastle's training ground",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "knox-hydrate",
+  "properties": [
+    "darsley-park",
+    "newcastle-united"
+  ],
+  "seller": "newcastle-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "naming",
+  "announced": "2026-06-23",
+  "termStart": "2026-07-01",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.newcastleunited.com/en/news/knox-hydrate-front-of-shirt-partnership",
+      "outlet": "Newcastle United",
+      "headline": "Newcastle United announces monumental three-year front-of-shirt partnership with Knox Hydrate",
+      "date": "2026-06-23",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/features/sponsorship-marketing/premier-league-shirt-sponsors-palace-newcastle-temporal-knox-betting/",
+      "outlet": "SportsPro",
+      "headline": "'A really trusted asset class': Why Palace and Newcastle's shirt sponsors are backing the Premier League's post-betting era",
+      "date": "2026-09-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Part of the three-year front-of-shirt deal: Darsley Park became 'The Knox' from 1 July 2026, the club's first training-ground naming partner. No separate value published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Newcastle release and SportsPro."
+    }
+  ]
+}

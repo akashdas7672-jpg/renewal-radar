@@ -1,0 +1,72 @@
+{
+  "id": "bolt-ventures-royal-challengers-bengaluru-ownership-2026",
+  "title": "Consortium led by David Blitzer buys Royal Challengers Bengaluru from Diageo",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "bolt-ventures",
+  "properties": [
+    "royal-challengers-bengaluru"
+  ],
+  "seller": "united-spirits",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-03-25",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "US$1.78 billion",
+      "amount": 1780000000,
+      "currency": "USD",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/finance-investment/ipl-rcb-rajasthan-royals-cricket-sale-march-2026/",
+      "outlet": "SportsPro",
+      "headline": "Blitzer consortium acquires IPL's RCB for US$1.8bn as Rajasthan Royals 'sold' for US$1.6bn",
+      "date": "2026-03-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/finance-investment/royal-challengers-bengaluru-sale-ownership-diageo-ipl-february-2026/",
+      "outlet": "SportsPro",
+      "headline": "Royal Challengers Bengaluru sale 'launched' by Diageo",
+      "date": "2026-02-03",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Blitzer's Bolt Ventures leads a group with Blackstone, the Aditya Birla Group and The Times of India Group, taking over from Diageo (via United Spirits). Whether the WPL side is included was not confirmed in the sources seen.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro reports on the sale launch and completion."
+    }
+  ]
+}

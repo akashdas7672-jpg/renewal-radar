@@ -1,0 +1,11 @@
+{
+  "id": "city-football-group",
+  "name": "City Football Group",
+  "aliases": ["CFG", "City Football Group Limited"],
+  "kind": "franchise-group",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://www.cityfootballgroup.com/",
+  "notes": "Manchester-based multi-club group that owns Manchester City."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wwe",
+  "name": "WWE",
+  "aliases": ["World Wrestling Entertainment"],
+  "kind": "league-operator",
+  "country": "US",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://corporate.wwe.com/",
+  "notes": "Part of TKO Group Holdings."
+}

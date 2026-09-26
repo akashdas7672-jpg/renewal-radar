@@ -1,0 +1,46 @@
+{
+  "id": "dream11-india-cricket-men-front-of-shirt-2023",
+  "title": "Dream11's Team India lead (jersey) sponsorship ends under the online gaming law",
+  "status": "terminated",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "dream11",
+  "properties": ["india-cricket-men"],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2023-07-01",
+  "termStart": "2023-07",
+  "expiry": { "precision": "undisclosed", "note": "Three-year term from July 2023 per the BCCI release; ended early in August 2025." },
+  "endedOn": "2025-08-25",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "₹358 crore",
+      "amount": 3580000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 3,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Storyboard18",
+      "sourceIds": ["s3", "s4"],
+      "note": "SportsPro and WION report the same total. Per-match splits differ by outlet (Storyboard18: ₹3 crore per home match and ₹1 crore per away game; DNA India: Rs 4 crore for each game), so they are not recorded as separate figures."
+    }
+  ],
+  "sources": [
+    { "id": "s1", "url": "https://www.bcci.tv/articles/2023/news/55556010/bcci-announces-dream11-as-the-new-team-india-lead-sponsor", "outlet": "BCCI", "headline": "BCCI announces Dream11 as the new Team India Lead Sponsor", "date": "2023-07-01", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://www.wionews.com/sports/online-gaming-bill-will-not-indulge-with-such-organisations-in-future-bcci-ends-partnership-with-dream-11-1756113547718", "outlet": "WION", "headline": "'Will not indulge with such organisations in future' - BCCI ends partnership with Dream 11", "date": "2025-08-25", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s3", "url": "https://www.storyboard18.com/how-it-works/bcci-cannot-continue-sponsorship-with-dream11-exploring-alternatives-secretary-devajit-saikia-79557.htm", "outlet": "Storyboard18", "headline": "“BCCI cannot continue sponsorship with Dream11, exploring alternatives\": Secretary Devajit Saikia", "date": "2025-08-25", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s4", "url": "https://www.sportspro.com/news/bcci-dream11-indian-cricket-title-jersey-sponsorship-withdrawal-august-2025/", "outlet": "SportsPro", "headline": "BCCI ends ‘US$40.8m’ Dream11 jersey sponsorship deal", "date": "2025-08-26", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s5", "url": "https://www.bcci.tv/articles/2025/news/55556259/bcci-announces-apollo-tyres-as-new-lead-sponsor-of-team-india", "outlet": "BCCI", "headline": "BCCI announces Apollo Tyres as new lead Sponsor of Team India", "date": "2025-09-16", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": ["2023", "2024", "2025"],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "BCCI secretary Devajit Saikia said on 25 Aug 2025 that the board and Dream11 were ending the deal after the Promotion and Regulation of Online Gaming Bill, 2025 passed. The 2023 release names 'Team India' and does not say whether the women's side was covered.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill: BCCI 2023 release, Saikia statement via WION/Storyboard18, SportsPro value." }]
+}

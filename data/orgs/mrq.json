@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "MrQ Casino"
+  ],
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Online casino brand; became AFC Bournemouth's sleeve sponsor and official online casino partner for 2026/27, where gambling branding is still permitted."
+    }
+  ],
+  "id": "mrq",
+  "name": "MrQ",
+  "kind": "brand",
+  "country": "UK",
+  "category": "betting"
+}

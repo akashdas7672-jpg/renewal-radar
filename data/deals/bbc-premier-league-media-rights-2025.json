@@ -1,0 +1,59 @@
+{
+  "id": "bbc-premier-league-media-rights-2025",
+  "title": "BBC's Premier League highlights rights, 2025/26 to 2028/29",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "bbc",
+  "properties": [
+    "premier-league"
+  ],
+  "seller": "premier-league",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2023-12-04",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.premierleague.com/news/3807882",
+      "outlet": "Premier League",
+      "headline": "Premier League completes sales process for UK live rights & free-to-air highlights",
+      "date": "2023-12-04",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/broadcast-ott/premier-league-tv-rights-deal-sky-tnt-amazon-2025-2029/",
+      "outlet": "SportsPro",
+      "headline": "Premier League TV rights sold for record UK£6.7bn as Sky keeps lion's share of domestic coverage",
+      "date": "2023-12-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Free-to-air highlights of all 380 matches a season plus digital rights; Match of the Day stays the highlights home. No separate value published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (media rights): Premier League release and SportsPro."
+    }
+  ]
+}

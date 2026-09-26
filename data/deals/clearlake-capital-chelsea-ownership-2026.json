@@ -1,0 +1,63 @@
+{
+  "id": "clearlake-capital-chelsea-ownership-2026",
+  "title": "Clearlake buys Boehly and Walter's Chelsea stakes",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "clearlake-capital",
+  "properties": [
+    "chelsea"
+  ],
+  "seller": "chelsea-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no expiry."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£950m",
+      "amount": 950000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Financial Times (as reported by SportsPro)",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "For a combined 25 per cent stake."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/finance-investment/chelsea-owner-todd-boehly-clearlake-mark-walter-stake-sell/",
+      "outlet": "SportsPro",
+      "headline": "Boehly's Chelsea era over after 'UK£950m' stake sale to Clearlake Capital",
+      "date": "2026-09-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Co-owners Todd Boehly and Mark Walter (the actual sellers; the club org stands in as seller) sell their combined 25% to Clearlake, taking it to 61.5%. SportsPro cites a UK£5bn valuation including debt.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro, citing the Financial Times."
+    }
+  ]
+}

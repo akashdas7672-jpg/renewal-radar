@@ -1,0 +1,60 @@
+{
+  "id": "kraken-tottenham-hotspur-sleeve-2024",
+  "title": "Kraken is Tottenham Hotspur's sleeve partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "kraken",
+  "properties": [
+    "tottenham-hotspur"
+  ],
+  "seller": "tottenham-hotspur-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2024-07-16",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.tottenhamhotspur.com/news/2024/july/tottenham-hotspur-partners-with-crypto-platform-kraken/",
+      "outlet": "Tottenham Hotspur",
+      "headline": "Tottenham Hotspur partners with Crypto Platform Kraken",
+      "date": "2024-07-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Official sleeve partner for men's and women's teams from 2024/25; term and value not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Spurs release; 2026/27 sleeve listed by Score and Change."
+    }
+  ]
+}

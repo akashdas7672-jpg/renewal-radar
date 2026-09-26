@@ -1,0 +1,114 @@
+{
+  "id": "my11circle-ipl-official-partner-2024",
+  "title": "My11Circle exits its IPL official-partner (fantasy) deal after the Online Gaming Act",
+  "status": "terminated",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "my11circle",
+  "properties": [
+    "ipl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2024-03-20",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "year",
+    "value": "2028",
+    "note": "Original five-year term from IPL 2024; ended early."
+  },
+  "endedOn": "2025-09-06",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "Rs 625 crore",
+      "amount": 6250000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 5,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Storyboard18",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "₹125 crore",
+      "amount": 1250000000,
+      "currency": "INR",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "OB News",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.iplt20.com/news/3995/my11circle-angel-one-rupay-ceat-join-forces-as-official-partners-for-tata-ipl",
+      "outlet": "IPLT20.com",
+      "headline": "My11Circle, Angel One, RuPay & CEAT join forces as Official Partners for TATA IPL",
+      "date": "2024-03-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.storyboard18.com/quantum-brief/my11circle-becomes-the-official-partner-for-ipl-outbidding-dream11-27071.htm",
+      "outlet": "Storyboard18",
+      "headline": "My11Circle becomes the official partner for IPL outbidding Dream11",
+      "date": "2024-03-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.obnews.co/Index/newsDetail/id/11896598.html?val=ad3e7fc59ec6a7dad3f02fd7e66e315b",
+      "outlet": "OB News",
+      "headline": "My11Circle to step aside from IPL Sponsorships",
+      "date": "2025-09-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.sportspro.com/analysis/finance-investment/ipl-2026-commercial-preview-tv-rights-sponsorship-team-sales/",
+      "outlet": "SportsPro",
+      "headline": "The business of the IPL 2026: Cricket's billion-dollar juggernaut enters a new commercial era",
+      "date": "2026-03-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024",
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "BCCI announced a five-year deal in 2024; a BCCI official later said My11Circle could not continue after the 2025 Act hit its business (endedOn is the first report of the exit). SportsPro's US$14.7m a year looks like a dollar conversion of the rupee figure, so it is not recorded separately.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: IPLT20.com 2024 release, Storyboard18 figure, OB News exit report, SportsPro context."
+    }
+  ]
+}

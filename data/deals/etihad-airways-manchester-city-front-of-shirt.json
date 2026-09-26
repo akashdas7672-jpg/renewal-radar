@@ -1,0 +1,61 @@
+{
+  "id": "etihad-airways-manchester-city-front-of-shirt",
+  "title": "Etihad Airways front-of-shirt sponsorship of Manchester City",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "etihad-airways",
+  "properties": [
+    "manchester-city"
+  ],
+  "seller": "manchester-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published on the sources used."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Etihad Airways is listed as Manchester City's shirt sponsor for 2025/26 and 2026/27. No term or value found on the sources used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

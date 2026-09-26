@@ -1,0 +1,21 @@
+{
+  "id": "bc-game",
+  "name": "BC.GAME",
+  "aliases": [
+    "BC Game"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Online gaming platform; Leicester City's release says its services are not accessible to users in the UK and cites safer-gambling initiatives.",
+      "sourceUrl": "https://www.lcfc.com/pages/en/media-article/leicester-city-lcfc-bc-game-official-principal-partner"
+    }
+  ],
+  "notes": "HQ country not stated in the sources used."
+}

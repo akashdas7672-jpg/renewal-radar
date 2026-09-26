@@ -1,0 +1,12 @@
+{
+  "id": "marex",
+  "name": "Marex",
+  "aliases": [
+    "Marex Group"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "banking-finance",
+  "risk": [],
+  "notes": "Financial services platform."
+}

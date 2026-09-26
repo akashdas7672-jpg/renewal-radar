@@ -1,0 +1,12 @@
+{
+  "id": "manchester-super-giants-cricket",
+  "name": "Manchester Super Giants (team company)",
+  "aliases": [
+    "Manchester Originals"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Operating company of the Manchester Super Giants Hundred teams; 70% RPSG, 30% Lancashire."
+}

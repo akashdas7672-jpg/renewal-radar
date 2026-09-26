@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "fancode-delhi-premier-league-t20-media-rights-2026",
+  "title": "FanCode wins digital streaming rights for the Delhi Premier League 2026",
+  "status": "active",
+  "counterparty": "fancode",
+  "properties": [
+    "delhi-premier-league-t20"
+  ],
+  "seller": "delhi-district-cricket-association",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": "2026-07-27",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.outlookindia.com/sports/cricket/delhi-premier-league-2026-streaming-rights-partner-fancode-spokesperson-comments",
+      "outlet": "Outlook India",
+      "headline": "Delhi Premier League 2026 Streaming: FanCode To Stream All 57 DPL Matches",
+      "date": "2026-07-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/fancode-lands-delhi-premier-league-2026-streaming-rights/",
+      "outlet": "SportsMint Media",
+      "headline": "FanCode lands Delhi Premier League 2026 streaming rights",
+      "date": "2026-07-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Digital streaming of all 57 matches (44 men’s, 13 women’s). FanCode belongs to Dream Sports, Dream11’s parent; FanCode itself is a streaming service, not a real-money game. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (Outlook, SportsMint)."
+    }
+  ]
+}

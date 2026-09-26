@@ -1,0 +1,19 @@
+{
+  "id": "sbotop",
+  "name": "SBOTOP",
+  "aliases": [],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand; Fulham's front-of-shirt sponsor until the end of 2025/26.",
+      "sourceUrl": "https://www.insideworldfootball.com/2026/07/22/clickhouse-land-on-front-of-fulham-shirt-as-betting-sponsorships-end/"
+    }
+  ]
+}

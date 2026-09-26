@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "visit-rwanda-aston-villa-women-front-of-shirt-2026",
+  "title": "Visit Rwanda becomes Aston Villa's front-of-shirt partner, including Aston Villa Women",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "visit-rwanda",
+  "properties": [
+    "aston-villa-women"
+  ],
+  "seller": "aston-villa-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-14",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://visitrwanda.com/visit-rwanda-and-aston-villa-launch-landmark-front-of-shirt-partnership/",
+      "outlet": "Visit Rwanda",
+      "headline": "Visit Rwanda and Aston Villa Launch Landmark Front of Shirt Partnership",
+      "date": "2026-07-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.avfc.co.uk/news/2026/july/14/news-aston-villa-announce-visit-rwanda-partnership/",
+      "outlet": "Aston Villa",
+      "headline": "Aston Villa announce Visit Rwanda partnership",
+      "date": "2026-07-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Club-wide deal: Visit Rwanda says its branding appears on the playing shirts of Villa's men's, women's and youth teams. Any reported value relates to the whole club deal, so none is attached here.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Visit Rwanda release (Villa release seen in search results; page body did not load)."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "efl-league-two",
+  "name": "EFL League Two",
+  "aliases": [
+    "Sky Bet League Two"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": []
+}

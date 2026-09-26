@@ -1,0 +1,119 @@
+{
+  "id": "cain-international-trent-rockets-ownership-2025",
+  "title": "Cain International and Ares take 49% of Trent Rockets",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "cain-international",
+  "properties": [
+    "trent-rockets"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-10",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "around £80 million",
+      "amount": 80000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPNcricinfo (‘understands’)",
+      "sourceIds": [
+        "s5"
+      ],
+      "component": "100% valuation",
+      "note": "Valuation of the whole team, not the price of the 49% stake."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/4413484/the-hundred-team-partnerships-completed",
+      "outlet": "ECB",
+      "headline": "The Hundred team partnerships completed",
+      "date": "2025-12-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://cainint.com/news-and-insights/cain-and-ares-enter-exclusivity-to-acquire-significant-stake-in-trent-rockets/",
+      "outlet": "Cain",
+      "headline": "Cain and Ares Enter Exclusivity to Acquire Significant Stake in Trent Rockets",
+      "date": "2025-02-11",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://africa.espn.com/cricket/story/_/id/43793627/todd-boehly-beats-kkr-owners-trent-rockets-stake",
+      "outlet": "ESPNcricinfo",
+      "headline": "Todd Boehly beats KKR owners to Trent Rockets stake",
+      "date": "2025-02-11",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Cain International (backed by Chelsea co-owner Todd Boehly) and Ares Management credit funds bought the ECB’s 49%, while Nottinghamshire keeps 51%. The ECB says the deal completed in October 2025, after the other six.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Cain release and ECB releases; valuation from ESPNcricinfo."
+    }
+  ]
+}

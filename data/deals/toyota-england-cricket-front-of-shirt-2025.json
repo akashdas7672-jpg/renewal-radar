@@ -1,0 +1,74 @@
+{
+  "id": "toyota-england-cricket-front-of-shirt-2025",
+  "title": "Toyota becomes England cricket’s principal partner and shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "toyota",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2025-04-17",
+  "termStart": "2025-05-01",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://mag.toyota.co.uk/toyota-cricket/",
+      "outlet": "Toyota GB",
+      "headline": "Toyota is principal partner of England and Wales cricket",
+      "date": "2025-04-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/analysis/stadiums-and-venues/ashes-2025-26-england-australia-broadcasters-sponsors-business-cricket-ecb/",
+      "outlet": "SportsPro",
+      "headline": "The Ashes: Breaking down the business of cricket’s oldest rivalry",
+      "date": "2025-11-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ecb.co.uk/about/who-we-are/our-partners",
+      "outlet": "ECB",
+      "headline": "Our partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025",
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Toyota’s name is on all England men’s, women’s and disability kits from 1 May 2025, replacing Cinch. Announced before the backfill window; still the ECB’s lead partner in 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Toyota GB’s announcement, SportsPro and the ECB partner page."
+    }
+  ]
+}

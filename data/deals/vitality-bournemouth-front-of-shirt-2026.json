@@ -1,0 +1,74 @@
+{
+  "id": "vitality-bournemouth-front-of-shirt-2026",
+  "title": "Vitality becomes Bournemouth's front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "vitality",
+  "properties": [
+    "bournemouth"
+  ],
+  "seller": "bournemouth-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-12-12",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afcb.co.uk/news/2025/december/12/afc-bournemouth-proud-to-announce-vitality-as-front-of-shirt-sponsor/",
+      "outlet": "AFC Bournemouth",
+      "headline": "AFC Bournemouth proud to announce Vitality as front-of-shirt sponsor",
+      "date": "2025-12-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/2025/12/gambling-sponsor-ban-bournemouth.html",
+      "outlet": "Footy Headlines",
+      "headline": "Gambling Sponsor Ban: Bournemouth Announces New Main Shirt Sponsor",
+      "date": "2025-12-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2025/12/15/vitality-adds-shirt-sponsorship-stadium-naming-rights-bournemouth/",
+      "outlet": "Inside World Football",
+      "headline": "Vitality adds shirt sponsorship to stadium naming rights at Bournemouth",
+      "date": "2025-12-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "bj88-bournemouth-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Stadium naming-rights partner since 2015 moves onto the shirt front from 2026/27 in a multi-year deal, replacing BJ88. No value given.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

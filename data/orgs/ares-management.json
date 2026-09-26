@@ -1,0 +1,13 @@
+{
+  "id": "ares-management",
+  "name": "Ares Management",
+  "aliases": [
+    "Ares",
+    "Ares Management Credit funds"
+  ],
+  "kind": "investor",
+  "country": "US",
+  "category": "investment-firm",
+  "risk": [],
+  "notes": "US alternative investment manager; co-investor with Cain International in Trent Rockets."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "stake",
+  "name": "Stake",
+  "aliases": [
+    "Stake.com"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Crypto casino and sportsbook. Its GB site, run under a white-label by TGP Europe, closed in March 2025, and Inside World Football reported in July 2026 that Stake holds no licence to serve Great Britain.",
+      "sourceUrl": "https://www.insideworldfootball.com/2026/07/17/uk-clubs-face-regulator-ban-on-unlicensed-casino-sponsorships/"
+    }
+  ]
+}

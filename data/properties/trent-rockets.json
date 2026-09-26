@@ -8,5 +8,9 @@
   "sport": "cricket",
   "competition": "the-hundred",
   "gender": "both",
-  "owners": []
+  "owners": [
+    "cain-international",
+    "ares-management",
+    "nottinghamshire-ccc"
+  ]
 }

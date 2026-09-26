@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "origin": "news",
+  "country": "IN",
+  "sport": "cricket",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "rosterSeasons": [
+    "2026"
+  ],
+  "id": "aditya-birla-group-mp-league-t20-title-2026",
+  "title": "Aditya Birla Group becomes title sponsor of the Madhya Pradesh League (MPL T20 Scindia Cup)",
+  "status": "active",
+  "counterparty": "aditya-birla-group",
+  "properties": [
+    "mp-league-t20"
+  ],
+  "seller": "madhya-pradesh-cricket-association",
+  "competition": "mp-league",
+  "gender": "both",
+  "dealType": "title",
+  "announced": "2026-05-25",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named; no term stated"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/aditya-birla-group-strengthens-regional-cricket-push-with-mpl-t20-deal/",
+      "outlet": "SportsMint Media",
+      "headline": "Aditya Birla Group strengthens regional cricket push with MPL T20 deal",
+      "date": "2026-05-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Title sponsor for the 2026 men’s and women’s league. The 2025 title sponsor was Adani Group, with AISECT as presenting sponsor (per MediaBrief); neither is a gaming brand. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

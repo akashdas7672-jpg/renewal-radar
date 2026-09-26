@@ -1,0 +1,72 @@
+{
+  "id": "rexel-uk-efl-official-partner-2025",
+  "title": "Rexel and Denmans become Official Electrical Wholesaler of the EFL",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "rexel-uk",
+  "properties": [
+    "efl"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2025-07-14",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.efl.com/news/2025/july/14/rexel-and-denmans-announce-electrifying-partnership-with-efl/",
+      "outlet": "EFL",
+      "headline": "Rexel and Denmans announce electrifying partnership with EFL",
+      "date": "2025-07-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.insideworldfootball.com/2025/07/15/rexel-denmans-deal-sparks-efl-grassroots-programme/",
+      "outlet": "Inside World Football",
+      "headline": "Rexel and Denmans deal sparks EFL grassroots programme",
+      "date": "2025-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Official Supporter tier covering the 2025/26 and 2026/27 seasons, with grassroots kit donations. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: EFL release (headline/date), Inside World Football terms, EFL partners listing. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

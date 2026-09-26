@@ -1,0 +1,74 @@
+{
+  "id": "1892-holdings-liverpool-ownership-2026",
+  "title": "FSG sells a 30% Liverpool stake to 1892 Holdings",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "1892-holdings",
+  "properties": [
+    "liverpool"
+  ],
+  "seller": "fenway-sports-group",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "ownership",
+  "announced": "2026-08-14",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no expiry."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£1.65 billion",
+      "amount": 1650000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "SportsPro",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Price of a 30 per cent minority stake; SportsPro puts the club's valuation at UK£5.5bn."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/finance-investment/fsg-cashes-in-but-what-next-for-liverpool-after-bezos-consortiums-uk1-65bn-deal/",
+      "outlet": "SportsPro",
+      "headline": "FSG cashes in but what next for Liverpool after Bezos consortium's UK£1.65bn deal?",
+      "date": "2026-08-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/analysis/finance-investment/premier-league-2026-27-season-tv-rights-sponsors-finances-valuations/",
+      "outlet": "SportsPro",
+      "headline": "US$7bn team valuations, a streaming pilot and sponsor overhaul: The business of the 2026/27 Premier League season",
+      "date": "2026-08-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Definitive agreement for a minority stake, subject to approval; consortium includes Jeff Bezos, Amit Bhatia and Eduardo Saverin's family office. FSG keeps day-to-day control.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro reporting of the FSG announcement (club statement not retrievable)."
+    }
+  ]
+}

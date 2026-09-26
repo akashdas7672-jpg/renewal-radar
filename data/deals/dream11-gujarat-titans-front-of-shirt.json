@@ -1,0 +1,50 @@
+{
+  "id": "dream11-gujarat-titans-front-of-shirt",
+  "title": "Dream11 no longer Gujarat Titans' front-of-shirt sponsor after the gaming ban",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "dream11",
+  "properties": [
+    "gujarat-titans"
+  ],
+  "seller": "torrent-group",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Last season on the shirt was IPL 2025; ended after Dream11 stopped paid contests in August 2025. Original term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/kolkata-knight-riders-vida-shirt-sponsor-ipl-dream11-december-2025/",
+      "outlet": "SportsPro",
+      "headline": "Kolkata Knight Riders name Vida new shirt sponsor as Dream11 exits IPL",
+      "date": "2025-12-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SportsPro lists Gujarat Titans as one of four teams with Dream11 on the shirt front in 2025.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro December 2025 report on the Dream11 exits."
+    }
+  ]
+}

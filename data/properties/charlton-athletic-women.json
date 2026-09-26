@@ -1,0 +1,14 @@
+{
+  "id": "charlton-athletic-women",
+  "name": "Charlton Athletic Women",
+  "aliases": [
+    "Charlton Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": []
+}

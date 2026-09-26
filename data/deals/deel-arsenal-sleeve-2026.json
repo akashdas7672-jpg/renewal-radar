@@ -1,0 +1,98 @@
+{
+  "id": "deel-arsenal-sleeve-2026",
+  "title": "Deel becomes Arsenal's sleeve sponsor from 2026/27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "deel",
+  "properties": [
+    "arsenal"
+  ],
+  "seller": "arsenal-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2026-05-14",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "£18m-a-year",
+      "amount": 18000000,
+      "currency": "GBP",
+      "basis": "per-year",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Daily Cannon (citing unnamed reports)",
+      "sourceIds": [
+        "s4"
+      ],
+      "note": "Reported base value; bonuses reportedly could take it to £25m."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.arsenal.com/news/deel-and-arsenal-announce-sleeve-partnership",
+      "outlet": "Arsenal FC",
+      "headline": "Deel and Arsenal announce multi-year sleeve partnership",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.deel.com/blog/deel-and-arsenal-announce-multi-year-sleeve-partnership/",
+      "outlet": "Deel",
+      "headline": "Deel and Arsenal announce multi-year sleeve partnership",
+      "date": "2026-05-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/arsenal-deel-shirt-sleeve-sponsorship-visit-rwanda-may-2026/",
+      "outlet": "SportsPro",
+      "headline": "Arsenal swaps Visit Rwanda for Deel in new sleeve partnership",
+      "date": "2026-05-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://sports.yahoo.com/articles/arsenal-announce-sleeve-partnership-092000410.html",
+      "outlet": "Daily Cannon (via Yahoo Sports)",
+      "headline": "Arsenal announce new sleeve partnership",
+      "date": "2026-05-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Multi-year deal with Deel's logo on the left sleeve of home, away and third shirts, replacing Visit Rwanda. The arsenal.com release shows no publication date, so its source date is the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Arsenal and Deel releases, SportsPro and Daily Cannon."
+    }
+  ]
+}

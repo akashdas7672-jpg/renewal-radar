@@ -1,0 +1,11 @@
+{
+  "id": "tcs",
+  "name": "Tata Consultancy Services",
+  "aliases": ["TCS"],
+  "kind": "brand",
+  "country": "IN",
+  "parent": "tata-group",
+  "category": "technology",
+  "risk": [],
+  "website": "https://www.tcs.com/"
+}

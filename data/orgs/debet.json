@@ -1,0 +1,19 @@
+{
+  "id": "debet",
+  "name": "DEBET",
+  "aliases": [],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Wolves described DEBET as one of Southeast Asia's fastest-growing gaming platforms, offering sports betting and casino products.",
+      "sourceUrl": "https://www.wolves.co.uk/news/club/20240611-debet-become-principal-partner-in-record-deal/"
+    }
+  ]
+}

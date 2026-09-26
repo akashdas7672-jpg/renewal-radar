@@ -1,0 +1,61 @@
+{
+  "id": "tata-group-wpl-title-2023",
+  "title": "Tata Group holds WPL title sponsorship for 2023–2027",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "tata-group",
+  "properties": [
+    "wpl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "title",
+  "announced": null,
+  "termStart": "2023",
+  "expiry": {
+    "precision": "year",
+    "value": "2027"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/wpl-tata-group-title-sponsor-ipl-bcci/",
+      "outlet": "SportsPro",
+      "headline": "WPL names Tata Group as title sponsor ahead of inaugural season",
+      "date": "2023-02-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wplt20.com/en/news/104/1289",
+      "outlet": "WPLT20.com (BCCI)",
+      "headline": "Women’s Premier League onboards new commercial partners for 2026–27 seasons",
+      "date": "2025-11-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Five-season agreement running until 2027; value not disclosed. The November 2025 BCCI release still lists Tata as title partner.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsPro 2023 report plus the 2025 WPL release."
+    }
+  ]
+}

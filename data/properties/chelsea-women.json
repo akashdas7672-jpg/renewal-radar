@@ -1,0 +1,15 @@
+{
+  "id": "chelsea-women",
+  "name": "Chelsea Women",
+  "aliases": [
+    "Chelsea FC Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "chelsea"
+}

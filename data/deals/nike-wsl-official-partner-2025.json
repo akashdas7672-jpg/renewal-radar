@@ -1,0 +1,63 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "nike-wsl-official-partner-2025",
+  "title": "Nike becomes official partner of the WSL, WSL 2 and League Cup",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "nike",
+  "properties": [
+    "wsl",
+    "wsl2",
+    "players-cup"
+  ],
+  "dealType": "official-partner",
+  "announced": "2025-09-03",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "multi-year"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wslfootball.com/news/wsl-football-and-nike-agree-transformative-partnership",
+      "outlet": "WSL Football",
+      "headline": "WSL Football and Nike agree transformative partnership to support athletes to compete at their best",
+      "date": "2025-09-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wslfootball.com/news/the-2026-27-official-match-balls",
+      "outlet": "WSL Football",
+      "headline": "The 2026/27 official match balls",
+      "date": "2026-08-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Nike supplies boots and goalkeeper gloves to players without personal deals and league-branded merchandise; from 2026/27 it also supplies the official match balls. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: WSL Football releases."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "scottish-league-cup",
+  "name": "Scottish League Cup",
+  "aliases": [
+    "Premier Sports Cup"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "UK",
+  "sport": "football",
+  "competition": "spfl",
+  "gender": "men",
+  "owners": []
+}

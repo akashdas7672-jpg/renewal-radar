@@ -1,0 +1,62 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "nivia-india-football-men-kit",
+  "title": "Nivia listed as the AIFF's kit partner for India's national teams",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "nivia",
+  "properties": [
+    "india-football-men",
+    "india-football-women"
+  ],
+  "seller": "aiff",
+  "competition": "aiff-india",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No announcement or term found."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF official website (Our Sponsors: Nivia, Kit Partner)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.niviasports.com/collections/indian-football-team-jersey-collection",
+      "outlet": "Nivia Sports",
+      "headline": "Indian Football Team Jersey Collection",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "The AIFF lists Nivia as its kit partner (without naming teams) and Nivia sells India home, away and training jerseys, but no announcement, start date or terms were found. Both listings are undated and carry the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): AIFF sponsor listing and Nivia store listing."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "william-hill",
+  "name": "William Hill",
+  "aliases": [
+    "William Hill (evoke plc)"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Bookmaker; title sponsor and Official Betting Partner of the SPFL from 2024/25.",
+      "sourceUrl": "https://spfl.co.uk/news/william-hill-and-spfl-agree-landmark-title-spons"
+    }
+  ]
+}

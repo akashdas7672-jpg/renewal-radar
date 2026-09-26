@@ -1,0 +1,11 @@
+{
+  "id": "liverpool-fc",
+  "name": "Liverpool Football Club",
+  "aliases": [
+    "Liverpool FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

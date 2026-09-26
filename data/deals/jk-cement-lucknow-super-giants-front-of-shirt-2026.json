@@ -1,0 +1,84 @@
+{
+  "id": "jk-cement-lucknow-super-giants-front-of-shirt-2026",
+  "title": "JK Super Cement becomes Lucknow Super Giants' principal sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "jk-cement",
+  "properties": [
+    "lucknow-super-giants"
+  ],
+  "seller": "rpsg-group",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-02-25",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.lucknowsupergiants.in/news/lucknow-super-giants-jk-super-cement-partnership-principal-sponsor-ipl-2026",
+      "outlet": "Lucknow Super Giants",
+      "headline": "Two Giants of Uttar Pradesh Unite: JK Super Cement Announced as Principal Sponsor for Lucknow Super Giants",
+      "date": "2026-02-25",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.lucknowsupergiants.in/news/lucknow-super-giants-new-jersey-and-colours-tata-ipl-2026",
+      "outlet": "Lucknow Super Giants",
+      "headline": "LSG unveils a new Jersey: A promise worn on the heart",
+      "date": "2026-02-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sportsmintmedia.com/ipl-2026-sponsors-watch-lucknow-super-giants/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL 2026 Sponsors Watch: Lucknow Super Giants",
+      "date": "2026-05-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.outlookindia.com/sports/cricket/ipl-2026-team-title-main-sponsors-tv-channels-live-streaming-details-indian-premier-league",
+      "outlet": "Outlook India",
+      "headline": "IPL 2026: Complete List Of Team Sponsors, TV Broadcasters And Streaming Platforms",
+      "date": "2026-03-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [
+    "dream11-lucknow-super-giants-front-of-shirt"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "JK Super Cement takes the front-of-jersey slot for IPL 2026; term and value not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: LSG releases, SportsMint and Outlook India rosters."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "manchester-united-women",
+  "name": "Manchester United Women",
+  "aliases": [
+    "Man Utd Women"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "manchester-united"
+}

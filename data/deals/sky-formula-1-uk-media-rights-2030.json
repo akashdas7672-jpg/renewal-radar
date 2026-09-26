@@ -1,0 +1,28 @@
+{
+  "id": "sky-formula-1-uk-media-rights-2030",
+  "title": "Sky extends exclusive Formula 1 rights in the UK and Ireland to 2034",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "sky",
+  "properties": ["formula-1-uk"],
+  "seller": "formula-1",
+  "country": "UK",
+  "sport": "motorsport",
+  "competition": "formula-1",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-05-06",
+  "termStart": "2030",
+  "expiry": { "precision": "year", "value": "2034", "note": "Formula 1 says the UK&I partnership runs through the 2034 season (inclusive)." },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://www.formula1.com/en/latest/article/f1-and-sky-agree-new-long-term-partnership-across-uk-ireland-and-italy.Yd2VK2z6QxZkrR6zH2ssr", "outlet": "Formula 1", "headline": "F1 and Sky agree new long-term partnership across UK, Ireland, and Italy", "date": "2026-05-06", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" },
+    { "id": "s2", "url": "https://www.skygroup.sky/en-gb/article/sky-and-formula-1-agree-long-term-partnership-across-uk-ireland-and-italy", "outlet": "Sky Group", "headline": "Sky and Formula 1 agree long-term partnership across UK, Ireland and Italy", "date": "2026-05-06", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "A five-season extension of Sky's exclusive UK and Ireland deal, taking it through 2034; highlights of every race and the British Grand Prix live stay free-to-air. No fee was disclosed; Sky Italia's separate extension runs to 2032.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Formula 1 and Sky Group releases." }]
+}

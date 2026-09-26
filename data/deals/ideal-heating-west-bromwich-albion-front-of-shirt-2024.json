@@ -1,0 +1,48 @@
+{
+  "id": "ideal-heating-west-bromwich-albion-front-of-shirt-2024",
+  "title": "Ideal Heating's West Brom principal sponsorship extended to 2026/27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ideal-heating",
+  "properties": [
+    "west-bromwich-albion"
+  ],
+  "seller": "west-bromwich-albion-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2023-12-21",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wba.co.uk/news/ideal-heating-sign-record-breaking-extension-principal-sponsor",
+      "outlet": "West Bromwich Albion",
+      "headline": "Ideal Heating sign-up for record-breaking extension as Principal Sponsor",
+      "date": "2023-12-21",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-year extension taking Ideal Heating to a ninth season as West Brom's front-of-shirt sponsor, the club's longest-standing. Up for renewal after 2026/27; no fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: West Bromwich Albion release."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "sun-tv-network-sunrisers-leeds-ownership-2025",
+  "title": "Sun TV Network buys 100% of Northern Superchargers, renamed Sunrisers Leeds",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sun-tv-network",
+  "properties": [
+    "sunrisers-leeds"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "ownership",
+  "announced": "2025-02-13",
+  "termStart": "2025-07-30",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Equity stake; no fixed term"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "GBP 100.5 million",
+      "amount": 100500000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "cash",
+      "producedBy": "party",
+      "producer": "Sun TV Network board disclosure, as reported by HDFC Sky",
+      "sourceIds": [
+        "s3"
+      ],
+      "component": "100% stake price"
+    },
+    {
+      "id": "f2",
+      "stated": "just over £100 million",
+      "amount": 100000000,
+      "currency": "GBP",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "ESPNcricinfo",
+      "sourceIds": [
+        "s4"
+      ],
+      "component": "100% stake price"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ecb.co.uk/news/4328574/ecb-finalises-deals-with-strategic-partners-in-the-hundred-unlocking-hundreds-of-millions-of-pounds-for-gamewide-growth",
+      "outlet": "ECB",
+      "headline": "ECB finalises deals with strategic partners in The Hundred, unlocking hundreds of millions of pounds for game-wide growth",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ecb.co.uk/news/4215191",
+      "outlet": "ECB",
+      "headline": "Bidders enter exclusivity period to become partners in The Hundred teams",
+      "date": "2025-02-13",
+      "kind": "party",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://hdfcsky.com/news/sun-tv-network-acquires-100-percent-stake-in-northern-superchargers",
+      "outlet": "HDFC Sky",
+      "headline": "Sun TV Network Acquires 100% Stake in Northern Superchargers for GBP 100.5 Million to Expand Global Sports Portfolio",
+      "date": "2025-07-18",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://africa.espn.com/cricket/story/_/id/45866734/yorkshire-start-clearing-debts-a25-million-following-northern-superchargers-sale",
+      "outlet": "ESPNcricinfo",
+      "headline": "Yorkshire to start clearing debts of £25 million as Hundred money lands",
+      "date": "2025-07-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.espn.com/cricket/story/_/id/46844666/the-hundred-northern-superchargers-officially-renamed-sunrisers-leeds",
+      "outlet": "ESPNcricinfo",
+      "headline": "Northern Superchargers officially renamed Sunrisers Leeds",
+      "date": "2025-11-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.espn.com/cricket/story/_/id/43823936/hundred-equity-sale-explainer-bought-how-much",
+      "outlet": "ESPNcricinfo",
+      "headline": "Hundred sale explainer: Who has bought what and for how much?",
+      "date": "2025-02-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The only full sale: Sun TV bought the ECB’s 49% plus Yorkshire’s entire 51%, and Yorkshire receives 80% of the proceeds from its share. Completed 30 Jul 2025; the team was renamed Sunrisers Leeds in Nov 2025.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from ECB releases; price from HDFC Sky (Sun TV board disclosure) and ESPNcricinfo."
+    }
+  ]
+}

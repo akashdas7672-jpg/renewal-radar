@@ -1,0 +1,71 @@
+{
+  "id": "fancode-formula-1-india-media-rights-2026",
+  "title": "FanCode extends exclusive Formula 1 rights in India for three more years, to 2028",
+  "status": "active",
+  "watchlist": true,
+  "origin": "news",
+  "counterparty": "fancode",
+  "properties": [
+    "formula-1-india"
+  ],
+  "seller": "formula-1",
+  "country": "IN",
+  "sport": "motorsport",
+  "competition": "formula-1-in",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2025-12-16",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2028",
+    "note": "Three-year extension; FanCode is F1's home in India through the end of the 2028 season."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/news/broadcast-ott/f1-fancode-india-media-broadcast-rights-tv-december-2025/",
+      "outlet": "SportsPro",
+      "headline": "FanCode retains exclusive F1 rights in India until 2028",
+      "date": "2025-12-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.blackbookmotorsport.com/news/f1-fancode-india-media-broadcast-rights-tv-december-2025/",
+      "outlet": "BlackBook Motorsport",
+      "headline": "FanCode continues as exclusive home of F1 in India until 2028",
+      "date": "2025-12-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sportsmintmedia.com/fancode-renews-broadcast-partnership-with-formula-1-for-another-three-years/",
+      "outlet": "SportsMint Media",
+      "headline": "FanCode renews broadcast partnership with Formula 1 for another three years",
+      "date": "2025-12-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-year extension of the streaming partnership that began in 2024, adding Bangladesh, Nepal and Sri Lanka; F1 TV subscriptions are sold through FanCode. No fee was disclosed; Formula 1's own release could not be retrieved (the corporate site returned an error).",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (watchlist): verified from SportsPro, BlackBook Motorsport and SportsMint Media."
+    }
+  ]
+}

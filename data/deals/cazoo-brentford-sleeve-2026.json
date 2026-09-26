@@ -1,0 +1,50 @@
+{
+  "id": "cazoo-brentford-sleeve-2026",
+  "title": "Cazoo extends Brentford sleeve deal for 2026/27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "cazoo",
+  "properties": [
+    "brentford"
+  ],
+  "seller": "brentford-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2026-07-02",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brentfordfc.com/en/news/club-news-brentford-fc-cazoo-official-sleeve-partner-extension",
+      "outlet": "Brentford FC",
+      "headline": "Brentford extend official sleeve partnership with Cazoo",
+      "date": "2026-07-02",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "One-season extension of a partnership that began in 2024; Cazoo branding on men's, women's, junior and training shirts.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Brentford release."
+    }
+  ]
+}

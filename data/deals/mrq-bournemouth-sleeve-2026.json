@@ -1,0 +1,62 @@
+{
+  "id": "mrq-bournemouth-sleeve-2026",
+  "title": "MrQ becomes AFC Bournemouth's sleeve sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mrq",
+  "properties": [
+    "bournemouth"
+  ],
+  "seller": "bournemouth-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2026-07-08",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29",
+    "note": "Covers the next three seasons from 2026/27."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afcb.co.uk/news/2026/july/08/afc-bournemouth-announces-multi-year-partnership-with-mrq/",
+      "outlet": "AFC Bournemouth",
+      "headline": "AFC Bournemouth announces multi-year partnership with MrQ",
+      "date": "2026-07-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.gamingintelligence.com/marketing/233172-mrq-named-sleeve-sponsor-of-afc-bournemouth/",
+      "outlet": "Gaming Intelligence",
+      "headline": "MrQ named sleeve sponsor of AFC Bournemouth",
+      "date": "2026-07-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "New gambling sleeve deal (MrQ was not the club's shirt-front sponsor) covering three seasons and AFC Bournemouth Women. The club page could not be fully fetched; headline and date are from the search listing and URL.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: club headline plus Gaming Intelligence."
+    }
+  ]
+}

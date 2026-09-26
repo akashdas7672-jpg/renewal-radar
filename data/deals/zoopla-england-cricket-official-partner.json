@@ -1,0 +1,51 @@
+{
+  "id": "zoopla-england-cricket-official-partner",
+  "title": "Zoopla is the ECB’s official property partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "zoopla",
+  "properties": [
+    "england-cricket-men",
+    "england-cricket-women"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "ecb-england",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.sportspro.com/analysis/stadiums-and-venues/ashes-2025-26-england-australia-broadcasters-sponsors-business-cricket-ecb/",
+      "outlet": "SportsPro",
+      "headline": "The Ashes: Breaking down the business of cricket’s oldest rivalry",
+      "date": "2025-11-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SportsPro names Zoopla as the governing body’s official property partner in November 2025. Zoopla became Manchester Super Giants’ shirt sponsor in July 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from SportsPro."
+    }
+  ]
+}

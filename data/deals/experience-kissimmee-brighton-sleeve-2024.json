@@ -1,0 +1,62 @@
+{
+  "id": "experience-kissimmee-brighton-sleeve-2024",
+  "title": "Experience Kissimmee's three-year Brighton sleeve deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "experience-kissimmee",
+  "properties": [
+    "brighton"
+  ],
+  "seller": "brighton-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "sleeve",
+  "announced": "2024-06-11",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Three-year sleeve partnership from 2024/25; end season derived from the stated term."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.brightonandhovealbion.com/media-article/Experience-Kissimmee-announces-partnership-with-Albion",
+      "outlet": "Brighton & Hove Albion",
+      "headline": "Experience Kissimmee announces partnership with Albion",
+      "date": "2024-06-11",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2026-2027-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2026/2027 Premier League sponsors",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-year sleeve deal covering men's, women's and academy shirts, so due for renewal after 2026/27. No value published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Brighton release; 2026/27 sleeve listed by Score and Change."
+    }
+  ]
+}

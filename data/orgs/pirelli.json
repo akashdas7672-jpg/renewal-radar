@@ -1,0 +1,10 @@
+{
+  "id": "pirelli",
+  "name": "Pirelli",
+  "aliases": ["Pirelli & C. S.p.A."],
+  "kind": "brand",
+  "country": "IT",
+  "category": "automotive",
+  "risk": [],
+  "website": "https://www.pirelli.com/"
+}

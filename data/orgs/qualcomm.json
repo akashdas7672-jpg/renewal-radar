@@ -1,0 +1,12 @@
+{
+  "id": "qualcomm",
+  "name": "Qualcomm",
+  "aliases": [
+    "Snapdragon",
+    "Qualcomm Technologies"
+  ],
+  "kind": "company",
+  "country": "US",
+  "category": "technology",
+  "risk": []
+}

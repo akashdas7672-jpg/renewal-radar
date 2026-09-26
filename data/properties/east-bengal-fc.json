@@ -1,0 +1,17 @@
+{
+  "id": "east-bengal-fc",
+  "name": "East Bengal FC",
+  "aliases": [
+    "East Bengal",
+    "Emami East Bengal"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "owners": [
+    "east-bengal-club"
+  ]
+}

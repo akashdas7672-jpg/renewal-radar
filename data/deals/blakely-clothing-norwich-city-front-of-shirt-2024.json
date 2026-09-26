@@ -1,0 +1,49 @@
+{
+  "id": "blakely-clothing-norwich-city-front-of-shirt-2024",
+  "title": "Blakely Clothing's Norwich City front-of-shirt deal (at least three seasons)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "blakely-clothing",
+  "properties": [
+    "norwich-city"
+  ],
+  "seller": "norwich-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-06-27",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "'At least the next three seasons' from 2024/25; may run longer."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.canaries.co.uk/content/blakely-named-as-new-front-of-shirt-sponsor",
+      "outlet": "Norwich City",
+      "headline": "Blakely named as new front-of-shirt sponsor",
+      "date": "2024-06-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "On the front of home, away, third and goalkeeper kits and training wear. Minimum term ends after 2026/27; no fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Norwich City release."
+    }
+  ]
+}

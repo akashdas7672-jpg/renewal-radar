@@ -1,0 +1,15 @@
+{
+  "id": "arsenal-women",
+  "name": "Arsenal Women",
+  "aliases": [
+    "Arsenal WFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "owners": [],
+  "parentProperty": "arsenal"
+}

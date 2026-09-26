@@ -1,0 +1,11 @@
+{
+  "id": "mercedes-benz",
+  "name": "Mercedes-Benz",
+  "aliases": [
+    "Mercedes-Benz UK"
+  ],
+  "kind": "brand",
+  "country": "DE",
+  "category": "automotive",
+  "risk": []
+}

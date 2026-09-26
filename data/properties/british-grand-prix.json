@@ -1,0 +1,13 @@
+{
+  "id": "british-grand-prix",
+  "name": "British Grand Prix",
+  "aliases": ["Formula 1 British Grand Prix"],
+  "formerNames": [],
+  "kind": "event",
+  "country": "UK",
+  "sport": "motorsport",
+  "competition": "formula-1",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.silverstone.co.uk/events/formula-1-british-grand-prix"
+}

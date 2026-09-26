@@ -1,0 +1,167 @@
+{
+  "id": "fsdl-isl-media-rights-2010",
+  "title": "AIFF–FSDL Master Rights Agreement for the ISL and Indian football's commercial rights expires",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "fsdl",
+  "properties": [
+    "isl"
+  ],
+  "seller": "aiff",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": "2010",
+  "expiry": {
+    "precision": "day",
+    "value": "2025-12-08",
+    "note": "PTI reported the MRA 'expires on December 8'; FSDL waived renewal rights and later reporting describes the 2010–2025 agreement as concluded."
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "INR 50 crore annually",
+      "amount": 500000000,
+      "currency": "INR",
+      "basis": "per-year",
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "PTI (via Outlook India)",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f2",
+      "stated": "a fixed ₹50 crore annually",
+      "amount": 500000000,
+      "currency": "INR",
+      "basis": "per-year",
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "RevSportz",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "f3",
+      "stated": "₹750-crore deal",
+      "amount": 7500000000,
+      "currency": "INR",
+      "basis": "total",
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "The News Mill",
+      "sourceIds": [
+        "s6"
+      ],
+      "note": "The News Mill dates this deal's signing to 2009; other sources say the MRA was signed in 2010. No term stated alongside the figure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.outlookindia.com/sports/football/aiff-vs-fsdl-row-supreme-court-hearing-masters-right-agreement",
+      "outlet": "Outlook India (PTI)",
+      "headline": "AIFF Vs FSDL Row: Federation Gets Supreme Court Go-Ahead To Negotiate On Masters Right Agreement",
+      "date": "2025-08-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.the-aiff.com/article/aiff-statement-33",
+      "outlet": "All India Football Federation",
+      "headline": "AIFF Statement",
+      "date": "2025-07-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://thebridge.in/football/fsdl-waives-rights-aiff-isl-tender-54365",
+      "outlet": "The Bridge",
+      "headline": "ISL: FSDL waives rights, paves way for AIFF tender to select new commercial partner",
+      "date": "2025-08-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.republicworld.com/sports/football/isl-2025-26-season-in-danger-as-fsdl-seeks-clarity-on-expiring-master-rights-agreement-from-aiff",
+      "outlet": "Republic World",
+      "headline": "ISL 2025-26 Season in Danger as FSDL Seeks Clarity on Expiring Master Rights Agreement From AIFF",
+      "date": "2025-06-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s5",
+      "url": "https://revsportz.in/aiff-opens-commercial-rights-bids-%E2%82%B92129-crore-offer-from-genius-sports-leads-race/",
+      "outlet": "RevSportz",
+      "headline": "AIFF Opens Commercial Rights Bids; ₹2,129 Crore Offer from Genius Sports Leads Race",
+      "date": "2026-03-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s6",
+      "url": "https://thenewsmill.com/2026/03/%E2%82%B92129-crore-isl-bid-how-genius-sports-is-reshaping-indian-footballs-value/",
+      "outlet": "The News Mill",
+      "headline": "₹2,129 crore ISL bid: How Genius Sports is reshaping Indian football’s value",
+      "date": "2026-03-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s7",
+      "url": "https://khelnow.com/football/ea-sports-fc-27-isl-new-deal",
+      "outlet": "Khel Now",
+      "headline": "EXCLUSIVE: EA Sports signs new four-year deal with ISL; East Bengal to miss FC 27 licensing",
+      "date": "2026-07-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s8",
+      "url": "https://thebridge.in/football/isl-tender-no-bids-aiff-setback-2025-55133",
+      "outlet": "The Bridge",
+      "headline": "ISL tender ends without a single bid, major setback for AIFF's commercial plans",
+      "date": "2025-11-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Fifteen-year agreement under which FSDL (Reliance) ran the ISL and held the AIFF's commercial rights; FSDL waived its right to match in August 2025 and the AIFF's first replacement tender (Oct–Nov 2025) drew no bids. Republic World described the payment as ₹50 crore or 20% of revenues, whichever is higher, each year.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: expiry and annual fee from PTI (Outlook India); AIFF statement and later reporting on the MRA's conclusion."
+    }
+  ]
+}

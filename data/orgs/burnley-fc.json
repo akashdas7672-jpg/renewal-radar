@@ -1,0 +1,11 @@
+{
+  "id": "burnley-fc",
+  "name": "Burnley Football Club",
+  "aliases": [
+    "Burnley"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

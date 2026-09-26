@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "figures": [],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "elf-tottenham-hotspur-women-back-of-shirt",
+  "title": "e.l.f. is back-of-shirt partner of Tottenham Hotspur Women",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "elf",
+  "properties": [
+    "tottenham-hotspur-women"
+  ],
+  "seller": "tottenham-hotspur-fc",
+  "dealType": "back-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published on the partner page."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.tottenhamhotspur.com/the-club/partners/womens-team-partners",
+      "outlet": "Tottenham Hotspur",
+      "headline": "Women's Team Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Spurs' women's team partner page lists Eyes. Lips. Face (e.l.f.) as Official Back of Shirt Partner. The page shows no date, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Tottenham Hotspur women's team partner page."
+    }
+  ]
+}

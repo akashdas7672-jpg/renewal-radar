@@ -1,0 +1,50 @@
+{
+  "id": "p-and-o-cruises-southampton-front-of-shirt-2025",
+  "title": "P&O Cruises moves to the front of Southampton's shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "p-and-o-cruises",
+  "properties": [
+    "southampton"
+  ],
+  "seller": "southampton-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-01",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.southamptonfc.com/en/news/article/p-and-o-cruises-becomes-official-front-of-shirt-partner",
+      "outlet": "Southampton FC",
+      "headline": "P&O Cruises becomes Official Front-of-Shirt Partner",
+      "date": "2025-07-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Upgrade from sleeve partner to men's front-of-shirt for Southampton's first season back in the Championship. No fee or term disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Southampton FC release."
+    }
+  ]
+}

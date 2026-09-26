@@ -1,0 +1,22 @@
+{
+  "id": "boylesports",
+  "name": "BoyleSports",
+  "aliases": [
+    "BOYLE Sports",
+    "Boyle Sports"
+  ],
+  "kind": "brand",
+  "country": "IE",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Bookmaker; West Ham's front-of-shirt sponsor in 2025/26 and, after relegation, in the 2026/27 Championship season.",
+      "sourceUrl": "https://www.insideworldfootball.com/2026/06/30/west-ham-extend-partnership-with-boyle-sports/"
+    }
+  ]
+}

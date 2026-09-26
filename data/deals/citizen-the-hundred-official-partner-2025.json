@@ -1,0 +1,62 @@
+{
+  "id": "citizen-the-hundred-official-partner-2025",
+  "title": "Citizen Watch UK is The Hundred’s Official Timekeeper",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "citizen",
+  "properties": [
+    "the-hundred"
+  ],
+  "seller": "ecb",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "the-hundred",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2025-03-19",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not disclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.thehundred.com/news/4235510/the-hundred-partners-with-citizen-watch-uk",
+      "outlet": "The Hundred",
+      "headline": "The Hundred partners with CITIZEN Watch UK",
+      "date": "2025-03-19",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.thehundred.com/",
+      "outlet": "The Hundred",
+      "headline": "The Hundred (official site partner listing)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025",
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Official Timekeeper with branding on stadium screens and the Strategic Time Out; announced before the backfill window and still listed as a sponsor in 2026. The listing source is undated; the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from The Hundred release (date from the ECB mirror) and the official site’s sponsor listing."
+    }
+  ]
+}

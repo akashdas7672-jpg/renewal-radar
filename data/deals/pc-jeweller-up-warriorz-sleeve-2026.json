@@ -1,0 +1,60 @@
+{
+  "id": "pc-jeweller-up-warriorz-sleeve-2026",
+  "title": "PC Jeweller elevated to UP Warriorz principal partner, on the leading sleeve",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "pc-jeweller",
+  "properties": [
+    "up-warriorz"
+  ],
+  "seller": "capri-sports",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "wpl",
+  "gender": "women",
+  "dealType": "sleeve",
+  "announced": "2026-01-15",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/wpl-2026-up-warriorz-strengthen-sponsorship-portfolio-with-pc-jeweller-and-nasher-miles/",
+      "outlet": "SportsMint Media",
+      "headline": "WPL 2026: UP Warriorz strengthen sponsorship portfolio with PC Jeweller and Nasher Miles",
+      "date": "2026-01-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/wpl-2026-sponsors-watch-up-warriorz/",
+      "outlet": "SportsMint Media",
+      "headline": "WPL 2026 Sponsors Watch: UP Warriorz",
+      "date": "2026-02-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Elevated to principal partner with jersey branding for WPL 2026; the SportsMint roster places it on the leading sleeve. Term and value not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint announcement report plus WPL 2026 roster."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "p-and-o-cruises",
+  "name": "P&O Cruises",
+  "aliases": [
+    "P and O Cruises"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "airline-travel",
+  "risk": []
+}

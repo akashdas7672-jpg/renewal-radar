@@ -1,0 +1,73 @@
+{
+  "id": "carabao-efl-cup-title-2027",
+  "title": "Carabao extends EFL Cup title sponsorship to 2028/29",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "carabao",
+  "properties": [
+    "efl-cup"
+  ],
+  "seller": "efl",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2026-03-16",
+  "termStart": "2027/28",
+  "expiry": {
+    "precision": "season",
+    "value": "2028/29"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.efl.com/news/2026/march/16/efl-and-carabao-renew-partnership/",
+      "outlet": "EFL",
+      "headline": "EFL and Carabao renew partnership",
+      "date": "2026-03-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/efl-carabao-cup-sponsorship-history-march-2026/",
+      "outlet": "SportsPro",
+      "headline": "Carabao and EFL extend League Cup sponsorship to 2029",
+      "date": "2026-03-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.efl.com/commercial-partners/",
+      "outlet": "EFL",
+      "headline": "Commercial Partners - The English Football League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26",
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Two-year extension of a deal that was due to expire in 2027, taking Carabao's run as League Cup title sponsor to at least 12 seasons. No fee disclosed; the cup will also carry the UK launch of Carabao Lager.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: EFL release (headline/date) and SportsPro report. The EFL partners page is undated, so its access date is used."
+    }
+  ]
+}

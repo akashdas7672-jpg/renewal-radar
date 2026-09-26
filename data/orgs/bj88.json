@@ -1,0 +1,21 @@
+{
+  "id": "bj88",
+  "name": "BJ88",
+  "aliases": [
+    "bj88"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "Described as an online casino brand; Bournemouth's front-of-shirt sponsor in 2024/25 and 2025/26.",
+      "sourceUrl": "https://www.gambleboost.com/casino-news/premier-league-clubs-with-gambling-sponsors-in-2025-26/"
+    }
+  ]
+}

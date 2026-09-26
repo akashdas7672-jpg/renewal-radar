@@ -1,0 +1,11 @@
+{
+  "id": "american-express",
+  "name": "American Express",
+  "aliases": [
+    "Amex"
+  ],
+  "kind": "company",
+  "country": "US",
+  "category": "banking-finance",
+  "risk": []
+}

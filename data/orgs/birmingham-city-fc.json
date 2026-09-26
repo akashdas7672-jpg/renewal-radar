@@ -1,0 +1,11 @@
+{
+  "id": "birmingham-city-fc",
+  "name": "Birmingham City Football Club",
+  "aliases": [
+    "Birmingham City FC"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

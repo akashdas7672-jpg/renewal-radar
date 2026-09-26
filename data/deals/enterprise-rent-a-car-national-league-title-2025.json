@@ -1,0 +1,50 @@
+{
+  "id": "enterprise-rent-a-car-national-league-title-2025",
+  "title": "Enterprise Rent-A-Car becomes National League title sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "enterprise-rent-a-car",
+  "properties": [
+    "national-league"
+  ],
+  "seller": "national-league-ltd",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2025-06-23",
+  "termStart": "2025-06",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year agreement; end not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.enterprisemobility.com/en/news-stories/news-stories-archive/2025/06/national-league-announces-enterprise-as-title-sponsor.html",
+      "outlet": "Enterprise Mobility",
+      "headline": "National League Announces Enterprise Rent-A-Car as Title Sponsor in Landmark Multi-Year Agreement",
+      "date": "2025-06-23",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Naming rights to the National League, National League North and National League South, replacing Vanarama. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Enterprise Mobility release."
+    }
+  ]
+}

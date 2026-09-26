@@ -1,0 +1,72 @@
+{
+  "id": "sbotop-fulham-front-of-shirt-2023",
+  "title": "SBOTOP front-of-shirt sponsorship of Fulham (to 2025/26)",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "sbotop",
+  "properties": [
+    "fulham"
+  ],
+  "seller": "fulham-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2023-06-28",
+  "termStart": null,
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fulhamfc.com/news/2023/june/28/fulham-announces-record-sponsorship-with-SBOTOP/",
+      "outlet": "Fulham FC",
+      "headline": "Fulham Announces Record Sponsorship With SBOTOP",
+      "date": "2023-06-28",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/07/22/clickhouse-land-on-front-of-fulham-shirt-as-betting-sponsorships-end/",
+      "outlet": "Inside World Football",
+      "headline": "ClickHouse lands on front of Fulham shirt as betting sponsorships end",
+      "date": "2026-07-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Record sponsorship announced in June 2023; SBOTOP was Fulham's front-of-shirt sponsor in 2025/26 and was replaced by ClickHouse for 2026/27.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

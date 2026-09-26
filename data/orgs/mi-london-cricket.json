@@ -1,0 +1,12 @@
+{
+  "id": "mi-london-cricket",
+  "name": "MI London (team company)",
+  "aliases": [
+    "Oval Invincibles Limited"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Operating company of the MI London Hundred teams (formerly Oval Invincibles); 49% Reliance, 51% Surrey."
+}

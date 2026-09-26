@@ -1,0 +1,110 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "₹8.62 crore",
+      "amount": 86200000,
+      "currency": "INR",
+      "basis": "per-season",
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "Khel Now",
+      "sourceIds": [
+        "s3"
+      ],
+      "note": "Package B (linear TV and digital); Khel Now splits it as ₹10 lakh for linear and ₹8.52 crore for digital."
+    },
+    {
+      "id": "f2",
+      "stated": "Rs 8.62 crore",
+      "amount": 86200000,
+      "currency": "INR",
+      "basis": "per-season",
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "The Bridge",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "The Bridge describes it as FanCode's combined bid for Packages A, B and D."
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "fancode-isl-media-rights-2026",
+  "title": "FanCode wins exclusive TV and digital rights for the shortened ISL 2025-26",
+  "status": "expired",
+  "origin": "news",
+  "counterparty": "fancode",
+  "properties": [
+    "isl"
+  ],
+  "seller": "aiff",
+  "competition": "isl",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-02-02",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.the-aiff.com/article/fancode-wins-exclusive-tv-and-digital-rights-for-isl-2025-26",
+      "outlet": "All India Football Federation",
+      "headline": "FanCode wins exclusive TV and Digital Rights for ISL 2025-26",
+      "date": "2026-02-02",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://thebridge.in/football/fancode-isl-2025-26-broadcast-rights-kps-studios-55849",
+      "outlet": "The Bridge",
+      "headline": "FanCode secures ISL 2025-26 broadcast rights as KPS Studios wins world feed production",
+      "date": "2026-02-02",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://khelnow.com/football/indian-football-fancode-to-stream-isl-2025-26-202602",
+      "outlet": "Khel Now",
+      "headline": "How much did FanCode pay for ISL 2025–26 broadcasting rights?",
+      "date": "2026-02-03",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.indiansuperleague.com/",
+      "outlet": "Indian Super League",
+      "headline": "Indian Super League official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Awarded by the ISL's interim Managing Committee and an RFQ committee for the 91-match 2025-26 season that the AIFF organised after the FSDL agreement lapsed; The Bridge contrasts it with around ₹275 crore a season under the former commercial partner. The undated ISL website partner list (s4) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: AIFF release; figure from Khel Now and The Bridge."
+    }
+  ]
+}

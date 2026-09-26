@@ -1,0 +1,27 @@
+{
+  "id": "adidas-india-cricket-men-kit-2023",
+  "title": "adidas is official kit sponsor of India's teams to March 2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adidas",
+  "properties": ["india-cricket-men", "india-cricket-women"],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bcci-india",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": "2023-05-23",
+  "termStart": "2023-06",
+  "expiry": { "precision": "month", "value": "2028-03" },
+  "figures": [],
+  "sources": [
+    { "id": "s1", "url": "https://www.bcci.tv/articles/2023/news/55556004/bcci-and-adidas-announce-multi-year-partnership-as-official-kit-sponsor-of-the-indian-cricket-team", "outlet": "BCCI", "headline": "BCCI and Adidas Announce Multi-Year Partnership As Official Kit Sponsor of the Indian Cricket Team", "date": "2023-05-23", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+  ],
+  "rosterSeasons": ["2023", "2024", "2025", "2026"],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Match, training and travel wear for the men's, women's and youth sides, including India A, India B and U-19 teams, from June 2023 through March 2028. The BCCI release discloses no fee.",
+  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill: roster entry from the BCCI 2023 release." }]
+}

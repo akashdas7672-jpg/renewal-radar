@@ -1,0 +1,22 @@
+{
+  "id": "ballys-intralot",
+  "name": "Bally's Intralot",
+  "aliases": [
+    "Bally Bet",
+    "Jackpotjoy"
+  ],
+  "kind": "company",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-pl-front-of-shirt",
+        "uk-gambling-act"
+      ],
+      "note": "iGaming operator and lottery solutions provider; its Bally Bet brand is on Nottingham Forest's men's sleeves from 2026/27.",
+      "sourceUrl": "https://www.insideworldfootball.com/2026/08/25/forest-confirm-sleeve-sponsorship-deal-with-ballys-intralot/"
+    }
+  ]
+}

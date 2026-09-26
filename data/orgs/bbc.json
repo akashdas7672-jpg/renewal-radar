@@ -1,0 +1,12 @@
+{
+  "id": "bbc",
+  "name": "BBC",
+  "aliases": [
+    "BBC Sport",
+    "British Broadcasting Corporation"
+  ],
+  "kind": "broadcaster",
+  "country": "UK",
+  "category": "media-broadcast",
+  "risk": []
+}

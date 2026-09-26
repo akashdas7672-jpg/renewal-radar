@@ -1,0 +1,99 @@
+{
+  "watchlist": false,
+  "country": "UK",
+  "sport": "football",
+  "competition": "wsl",
+  "gender": "women",
+  "seller": "wsl-football",
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "approximately £65 million across the five seasons",
+      "amount": 65000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "cash",
+      "producedBy": "outlet",
+      "producer": "Her Football Hub",
+      "sourceIds": [
+        "s1"
+      ],
+      "note": "Value reported for the combined Sky Sports and BBC package; not attached to the BBC record to avoid double counting."
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "sky-wsl-media-rights-2025",
+  "title": "Sky Sports holds WSL domestic live rights for five seasons from 2025/26",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "sky",
+  "properties": [
+    "wsl"
+  ],
+  "dealType": "media-rights",
+  "announced": "2024-10-31",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2029/30"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sports.yahoo.com/sky-sports-bbc-agree-65m-210500783.html",
+      "outlet": "Her Football Hub (via Yahoo Sports)",
+      "headline": "Sky Sports and BBC agree £65m WSL broadcast deal with near full coverage",
+      "date": "2024-10-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wslfootball.com/news/fixtures-confirmed-for-2025-26-barclays-wsl-and-barclays-wsl-2-seasons",
+      "outlet": "WSL Football",
+      "headline": "Fixtures confirmed for 2025-26 Barclays WSL and Barclays WSL2 seasons",
+      "date": "2025-07-25",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.skysports.com/football/news/28508/13401218/womens-super-league-2025-26-fixtures-announced-as-new-wsl-partnership-begins-on-sky-sports",
+      "outlet": "Sky Sports",
+      "headline": "Women's Super League 2025/26: Fixtures announced as new WSL partnership begins on Sky Sports",
+      "date": "2025-08-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.skysports.com/football/news/13567659/womens-super-league-fixtures-2026-27-man-city-host-birmingham-city-and-london-city-lionesses-face-man-utd-in-opening-round",
+      "outlet": "Sky Sports",
+      "headline": "Women's Super League fixtures 2026/27: Man City host Birmingham City and London City Lionesses face Man Utd in opening round",
+      "date": "2026-09-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "notes": "Five-season deal from 2025/26: Sky shows about 90 per cent of WSL matches, 78 exclusively, and its 2026/27 fixtures article says the same share holds for the expanded league. BBC holds the smaller free-to-air package.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Her Football Hub report, WSL Football and Sky Sports pages."
+    }
+  ]
+}

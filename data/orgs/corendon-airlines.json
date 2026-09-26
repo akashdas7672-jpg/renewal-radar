@@ -1,0 +1,11 @@
+{
+  "id": "corendon-airlines",
+  "name": "Corendon Airlines",
+  "aliases": [
+    "Corendon"
+  ],
+  "kind": "brand",
+  "country": "TR",
+  "category": "airline-travel",
+  "risk": []
+}

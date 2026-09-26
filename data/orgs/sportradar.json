@@ -1,0 +1,10 @@
+{
+  "id": "sportradar",
+  "name": "Sportradar",
+  "aliases": [],
+  "kind": "company",
+  "country": "CH",
+  "category": "technology",
+  "risk": [],
+  "notes": "Sports data and integrity-monitoring company."
+}

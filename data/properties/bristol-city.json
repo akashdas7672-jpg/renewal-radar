@@ -1,0 +1,14 @@
+{
+  "id": "bristol-city",
+  "name": "Bristol City",
+  "aliases": [
+    "The Robins"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "owners": []
+}

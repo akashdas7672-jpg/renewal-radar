@@ -1,0 +1,112 @@
+{
+  "id": "betano-aston-villa-front-of-shirt-2024",
+  "title": "Betano front-of-shirt sponsorship of Aston Villa (2024/25–2025/26)",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "betano",
+  "properties": [
+    "aston-villa"
+  ],
+  "seller": "aston-villa-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "premier-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-04-22",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "UK£40 million (US$49.5 million)",
+      "amount": 40000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 2,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "The Telegraph (reported by SportsPro)",
+      "sourceIds": [
+        "s2"
+      ],
+      "note": "SportsPro describes a two-year deal."
+    },
+    {
+      "id": "f2",
+      "stated": "£20 million per season",
+      "amount": 20000000,
+      "currency": "GBP",
+      "basis": "per-season",
+      "form": "unspecified",
+      "producedBy": "estimate",
+      "producer": "Unattributed estimates cited by Inside World Football",
+      "sourceIds": [
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.avfc.co.uk/news/2024/april/22/aston-villa-and-betano-announce-principal-partnership-/",
+      "outlet": "Aston Villa",
+      "headline": "Aston Villa and Betano announce Principal Partnership",
+      "date": "2024-04-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/aston-villa-betano-front-of-shirt-partner-premier-league/",
+      "outlet": "SportsPro",
+      "headline": "Aston Villa confirm new Betano front-of-shirt sponsorship",
+      "date": "2024-04-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.insideworldfootball.com/2026/07/24/betano-relocates-from-aston-villa-shirt-front-to-sleeve-patch/",
+      "outlet": "Inside World Football",
+      "headline": "Betano relocates from Aston Villa shirt front to sleeve patch",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.scoreandchange.com/overview-of-the-2025-2026-premier-league-sponsors/",
+      "outlet": "Score and Change",
+      "headline": "Overview of the 2025/2026 Premier League sponsors",
+      "date": "2025-07-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Two-season principal partnership from 2024/25. Betano moved to the sleeve for 2026/27 under the Premier League front-of-shirt gambling ban.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    }
+  ]
+}

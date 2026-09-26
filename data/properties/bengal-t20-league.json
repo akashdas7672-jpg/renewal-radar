@@ -1,0 +1,16 @@
+{
+  "id": "bengal-t20-league",
+  "name": "Bengal T20 League",
+  "aliases": [
+    "Bengal Pro T20 League"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bengal-pro-t20",
+  "gender": "both",
+  "owners": [
+    "cricket-association-of-bengal"
+  ]
+}

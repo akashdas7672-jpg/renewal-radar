@@ -1,0 +1,11 @@
+{
+  "id": "jersey-mikes",
+  "name": "Jersey Mike's",
+  "aliases": [
+    "Jersey Mike's Subs"
+  ],
+  "kind": "brand",
+  "country": "US",
+  "category": "food-beverage",
+  "risk": []
+}

@@ -1,0 +1,100 @@
+{
+  "id": "google-ipl-official-partner-2026",
+  "title": "Google's Gemini becomes an IPL official partner for 2026–2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "google",
+  "properties": [
+    "ipl"
+  ],
+  "seller": "bcci",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "ipl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": "2026-01-21",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2028"
+  },
+  "figures": [
+    {
+      "id": "f1",
+      "stated": "about ₹270 crore",
+      "amount": 2700000000,
+      "currency": "INR",
+      "basis": "total",
+      "termYears": 3,
+      "form": "unspecified",
+      "producedBy": "outlet",
+      "producer": "Outlook Business",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.iplt20.com/our-sponsors",
+      "outlet": "IPLT20.com",
+      "headline": "Our Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.outlookbusiness.com/corporate/bcci-inks-270-cr-deal-with-googles-gemini-for-ipl-2026-sponsorship",
+      "outlet": "Outlook Business",
+      "headline": "BCCI Inks ₹270 Cr Deal with Google's Gemini for IPL 2026 Sponsorship",
+      "date": "2026-01-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.latestly.com/sports/cricket/bcci-ropes-in-googles-gemini-as-ai-partner-for-ipl-in-a-three-year-deal-worth-inr-270-crore-ahead-of-2026-edition-7283727.html",
+      "outlet": "LatestLY",
+      "headline": "BCCI Ropes in Google's Gemini As AI Partner for IPL in a Three-Year Deal Worth INR 270 Crore Ahead of 2026 Edition",
+      "date": "2026-01-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.sportspro.com/analysis/finance-investment/ipl-2026-commercial-preview-tv-rights-sponsorship-team-sales/",
+      "outlet": "SportsPro",
+      "headline": "The business of the IPL 2026: Cricket's billion-dollar juggernaut enters a new commercial era",
+      "date": "2026-03-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [
+    "my11circle-ipl-official-partner-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-year AI-category deal; Google now sits among the IPL premier partners where My11Circle used to be, and reports framed it as filling the gap left by the real-money gaming ban. SportsPro's US$9.9m a year looks like a dollar conversion of the rupee figure, so it is not recorded separately.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: IPLT20.com sponsors page (undated), Outlook Business and LatestLY reports, SportsPro context."
+    }
+  ]
+}
