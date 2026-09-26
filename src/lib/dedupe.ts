@@ -33,8 +33,10 @@ export function sameStory(a: CandidateLike, b: CandidateLike): boolean {
   if (Math.abs(daysBetween(a.date, b.date)) > SAME_STORY_DAYS) return false;
   const orgOverlap = a.orgIds.some((x) => b.orgIds.includes(x));
   const propOverlap = a.propertyIds.some((x) => b.propertyIds.includes(x));
-  if (orgOverlap && propOverlap) return true;
-  return jaccard(tokens(a.headline), tokens(b.headline)) >= TITLE_SIMILARITY;
+  const titleSim = jaccard(tokens(a.headline), tokens(b.headline));
+  // Entity overlap alone chains unrelated stories that mention the same big names; ask for some headline overlap too.
+  if (orgOverlap && (propOverlap ? titleSim > 0 : titleSim >= 0.25)) return true;
+  return titleSim >= TITLE_SIMILARITY;
 }
 
 /** Group candidates from different outlets that cover the same story (union–find, order-stable). */

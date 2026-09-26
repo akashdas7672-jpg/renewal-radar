@@ -81,7 +81,11 @@ async function main() {
       const page = await http.get(c.url);
       if (page) text = `${c.text}\n${htmlToText(page.body)}`;
     }
+    // Money and terms from the whole text; who-is-involved from the headline and lede only.
     const facts = extractFacts(text, orgIndex, propIndex);
+    const lede = extractFacts(text.slice(0, 600), orgIndex, propIndex);
+    facts.orgIds = lede.orgIds;
+    facts.propertyIds = lede.propertyIds;
     candidates.push({ ...c, text, facts, orgIds: facts.orgIds, propertyIds: facts.propertyIds, dealType: facts.dealTypes[0] });
   };
 

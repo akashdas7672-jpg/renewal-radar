@@ -30,6 +30,11 @@ describe('name normalisation', () => {
     expect(resolveName('Rockets', idx)).toBeNull();
     expect(findMentions('Dream11 exits as MI London sign new partner', idx).sort()).toEqual(['dream11', 'mi-london']);
   });
+  it('single-word brand names must match their capitalisation', () => {
+    const idx = buildAliasIndex([{ id: 'nothing', name: 'Nothing' }, { id: 'circle', name: 'Circle' }]);
+    expect(findMentions('There is nothing to report and the circle is complete', idx)).toEqual([]);
+    expect(findMentions('Nothing becomes RCB shirt sponsor; Circle joins Chelsea', idx).sort()).toEqual(['circle', 'nothing']);
+  });
 });
 
 describe('same story across outlets', () => {
@@ -42,6 +47,11 @@ describe('same story across outlets', () => {
     const a = c('https://a.com/1', 'Brand X renews with Club Y', '2025-09-16', ['x'], ['y']);
     const b = c('https://b.com/2', 'Brand X renews with Club Y', '2026-03-01', ['x'], ['y']);
     expect(sameStory(a, b)).toBe(false);
+  });
+  it('matches the same brand with a similar headline even when only one story names the property', () => {
+    const a = c('https://afaqs.com/1', 'Muthoot Fincorp bags BCCI title sponsorship rights till 2028', '2026-09-25', ['bcci', 'muthoot-fincorp'], ['india-cricket-men']);
+    const b = c('https://sportsmint.com/2', 'Muthoot FinCorp bags India home cricket title sponsorship through 2028', '2026-09-26', ['muthoot-fincorp'], []);
+    expect(sameStory(a, b)).toBe(true);
   });
   it('falls back to headline similarity when entities are unknown', () => {
     const a = c('https://a.com/1', 'Genius Sports submits proposal for ISL commercial rights', '2025-11-01');

@@ -38,17 +38,22 @@ export interface Named {
   formerNames?: Array<{ name: string }>;
 }
 
-export type AliasIndex = Map<string, Set<string>>;
+export type AliasIndex = Map<string, Set<string>> & { display?: Map<string, Set<string>> };
 
 export function buildAliasIndex(entities: Iterable<Named>): AliasIndex {
   const index: AliasIndex = new Map();
+  index.display = new Map();
   for (const e of entities) {
-    const names = [e.name, e.id.replace(/-/g, ' '), ...(e.aliases ?? []), ...(e.formerNames ?? []).map((f) => f.name)];
-    for (const n of names) {
-      const key = normalizeName(n);
+    const names = [e.name, ...(e.aliases ?? []), ...(e.formerNames ?? []).map((f) => f.name)];
+    const keys = [...names.map((n) => [normalizeName(n), n] as const), [normalizeName(e.id.replace(/-/g, ' ')), ''] as const];
+    for (const [key, shown] of keys) {
       if (!key) continue;
       if (!index.has(key)) index.set(key, new Set());
       index.get(key)!.add(e.id);
+      if (shown) {
+        if (!index.display.has(key)) index.display.set(key, new Set());
+        index.display.get(key)!.add(shown.replace(/[.,]/g, '').trim());
+      }
     }
   }
   return index;
@@ -61,13 +66,26 @@ export function resolveName(name: string, index: AliasIndex): string | null {
   return [...ids][0]!;
 }
 
-/** Every entity whose alias appears as a whole phrase inside `text`. */
+function escapeRe(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Every entity whose alias appears as a whole phrase inside `text`. Single-word
+ * aliases must match with their own capitalisation ("Nothing", "Circle",
+ * "Apollo"), so ordinary words in prose don't count as brand mentions.
+ */
 export function findMentions(text: string, index: AliasIndex, minLength = 3): string[] {
   const hay = ` ${normalizeName(text)} `;
   const found = new Set<string>();
   for (const [alias, ids] of index) {
     if (alias.length < minLength) continue;
-    if (hay.includes(` ${alias} `)) for (const id of ids) found.add(id);
+    if (!hay.includes(` ${alias} `)) continue;
+    if (!alias.includes(' ')) {
+      const forms = index.display?.get(alias);
+      if (!forms || ![...forms].some((f) => !f.includes(' ') && new RegExp(`(^|[^A-Za-z0-9])${escapeRe(f)}(?![A-Za-z0-9])`).test(text))) continue;
+    }
+    for (const id of ids) found.add(id);
   }
   return [...found];
 }

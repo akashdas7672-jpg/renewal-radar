@@ -65,6 +65,14 @@ describe('keyword filter', () => {
   it('drops deal news with no tracked context', () => {
     expect(keywordFilter('Acme signs sponsorship deal with regional theatre').pass).toBe(false);
   });
+  it('does not treat a bare country name as sport context', () => {
+    expect(keywordFilter('Nykaa and L’Oréal join hands to invest in Indian beauty brands in India').pass).toBe(false);
+    expect(keywordFilter('The Body Shop’s Diwali campaign in India puts jasmine in the spotlight').pass).toBe(false);
+  });
+  it('needs a money figure before weak words (exits, renews, signs) count', () => {
+    expect(keywordFilter('Sachin Sharma exits LinkedIn after six years in cricket marketing').pass).toBe(false);
+    expect(keywordFilter('Club renews cricket deal worth ₹40 crore').pass).toBe(true);
+  });
   it('uses dataset names as extra context', () => {
     expect(keywordFilter('Acme signs partnership with Welsh Fire', ['Welsh Fire']).pass).toBe(true);
   });
