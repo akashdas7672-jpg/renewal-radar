@@ -58,6 +58,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -156,6 +157,12 @@ table.data tr:hover td { background: color-mix(in srgb, var(--accent-wash) 45%, 
 @media (min-width: 720px) { .filters .wide { grid-column: span 2; } }
 .filters button { font: 600 0.85rem var(--sans); background: none; border: 1px solid var(--rule); border-radius: 3px; padding: 7px 10px; color: var(--ink-2); cursor: pointer; align-self: end; }
 .result-count { font-size: 0.88rem; color: var(--ink-2); margin: 6px 0; }
+.filter-toggle { grid-column: 1 / -1; justify-self: start; }
+.filter-toggle::after { content: ' ▾'; }
+.filters.collapsed .filter-toggle::after { content: ' ▸'; }
+.filter-grid { display: contents; }
+@media (min-width: 720px) { .filter-toggle { display: none !important; } }
+@media (max-width: 719px) { .filters.collapsed .filter-grid { display: none; } .filter-grid { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; } }
 .nojs-note { font-size: 0.84rem; color: var(--muted); }
 
 /* Deal page */

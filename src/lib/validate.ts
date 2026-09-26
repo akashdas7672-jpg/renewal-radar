@@ -82,7 +82,7 @@ function checkDeal(
     if (kinds.length && kinds.every((k) => k === 'sponsored') && f.producedBy !== 'sponsored')
       err(id, `figure ${f.id} cites only sponsored content, so producedBy must be "sponsored"`);
     if (f.producedBy === 'filing' && !kinds.includes('filing')) err(id, `figure ${f.id} is producedBy "filing" but cites no filing`);
-    if (f.basis === 'total' && !f.termYears) warn(id, `figure ${f.id} is a total with no termYears; it can't be annualised`);
+    if (f.basis === 'total' && !f.termYears && d.dealType !== 'ownership') warn(id, `figure ${f.id} is a total with no termYears; it can't be annualised`);
     if (f.basis === 'per-match' && !f.matches) warn(id, `figure ${f.id} is per-match with no match count`);
   }
 

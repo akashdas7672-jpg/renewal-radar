@@ -73,6 +73,19 @@
     }
   }
 
+  // On phones, fold the filters away unless the URL already sets some.
+  var toggle = document.getElementById('filter-toggle');
+  if (toggle) {
+    toggle.hidden = false;
+    var setOpen = function (open) {
+      form.classList.toggle('collapsed', !open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    var hasParams = Array.from(new URLSearchParams(location.search).keys()).some(function (k) { return k !== 'q'; });
+    setOpen(window.innerWidth >= 720 || hasParams);
+    toggle.addEventListener('click', function () { setOpen(form.classList.contains('collapsed')); });
+  }
+
   var initial = new URLSearchParams(location.search);
   initial.forEach(function (v, k) {
     if (form.elements[k]) form.elements[k].value = v;

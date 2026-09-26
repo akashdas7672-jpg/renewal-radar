@@ -166,6 +166,8 @@ export function dealsPage(ctx: Ctx): Raw {
 <p class="dek">Every sponsorship, rights and ownership deal we track, with its sources. Filter, search or sort. Undisclosed means no figure has been published.</p>
 <form class="filters" id="filters" role="search" onsubmit="return false">
   <label class="wide">Search<input type="search" name="q" placeholder="Brand, team, league…" autocomplete="off"></label>
+  <button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="true" aria-controls="filter-grid" hidden>Filters and sort</button>
+  <div class="filter-grid" id="filter-grid">
   <label>Country<select name="country">${options(present((v) => v.deal.country).map((c) => [c, countryName(c)]), 'All')}</select></label>
   <label>Sport<select name="sport">${options(present((v) => v.deal.sport).map((s) => [s, sportName(s)]), 'All')}</select></label>
   <label>Competition<select name="competition">${options(comps.map((c) => [c.id, c.name]), 'All')}</select></label>
@@ -177,6 +179,7 @@ export function dealsPage(ctx: Ctx): Raw {
   <label>Expiry window<select name="expiry">${options([['6', 'Within 6 months'], ['12', 'Within 12 months'], ['24', 'Within 24 months'], ['later', 'Later'], ['undisclosed', 'Undisclosed'], ['ended', 'Ended']], 'Any')}</select></label>
   <label>Sort<select name="sort"><option value="expiry">Expiry, soonest</option><option value="announced">Announced, newest</option><option value="value">Value, largest (annualised)</option><option value="sponsor">Sponsor A–Z</option></select></label>
   <button type="reset">Clear</button>
+  </div>
 </form>
 <p class="result-count" id="count" aria-live="polite">${views.length} deals</p>
 <div class="table-wrap">
