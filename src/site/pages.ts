@@ -171,7 +171,7 @@ export function dealsPage(ctx: Ctx): Raw {
 <p class="kicker">The record</p>
 <h1>Deals</h1>
 <p class="dek">Every sponsorship, rights and ownership deal we track, with its sources. Filter, search or sort. Undisclosed means no figure has been published.</p>
-<form class="filters" id="filters" role="search" onsubmit="return false">
+<form class="filters" id="filters" role="search">
   <label class="wide">Search<input type="search" name="q" placeholder="Brand, team, league…" autocomplete="off"></label>
   <button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="true" aria-controls="filter-grid" hidden>Filters and sort</button>
   <div class="filter-grid" id="filter-grid">

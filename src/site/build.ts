@@ -15,7 +15,16 @@ import * as P from './pages.ts';
 
 const here = dirname(fileURLToPath(import.meta.url));
 
+/** On Cloudflare Pages (CF_PAGES=1) refuse to publish the placeholder corrections address. */
+export function assertPublishable(env: NodeJS.ProcessEnv = process.env): void {
+  if (env.CF_PAGES !== '1') return;
+  const email = env.CORRECTIONS_EMAIL ?? '';
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || /@example\.(com|org)$/i.test(email))
+    throw new Error('CORRECTIONS_EMAIL is not set: add it under Settings > Environment variables in the Cloudflare Pages project before deploying.');
+}
+
 export function build(outDir = process.env.RR_OUT_DIR ?? 'dist'): { pages: number; outDir: string } {
+  assertPublishable();
   const todayIso = today();
   const ds = loadDatasetOrThrow(dataDir());
   const errors = validateDataset(ds, todayIso).filter((f) => f.level === 'error');
@@ -46,6 +55,7 @@ export function build(outDir = process.env.RR_OUT_DIR ?? 'dist'): { pages: numbe
   writeFileSync(join(outDir, '404.html'), page({ title: 'Not found', description: 'Page not found.', path: '404', body: P.notFoundPage(), builtOn: todayIso }));
 
   cpSync(join(here, 'assets'), join(outDir, 'assets'), { recursive: true });
+  cpSync(join(here, 'static'), outDir, { recursive: true }); // _headers etc. at the site root
   mkdirSync(join(outDir, 'data'), { recursive: true });
   writeFileSync(
     join(outDir, 'data', 'renewal-radar.json'),
@@ -62,7 +72,15 @@ export function build(outDir = process.env.RR_OUT_DIR ?? 'dist'): { pages: numbe
       1,
     ),
   );
-  writeFileSync(join(outDir, 'robots.txt'), 'User-agent: *\nAllow: /\n');
+  const siteUrl = (process.env.SITE_URL ?? '').replace(/\/?$/, '/');
+  if (siteUrl !== '/') {
+    const paths = ['', 'deals/', 'radar/', 'rosters/', 'corridor/', 'watchlist/', 'methodology/', 'corrections/', ...ROSTER_LEAGUES.map((r) => `rosters/${r.competition}/`), ...views.map((v) => `deals/${v.deal.id}/`)];
+    writeFileSync(
+      join(outDir, 'sitemap.xml'),
+      `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${siteUrl}${p}</loc></url>`).join('\n')}\n</urlset>\n`,
+    );
+  }
+  writeFileSync(join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\n${siteUrl !== '/' ? `Sitemap: ${siteUrl}sitemap.xml\n` : ''}`);
   return { pages, outDir };
 }
 

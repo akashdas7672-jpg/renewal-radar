@@ -90,6 +90,7 @@
   initial.forEach(function (v, k) {
     if (form.elements[k]) form.elements[k].value = v;
   });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
   form.addEventListener('input', function () { apply(true); });
   form.addEventListener('change', function () { apply(true); });
   form.addEventListener('reset', function () { setTimeout(function () { apply(true); }, 0); });

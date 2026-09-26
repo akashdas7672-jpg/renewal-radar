@@ -88,16 +88,16 @@ See [`docs/RESEARCH_GUIDE.md`](docs/RESEARCH_GUIDE.md) for the full standard eve
 
 | Variable | Used by | Default |
 |---|---|---|
-| `CORRECTIONS_EMAIL` | site "Suggest a correction" mailto | `corrections@example.com` (**set this before publishing**) |
-| `REPO_URL` | per-record "git log" links | none |
-| `SITE_URL` | absolute links in the brief/LinkedIn | relative links |
+| `CORRECTIONS_EMAIL` | site "Suggest a correction" mailto | placeholder locally; **required on Cloudflare Pages** (the build fails without it) |
+| `REPO_URL` | per-record "git log" links | none (leave unset while the repo is private) |
+| `SITE_URL` | absolute links in the brief/LinkedIn; `sitemap.xml` | relative links, no sitemap |
 | `BASE_PATH` | site served from a sub-path (e.g. `/renewal-radar/`) | `/` |
 | `ANTHROPIC_API_KEY`, `RR_LLM_MODEL` | optional LLM extraction | off |
 | `RR_TODAY` | pin "today" (tests, re-running an old brief) | today |
 
 ## Hosting
 
-Not deployed. The simplest free option is **GitHub Pages**: once the repo is public, add a Pages workflow that runs `npm ci && npm run build` and uploads `dist/`, and set `BASE_PATH=/<repo-name>/` unless you use a custom domain. Cloudflare Pages is the free alternative (build command `npm run build`, output `dist`).
+Not deployed. The target is **Cloudflare Pages, built from a private GitHub repo**; the steps are in [`docs/DEPLOY.md`](docs/DEPLOY.md). Build command `npm run build`, output `dist`. On Pages the build refuses to run until `CORRECTIONS_EMAIL` is set.
 
 ## Principles
 
