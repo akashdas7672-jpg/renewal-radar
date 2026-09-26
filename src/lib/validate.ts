@@ -21,6 +21,8 @@ export function validateDataset(ds: Dataset, todayIso: string): Finding[] {
 
   for (const o of ds.orgs.values()) {
     if (o.parent && !ds.orgs.has(o.parent)) err(`org:${o.id}`, `parent "${o.parent}" not found`);
+    if ((o.category === 'betting' || o.category === 'real-money-gaming') && !o.risk.length)
+      err(`org:${o.id}`, `${o.category} brand needs a risk flag naming the restriction that applies`);
   }
   for (const p of ds.properties.values()) {
     for (const owner of p.owners) if (!ds.orgs.has(owner)) err(`property:${p.id}`, `owner "${owner}" not found in orgs`);
