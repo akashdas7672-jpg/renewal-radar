@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://indiantelevision.com/mam/up-warriorz-rope-in-l%E2%80%99or%C3%A9al-professionnel-as-title-sponsor-for-wpl-season-4-251227/",
+      "outlet": "Indian Television Dot Com",
+      "headline": "UP Warriorz rope in L’Oréal Professionnel as title sponsor for WPL season 4",
+      "date": "2025-12-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsMint announcement report only; placement unconfirmed."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Indian Television Dot Com."
     }
   ]
 }

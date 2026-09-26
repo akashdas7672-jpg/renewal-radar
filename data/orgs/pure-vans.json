@@ -1,0 +1,12 @@
+{
+  "id": "pure-vans",
+  "name": "Pure Vans",
+  "aliases": [
+    "Pure Vans Ltd"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "automotive",
+  "risk": [],
+  "notes": "Newport-based commercial vehicle supplier."
+}

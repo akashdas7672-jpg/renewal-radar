@@ -1,0 +1,18 @@
+{
+  "id": "tamil-nadu-premier-league",
+  "name": "Tamil Nadu Premier League",
+  "aliases": [
+    "TNPL",
+    "Shriram Capital TNPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "owners": [
+    "tamil-nadu-cricket-association"
+  ],
+  "website": "https://tnpl.cricket/"
+}

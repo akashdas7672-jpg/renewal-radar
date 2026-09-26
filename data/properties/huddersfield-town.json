@@ -1,0 +1,15 @@
+{
+  "id": "huddersfield-town",
+  "name": "Huddersfield Town",
+  "aliases": [
+    "Huddersfield Town AFC",
+    "The Terriers"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

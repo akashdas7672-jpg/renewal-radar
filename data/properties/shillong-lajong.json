@@ -1,0 +1,17 @@
+{
+  "id": "shillong-lajong",
+  "name": "Shillong Lajong FC",
+  "aliases": [
+    "Shillong Lajong",
+    "Lajong"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "shillong-lajong-fc"
+  ]
+}

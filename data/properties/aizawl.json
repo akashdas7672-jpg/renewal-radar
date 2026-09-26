@@ -1,0 +1,16 @@
+{
+  "id": "aizawl",
+  "name": "Aizawl FC",
+  "aliases": [
+    "Aizawl"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "aizawl-fc"
+  ]
+}

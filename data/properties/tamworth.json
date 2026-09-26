@@ -1,0 +1,14 @@
+{
+  "id": "tamworth",
+  "name": "Tamworth",
+  "aliases": [
+    "Tamworth FC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "owners": []
+}

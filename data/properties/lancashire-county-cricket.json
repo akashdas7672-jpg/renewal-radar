@@ -1,0 +1,17 @@
+{
+  "id": "lancashire-county-cricket",
+  "name": "Lancashire",
+  "aliases": [
+    "Lancashire Lightning",
+    "Lancashire Thunder"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "lancashire-ccc"
+  ]
+}

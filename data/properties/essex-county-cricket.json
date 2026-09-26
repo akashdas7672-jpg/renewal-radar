@@ -1,0 +1,14 @@
+{
+  "id": "essex-county-cricket",
+  "name": "Essex",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "essex-ccc"
+  ]
+}

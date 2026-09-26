@@ -1,0 +1,24 @@
+{
+  "id": "1xbat",
+  "name": "1XBat Sporting Lines",
+  "aliases": [
+    "1XBat",
+    "1XBAT",
+    "1xBet News"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "substitute-name",
+      "restrictions": [
+        "in-betting-ads",
+        "in-proga-2025"
+      ],
+      "linkedBrand": "1xBet",
+      "note": "Mohun Bagan fan portal MBFT calls the club's former principal sponsor '1xBet news' and says a government directive against betting websites ended the tie-up.",
+      "sourceUrl": "https://www.mbft.in/2026/02/Sponsorship-Deal-at-Bagan.html"
+    }
+  ]
+}

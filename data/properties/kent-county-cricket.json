@@ -1,0 +1,16 @@
+{
+  "id": "kent-county-cricket",
+  "name": "Kent",
+  "aliases": [
+    "Kent Spitfires"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "kent-ccc"
+  ]
+}

@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/fulham-head-back-to-90s-with-away-kit-launch/",
+      "outlet": "Sport Industry Group",
+      "headline": "Fulham head back to the 90s with away kit launch",
+      "date": "2025-08-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (roster): 2026/27 supplier from GiveMeSport; club release could not be retrieved."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
     }
   ]
 }

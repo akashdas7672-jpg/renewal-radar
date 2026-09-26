@@ -49,6 +49,17 @@
       "claim": "intent",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.heraldgoa.in/goa/dubai-consortium-ready-to-take-over-kerala-blasters-fc-from-magnum-sports/490147/",
+      "outlet": "O Heraldo (Herald Goa)",
+      "headline": "Dubai Consortium Ready to Take Over Kerala Blasters FC from Magnum Sports",
+      "date": "2026-09-26",
+      "kind": "outlet",
+      "claim": "intent",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "The Bridge, citing The New Indian Express and Manorama Online, says an announcement was expected by 28 September 2026; stake size was not reported. Magnum Sports has owned the club since 2016.",
@@ -57,6 +68,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: The Bridge report of an expected takeover; not yet confirmed by the parties."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: O Heraldo (Herald Goa)."
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "chanmari",
+  "name": "Chanmari FC",
+  "aliases": [
+    "Chanmari"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "chanmari-fc"
+  ]
+}

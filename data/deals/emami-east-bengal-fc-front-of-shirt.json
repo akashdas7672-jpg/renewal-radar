@@ -1,0 +1,63 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "emami-east-bengal-fc-front-of-shirt",
+  "title": "Emami is East Bengal FC's principal (front-of-shirt) sponsor",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "emami",
+  "properties": [
+    "east-bengal-fc"
+  ],
+  "seller": "east-bengal-club",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Emami said in August 2026 it would continue as principal sponsor after leaving as investor; no term published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/isl-2024-25-sponsors-watch-east-bengal-fc/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25 Sponsors Watch: East Bengal FC",
+      "date": "2024-09-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://thebridge.in/sports-market/emami-exit-east-bengal-fc-investor-57369",
+      "outlet": "The Bridge (PTI)",
+      "headline": "Emami Group exits East Bengal FC as investor",
+      "date": "2026-08-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25",
+    "2025/26",
+    "2026/27"
+  ],
+  "notes": "Sources call Emami the club's principal sponsor rather than naming the shirt placement; PTI reported in August 2026 that Emami would continue in that role after returning its 77% stake. No fee was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): SportsMint 2024-25 sponsor list and PTI report via The Bridge."
+    }
+  ]
+}

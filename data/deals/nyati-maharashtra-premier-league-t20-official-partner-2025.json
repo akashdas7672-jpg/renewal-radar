@@ -1,0 +1,62 @@
+{
+  "id": "nyati-maharashtra-premier-league-t20-official-partner-2025",
+  "title": "Nyati was umpire partner of the Maharashtra Premier League 2025",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "nyati",
+  "properties": [
+    "maharashtra-premier-league-t20",
+    "womens-maharashtra-premier-league-t20"
+  ],
+  "seller": "maharashtra-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "listed for the 2025 season; no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://mplt20.in/",
+      "outlet": "Maharashtra Premier League (official site)",
+      "headline": "MPL",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://wmplt20.in/",
+      "outlet": "Women's Maharashtra Premier League (official site)",
+      "headline": "Women's Maharashtra Premier League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as 'Umpire Partner' on the official MPL and WMPL sites, which still show the 2025 season; the 2026 season was reportedly not held. Pages undated (access date used); terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (MPL and WMPL official sites)."
+    }
+  ]
+}

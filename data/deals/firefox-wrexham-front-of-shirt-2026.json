@@ -12,7 +12,7 @@
   "country": "UK",
   "sport": "football",
   "competition": "efl-championship",
-  "gender": "men",
+  "gender": "both",
   "dealType": "front-of-shirt",
   "announced": "2026-07-08",
   "termStart": "2026/27",
@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/wrexham-afc-expand-commercial-portfolio-with-firefox-pact/",
+      "outlet": "SportsMint Media",
+      "headline": "Wrexham AFC expand commercial portfolio with Firefox pact",
+      "date": "2026-07-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,19 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Sports Illustrated report (club release page could not be read)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "gender",
+      "from": "men",
+      "to": "both",
+      "note": "The sources say this deal also covers the women’s team; it was tagged men’s only."
     }
   ]
 }

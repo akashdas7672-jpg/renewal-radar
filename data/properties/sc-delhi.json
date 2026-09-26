@@ -1,0 +1,19 @@
+{
+  "id": "sc-delhi",
+  "name": "SC Delhi",
+  "aliases": [
+    "Sporting Club Delhi"
+  ],
+  "formerNames": [
+    {
+      "name": "Hyderabad FC",
+      "until": "2025"
+    }
+  ],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "owners": []
+}

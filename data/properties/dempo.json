@@ -1,0 +1,17 @@
+{
+  "id": "dempo",
+  "name": "Dempo SC",
+  "aliases": [
+    "Dempo Sports Club",
+    "Dempo"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "dempo-sc"
+  ]
+}

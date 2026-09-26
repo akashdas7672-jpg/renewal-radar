@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/tottenham-hotspur-women-name-e-l-f-cosmetics-as-official-back-of-shirt-partner/",
+      "outlet": "SportsMint Media",
+      "headline": "Tottenham Hotspur Women name e.l.f. Cosmetics as official back of shirt partner",
+      "date": "2025-09-05",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Spurs' women's team partner page lists Eyes. Lips. Face (e.l.f.) as Official Back of Shirt Partner. The page shows no date, so the access date is used.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (roster): Tottenham Hotspur women's team partner page."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

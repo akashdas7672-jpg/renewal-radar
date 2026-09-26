@@ -1,0 +1,12 @@
+{
+  "id": "crown-oil",
+  "name": "Crown Oil",
+  "aliases": [
+    "Crown Oil Ltd"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "energy-utilities",
+  "risk": [],
+  "notes": "Fuel supplier; holds Rochdale's stadium naming rights (Crown Oil Arena)."
+}

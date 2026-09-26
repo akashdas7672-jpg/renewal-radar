@@ -1,0 +1,70 @@
+{
+  "id": "prasar-bharati-i-league-media-rights-2026",
+  "title": "Prasar Bharati (DD Sports and WAVES) broadcasts the Indian Football League, formerly the I-League, in 2025-26",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "prasar-bharati",
+  "properties": [
+    "i-league"
+  ],
+  "seller": "aiff",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-02-26",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://indianfootballleague.in/doordarshan-to-be-official-broadcast-partners-for-indian-football-league-2025-26/",
+      "outlet": "Indian Football League (AIFF)",
+      "headline": "Doordarshan to be official broadcast partners for Indian Football League 2025-26",
+      "date": "2026-02-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/aiff-onboards-doordarshan-waves-as-official-broadcast-partners-for-indian-football-league-2025-26/",
+      "outlet": "SportsMint Media",
+      "headline": "AIFF onboards Doordarshan & WAVES as official broadcast partners for Indian Football League 2025-26",
+      "date": "2026-02-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://indianfootballleague.in/gokulam-and-aizawl-face-crucial-tests-diamond-harbour-look-to-maintain-top-spot/",
+      "outlet": "Indian Football League (AIFF)",
+      "headline": "Gokulam and Aizawl face crucial tests, Diamond Harbour look to maintain top spot",
+      "date": "2026-04-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The league site named Doordarshan official broadcaster for 2025-26, with matches on DD Sports and streamed on Prasar Bharati's WAVES app; no fee or term was published. In September 2026 the clubs and AIFF were still in talks with Prasar Bharati about 2026-27.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: league-site release plus SportsMint report."
+    }
+  ]
+}

@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/everton-reveal-castore-third-kit/",
+      "outlet": "Sport Industry Group",
+      "headline": "Shorts: Everton, Women’s RWC, Runna",
+      "date": "2025-08-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (roster): 2026/27 supplier from GiveMeSport; club release could not be retrieved."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
     }
   ]
 }

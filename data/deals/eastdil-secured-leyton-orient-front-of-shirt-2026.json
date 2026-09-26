@@ -1,0 +1,62 @@
+{
+  "id": "eastdil-secured-leyton-orient-front-of-shirt-2026",
+  "title": "Eastdil Secured extends Leyton Orient front-of-shirt deal by 12 months",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "eastdil-secured",
+  "properties": [
+    "leyton-orient"
+  ],
+  "seller": "leyton-orient-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-01",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "12-month extension."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.leytonorient.com/news/2026/july/01/eastdil-secured-extend-partnership-with-leyton-orient/",
+      "outlet": "Leyton Orient FC",
+      "headline": "Eastdil Secured extend partnership with Leyton Orient",
+      "date": "2026-07-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/1966448108/leyton-orient-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Leyton Orient 26-27 Third Kit Released",
+      "date": "2026-08-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Covers the men's and women's first-team home, away and third shirts; Eastdil has sponsored the club since summer 2023.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

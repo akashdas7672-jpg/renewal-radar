@@ -1,0 +1,61 @@
+{
+  "id": "vita-stockport-county-front-of-shirt",
+  "title": "VITA on the front of Stockport County shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "vita",
+  "properties": [
+    "stockport-county"
+  ],
+  "seller": "stockport-county-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.stockportcounty.com/news/2026/july/25/out-now-county-2026-27-away-kit/",
+      "outlet": "Stockport County FC",
+      "headline": "Out Now: County unveil the 2026/27 PUMA away kit",
+      "date": "2026-07-25",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.stockportcounty.com/news/2026/august/12/county-unveil-2026-27-puma-third-kit-/",
+      "outlet": "Stockport County FC",
+      "headline": "County and GROFU unveil 2026/27 PUMA Third Kit!",
+      "date": "2026-08-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club's 2026/27 away and third kit releases name VITA as main sponsor; the home-kit release does not mention it. No deal announcement or term was found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

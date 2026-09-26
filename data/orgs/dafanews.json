@@ -1,0 +1,23 @@
+{
+  "id": "dafanews",
+  "name": "DafaNews",
+  "aliases": [
+    "Dafa News"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "substitute-name",
+      "restrictions": [
+        "in-betting-ads",
+        "in-proga-2025"
+      ],
+      "linkedBrand": "dafabet",
+      "note": "Presents itself as a sports news platform; IANS reported that the DafaNews website carried multiple links to Dafabet, and the site metadata links to Dafabet social accounts.",
+      "sourceUrl": "https://archive.siasat.com/news/seven-out-of-11-isl-clubs-have-sponsors-with-ties-to-betting-companies-ians-special-2040352/"
+    }
+  ],
+  "website": "https://www.dafanews.com/"
+}

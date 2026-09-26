@@ -1,0 +1,15 @@
+{
+  "id": "bristol-rovers",
+  "name": "Bristol Rovers",
+  "aliases": [
+    "The Gas"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.bristolrovers.co.uk/"
+}

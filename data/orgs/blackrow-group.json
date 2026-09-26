@@ -1,0 +1,12 @@
+{
+  "id": "blackrow-group",
+  "name": "Blackrow Group",
+  "aliases": [
+    "Blackrow"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "industrial",
+  "risk": [],
+  "notes": "Grimsby engineering and fabrication business."
+}

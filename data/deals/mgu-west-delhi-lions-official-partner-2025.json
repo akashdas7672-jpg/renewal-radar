@@ -1,0 +1,50 @@
+{
+  "id": "mgu-west-delhi-lions-official-partner-2025",
+  "title": "MGU is listed as a principal sponsor of West Delhi Lions",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "mgu",
+  "properties": [
+    "west-delhi-lions"
+  ],
+  "seller": "west-delhi-lions-franchise",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "delhi-premier-league",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://westdelhilions.co.in/about-us",
+      "outlet": "West Delhi Lions (team site)",
+      "headline": "West Delhi Lions The Roar of Champions!",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed under 'Principal Sponsors' on the team's own site, whose logo files were uploaded in Aug 2025 during the 2025 season; not confirmed for 2026. The seller is shown as the franchise because the operating company is not named.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (West Delhi Lions team site partner list)."
+    }
+  ]
+}

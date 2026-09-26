@@ -1,0 +1,14 @@
+{
+  "id": "ratnagiri-jets",
+  "name": "Ratnagiri Jets",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "both",
+  "owners": [
+    "jetsynthesys"
+  ]
+}

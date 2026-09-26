@@ -1,0 +1,17 @@
+{
+  "id": "diamond-harbour",
+  "name": "Diamond Harbour FC",
+  "aliases": [
+    "Diamond Harbour",
+    "DHFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "diamond-harbour-fc"
+  ]
+}

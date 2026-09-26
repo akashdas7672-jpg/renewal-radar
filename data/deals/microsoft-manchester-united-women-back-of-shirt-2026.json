@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.manutd.com/en/news/microsoft-surface-to-feature-on-back-of-united-shirts-v1",
+      "outlet": "Manchester United",
+      "headline": "Microsoft Surface to feature on United shirts",
+      "date": "2026-07-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Surface branding, tied to the Snapdragon partnership, appears on the women's shirts throughout the season but only in domestic cups for the men. A Qualcomm post on the tie-up was seen but its text did not load.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Yardbarker report."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Manchester United."
     }
   ]
 }

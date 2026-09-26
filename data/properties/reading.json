@@ -1,0 +1,15 @@
+{
+  "id": "reading",
+  "name": "Reading",
+  "aliases": [
+    "Reading FC",
+    "The Royals"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

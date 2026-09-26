@@ -14,10 +14,12 @@
   "competition": "premier-league",
   "gender": "men",
   "dealType": "kit",
-  "announced": null,
-  "termStart": null,
+  "announced": "2024-04-13",
+  "termStart": "2024-07",
   "expiry": {
-    "precision": "undisclosed"
+    "precision": "season",
+    "value": "2028/29",
+    "note": "Derived: “an initial term of five years” from July 2024 (SportsMint)."
   },
   "figures": [],
   "sources": [
@@ -27,6 +29,17 @@
       "outlet": "GiveMeSport",
       "headline": "Premier League Kit Manufacturers 2026/27",
       "date": "2026-08-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/sunderland-afc-reunite-with-hummel-in-a-multi-year-partnership/",
+      "outlet": "SportsMint Media",
+      "headline": "Sunderland AFC reunite with hummel in a multi-year partnership",
+      "date": "2024-04-13",
       "kind": "outlet",
       "claim": "confirms",
       "paywalled": false,
@@ -44,6 +57,41 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (roster): 2026/27 supplier from GiveMeSport; club release could not be retrieved."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": null,
+      "to": "2024-04-13",
+      "note": "SportsMint (13 Apr 2024) reports an initial five-year term starting July 2024; we had no dates."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "termStart",
+      "from": null,
+      "to": "2024-07",
+      "note": "SportsMint (13 Apr 2024) reports an initial five-year term starting July 2024; we had no dates."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "expiry",
+      "from": {
+        "precision": "undisclosed"
+      },
+      "to": {
+        "precision": "season",
+        "value": "2028/29",
+        "note": "Derived: “an initial term of five years” from July 2024 (SportsMint)."
+      },
+      "note": "SportsMint (13 Apr 2024) reports an initial five-year term starting July 2024; we had no dates."
     }
   ]
 }

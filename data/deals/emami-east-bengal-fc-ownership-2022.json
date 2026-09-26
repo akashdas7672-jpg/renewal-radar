@@ -36,6 +36,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportzpower.com/emami-group-exits-role-as-investor-in-east-bengal-fc-to-continue-as-principal-sponsor/",
+      "outlet": "Sportzpower",
+      "headline": "Emami Group exits role as investor in East Bengal FC; to continue as principal sponsor",
+      "date": "2026-08-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Emami, which took a 77% stake under a 2022 investment agreement, transferred all its shares and voting rights to East Bengal Club; per its statement it stays on as a sponsor. No consideration was disclosed.",
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: PTI report quoting an Emami Group statement."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sportzpower."
     }
   ]
 }

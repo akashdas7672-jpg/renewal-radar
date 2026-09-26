@@ -1,0 +1,11 @@
+{
+  "id": "indian-overseas-bank",
+  "name": "Indian Overseas Bank",
+  "aliases": [
+    "IOB"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "banking-finance",
+  "risk": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "dacss-granites-and-marbles-maharaja-trophy-ksca-t20-official-partner-2026",
+  "title": "Dacss Granites & Marbles partners the Maharaja Trophy KSCA T20 (2026)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "dacss-granites-and-marbles",
+  "properties": [
+    "maharaja-trophy-ksca-t20"
+  ],
+  "seller": "karnataka-state-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharaja-trophy",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/tcm-sports-bets-on-domestic-cricket-growth-through-strategic-state-association-partnerships/",
+      "outlet": "SportsMint Media",
+      "headline": "TCM Sports bets on domestic cricket growth through strategic state association partnerships",
+      "date": "2026-06-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SportsMint names Dacss Granites & Marbles among the season's partners signed by the league's commercial agency TCM Sports; the sponsorship tier is not stated. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

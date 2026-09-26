@@ -12,7 +12,7 @@
   "country": "UK",
   "sport": "football",
   "competition": "premier-league",
-  "gender": "men",
+  "gender": "both",
   "dealType": "sleeve",
   "announced": "2023-03-10",
   "termStart": null,
@@ -56,6 +56,14 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (roster): LFC release; 2026/27 sleeve listed by Score and Change."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "gender",
+      "from": "men",
+      "to": "both",
+      "note": "The sources say this deal also covers the women’s team; it was tagged men’s only."
     }
   ]
 }

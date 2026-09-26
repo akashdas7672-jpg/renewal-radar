@@ -1,0 +1,61 @@
+{
+  "id": "david-james-estate-agents-notts-county-front-of-shirt-2025",
+  "title": "David James Estate Agents sponsor Notts County's home shirt",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "david-james-estate-agents",
+  "properties": [
+    "notts-county"
+  ],
+  "seller": "notts-county-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-24",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.nottscountyfc.co.uk/news/2025/july/24/diamond-partner--david-james/",
+      "outlet": "Notts County FC",
+      "headline": "DIAMOND PARTNER: DAVID JAMES",
+      "date": "2025-07-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.nottscountyfc.co.uk/news/2026/july/17/pre-order--home-kit-2026-27/",
+      "outlet": "Notts County FC",
+      "headline": "HOME KIT: PRE-ORDER UPDATE",
+      "date": "2026-07-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Diamond partnership that put the estate agent on the home shirt from 2025/26; the club says it sponsors the 2026/27 home shirt again. The University of Nottingham is principal partner on kits worn away from Meadow Lane.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "notts-county",
+  "name": "Notts County",
+  "aliases": [
+    "Notts County FC",
+    "The Magpies"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

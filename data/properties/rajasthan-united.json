@@ -1,0 +1,17 @@
+{
+  "id": "rajasthan-united",
+  "name": "Rajasthan United FC",
+  "aliases": [
+    "Rajasthan United",
+    "RUFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "rajasthan-united-fc"
+  ]
+}

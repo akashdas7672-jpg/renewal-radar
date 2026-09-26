@@ -1,0 +1,11 @@
+{
+  "id": "kia",
+  "name": "Kia",
+  "aliases": [
+    "Kia UK"
+  ],
+  "kind": "brand",
+  "country": "KR",
+  "category": "automotive",
+  "risk": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "castore-hampshire-county-cricket-kit-2026",
+  "title": "Castore becomes Hampshire’s official kit partner from 2026 in a multi-year deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "castore",
+  "properties": [
+    "hampshire-county-cricket"
+  ],
+  "seller": "hampshire-cricket",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": "2025-11-24",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year partnership; end date not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.utilitabowl.com/cricket/news/hampshire-cricket-and-castore-launch-landmark-multi-year-partnership/",
+      "outlet": "Hampshire Cricket",
+      "headline": "Hampshire Cricket and Castore Launch Landmark Multi-Year Partnership",
+      "date": "2025-11-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Castore supplies bespoke performance wear for Hampshire teams from the pathway to the first team, plus a supporter range, from the 2026 season. The release does not say it covers a women’s side, so gender is left as men.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Hampshire release."
+    }
+  ]
+}

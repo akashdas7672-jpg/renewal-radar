@@ -1,0 +1,73 @@
+{
+  "id": "livpure-real-kashmir-front-of-shirt-2024",
+  "title": "Livpure becomes Real Kashmir's principal sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "livpure",
+  "properties": [
+    "real-kashmir"
+  ],
+  "seller": "real-kashmir-fc",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-11-15",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2024-25 I-League; the club still listed Livpure as a partner in September 2026."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/real-kashmir-fc-announce-livpure-as-principal-sponsor-for-2024-25-i-league-campaign/",
+      "outlet": "SportsMint Media",
+      "headline": "Real Kashmir FC announce Livpure as principal sponsor for 2024-25 I-League campaign",
+      "date": "2024-11-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.greaterkashmir.com/sports/livpure-sponsors-real-kashmir-fc-to-empower-local-talent/",
+      "outlet": "Greater Kashmir",
+      "headline": "Livpure sponsors Real Kashmir FC to empower local talent",
+      "date": "2024-11-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://realkashmirfc.in/",
+      "outlet": "Real Kashmir FC",
+      "headline": "Real Kashmir FC official website (partners list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25",
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Livpure was named principal sponsor for the 2024-25 I-League with no fee disclosed; the club website still shows it among its partners, which is the basis for the 2025/26 roster entry. The undated partner list (s3) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): SportsMint and Greater Kashmir reports plus the club partner list."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ibc-buying-group",
+  "name": "IBC Buying Group",
+  "aliases": [
+    "IBC",
+    "Independent Builders' Consortium"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "real-estate-construction",
+  "risk": [],
+  "notes": "Buying group for independent builders' merchants."
+}

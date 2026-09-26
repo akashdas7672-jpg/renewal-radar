@@ -1,0 +1,73 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "wolf777-news-fc-goa-front-of-shirt-2024",
+  "title": "Wolf777 News was FC Goa's principal (front-of-shirt) sponsor for ISL 2024-25",
+  "status": "expired",
+  "origin": "roster",
+  "counterparty": "wolf777-news",
+  "properties": [
+    "fc-goa"
+  ],
+  "seller": "fc-goa-club",
+  "dealType": "front-of-shirt",
+  "announced": "2024-09-12",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2024/25",
+    "note": "ISGL held FC Goa's front-of-shirt slot in 2025-26."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/isl-2024-25-fc-goa-unveil-wolf777-as-new-principal-sponsor/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25: FC Goa unveil Wolf777 News as new principal sponsor",
+      "date": "2024-09-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/isl-2024-25-sponsors-watch-fc-goa/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25 Sponsors Watch: FC Goa",
+      "date": "2024-11-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://khelnow.com/football/indian-football-isl-fc-goa-sponsors-202411",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of FC Goa in ISL 2024-2025?",
+      "date": "2024-11-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25"
+  ],
+  "notes": "SportsMint's sponsors round-up puts Wolf777 News on the shirt front in 2024-25; outlets described it as a news platform, and no source seen here links it to a betting operator. Recorded because ISGL took over the slot for 2025-26.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint and Khel Now 2024-25 sponsor coverage, recorded as the slot ISGL replaced."
+    }
+  ]
+}

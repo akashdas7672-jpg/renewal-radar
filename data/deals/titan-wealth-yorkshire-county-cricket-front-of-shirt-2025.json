@@ -1,0 +1,61 @@
+{
+  "id": "titan-wealth-yorkshire-county-cricket-front-of-shirt-2025",
+  "title": "Titan Wealth is the Yorkshire women’s front-of-shirt partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "titan-wealth",
+  "properties": [
+    "yorkshire-county-cricket"
+  ],
+  "seller": "yorkshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "women",
+  "dealType": "front-of-shirt",
+  "announced": "2025-04-14",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://yorkshireccc.com/news/titan-wealth-announced-as-new-official-partner-of-yorkshire-ccc/",
+      "outlet": "Yorkshire County Cricket Club",
+      "headline": "Titan Wealth Announced As New Official Partner Of Yorkshire CCC",
+      "date": "2025-04-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://yorkshireccc.com/sponsors/",
+      "outlet": "Yorkshire County Cricket Club",
+      "headline": "Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Titan became the women’s team’s first front-of-shirt partner on the 50-over and T20 kits in 2025, with branding on the men’s shirts too; it remains on Yorkshire’s official partner list. The 2026 shirt placement is inferred from that listing, not a 2026 release.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Yorkshire release and the sponsors page."
+    }
+  ]
+}

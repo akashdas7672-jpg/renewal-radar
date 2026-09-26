@@ -1,0 +1,24 @@
+{
+  "id": "melbat",
+  "name": "Melbat",
+  "aliases": [
+    "Melbat.live",
+    "Melbat live"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "substitute-name",
+      "restrictions": [
+        "in-betting-ads"
+      ],
+      "linkedBrand": "Melbet",
+      "note": "Khel Now describes the Melbat news page as “an offset of the popular betting company – Melbet”; its own site promotes betting predictions.",
+      "sourceUrl": "https://khelnow.com/football/indian-football-isl-chennaiyin-fc-sponsors-202410"
+    }
+  ],
+  "website": "https://melbat.live/",
+  "notes": "Sports news and predictions site that sponsors Indian cricket and football teams."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "kolkata-royal-tigers",
+  "name": "Kolkata Royal Tigers",
+  "aliases": [],
+  "formerNames": [
+    {
+      "name": "Lux Shyam Kolkata Tigers",
+      "until": "2025"
+    }
+  ],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bengal-pro-t20",
+  "gender": "both",
+  "owners": [
+    "lux-industries",
+    "shyam-steel"
+  ],
+  "website": "https://bengalt20league.com/teams/lux-shyam-kolkata-tigers"
+}

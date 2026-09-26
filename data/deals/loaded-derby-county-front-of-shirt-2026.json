@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://blog.loaded.com/partnerships/loaded-announces-front-of-shirt-partnership-with-derby-county/",
+      "outlet": "Loaded",
+      "headline": "Loaded Announces Front of Shirt Partnership with Derby County",
+      "date": "2026-05-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Derby County release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Loaded."
     }
   ]
 }

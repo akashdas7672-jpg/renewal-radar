@@ -1,0 +1,15 @@
+{
+  "id": "exeter-city",
+  "name": "Exeter City",
+  "aliases": [
+    "The Grecians"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.exetercityfc.co.uk/"
+}

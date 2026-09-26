@@ -1,0 +1,62 @@
+{
+  "id": "melbat-chepauk-super-gillies-front-of-shirt-2025",
+  "title": "Melbat is Chepauk Super Gillies' key principal sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "melbat",
+  "properties": [
+    "chepauk-super-gillies"
+  ],
+  "seller": "chepauk-super-gillies-franchise",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-06-12",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://chepauksupergillies.com/",
+      "outlet": "Chepauk Super Gillies (official site)",
+      "headline": "Chepauk Super Gillies",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://melbat.live/49909-uniting-superheroes-around-the-cricket-pitch-melbat-is-the-key-principal-sponsor-of-chepauk-super-gillies/",
+      "outlet": "Melbat",
+      "headline": "Uniting Superheroes around the Cricket Pitch: Melbat is the Key Principal Sponsor of Chepauk Super Gillies",
+      "date": "2025-06-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025",
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Melbat announced itself as 'Key Principal Sponsor' in June 2025, and the team site still lists it under that label with logos uploaded in July 2026. 'Key principal sponsor' is read as the lead shirt slot; terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (team site, Melbat announcement)."
+    }
+  ]
+}

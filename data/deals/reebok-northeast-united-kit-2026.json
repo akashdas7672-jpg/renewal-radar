@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/reebok-returns-to-indian-football-with-northeast-united-fc-partnership/",
+      "outlet": "SportsMint Media",
+      "headline": "Reebok returns to Indian football with NorthEast United FC partnership",
+      "date": "2026-09-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Reebok unveiled NorthEast United's new-season kit in Mumbai; term and fee were not disclosed.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: The Bridge report."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

@@ -5,23 +5,69 @@
   "watchlist": true,
   "origin": "news",
   "counterparty": "cga-india",
-  "properties": ["commonwealth-games-2030"],
+  "properties": [
+    "commonwealth-games-2030"
+  ],
   "seller": "commonwealth-sport",
   "country": "IN",
   "sport": "multi-sport",
   "competition": "multi-sport-in",
   "gender": "both",
   "dealType": "hosting",
-  "announced": null,
+  "announced": "2025-11-26",
   "termStart": null,
-  "expiry": { "precision": "year", "value": "2030", "note": "One-off hosting of the 2030 Games; no dates published on the source page." },
+  "expiry": {
+    "precision": "year",
+    "value": "2030",
+    "note": "One-off hosting of the 2030 Games; no dates published on the source page."
+  },
   "figures": [],
   "sources": [
-    { "id": "s1", "url": "https://www.commonwealthsport.com/news/4408937/amdavad-india-confirmed-as-host-of-the-2030-centenary-games", "outlet": "Commonwealth Sport", "headline": "Amdavad, India confirmed as host of the 2030 Centenary Games", "date": "2026-09-26", "kind": "party", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+    {
+      "id": "s1",
+      "url": "https://www.commonwealthsport.com/news/4408937/amdavad-india-confirmed-as-host-of-the-2030-centenary-games",
+      "outlet": "Commonwealth Sport",
+      "headline": "Amdavad, India confirmed as host of the 2030 Centenary Games",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/major-events/commonwealth-games-2030-host-ahmedabad-india-november-2025/",
+      "outlet": "SportsPro (PA)",
+      "headline": "Ahmedabad confirmed as 2030 Commonwealth Games host",
+      "date": "2025-11-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
   ],
   "rosterSeasons": [],
   "replaces": [],
   "lastVerified": "2026-09-26",
   "notes": "Delegates of the 74 Commonwealth members ratified India's bid at the Commonwealth Sport General Assembly in Glasgow; CGA India leads delivery with the host city. The release page shows no publication date, so the access date is used and the announcement date is left blank.",
-  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from the Commonwealth Sport release." }]
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (watchlist): verified from the Commonwealth Sport release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsPro (PA)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": null,
+      "to": "2025-11-26",
+      "note": "SportsPro (PA) reported the award on 26 November 2025; the date was missing."
+    }
+  ]
 }

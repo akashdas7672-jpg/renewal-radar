@@ -1,0 +1,61 @@
+{
+  "id": "vida-kovai-kings-title-2026",
+  "title": "VIDA becomes title partner of Kovai Kings for TNPL 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "vida",
+  "properties": [
+    "kovai-kings"
+  ],
+  "seller": "kovai-kings-franchise",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2026-07-29",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://chennaipatrika.com/post/vida-named-official-title-partner-of-kovai-kings-for-tnpl-2026-season",
+      "outlet": "Chennai Patrika",
+      "headline": "VIDA Named Official Title Partner of Kovai Kings for TNPL 2026 Season",
+      "date": "2026-07-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.dtnext.in/news/sports/kovai-kings-names-announces-vida-title-partner-in-tnpl",
+      "outlet": "DT Next",
+      "headline": "Kovai Kings names announces VIDA title partner in TNPL",
+      "date": "2026-07-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Hero MotoCorp's VIDA EV brand took the team's title slot, renaming it VIDA Kovai Kings, with branding on match jerseys, helmets and training kit. Owner named as Ananth Karthikeyan; terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (Chennai Patrika release, DT Next)."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "maharaja-trophy-ksca-t20",
+  "name": "Maharaja Trophy KSCA T20",
+  "aliases": [
+    "Maharaja Trophy"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharaja-trophy",
+  "gender": "men",
+  "owners": [
+    "karnataka-state-cricket-association"
+  ]
+}

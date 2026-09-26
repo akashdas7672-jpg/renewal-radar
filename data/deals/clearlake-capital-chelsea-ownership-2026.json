@@ -14,7 +14,7 @@
   "competition": "premier-league",
   "gender": "men",
   "dealType": "ownership",
-  "announced": null,
+  "announced": "2026-09-16",
   "termStart": null,
   "expiry": {
     "precision": "undisclosed",
@@ -47,6 +47,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.chelseafc.com/en/news/article/chelsea-fc-announces-ownership-transition",
+      "outlet": "Chelsea FC",
+      "headline": "Chelsea FC announces ownership transition",
+      "date": "2026-09-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [],
@@ -58,6 +69,19 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsPro, citing the Financial Times."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Chelsea FC."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": null,
+      "to": "2026-09-16",
+      "note": "Chelsea’s own statement is dated 16 September 2026; the date was missing."
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "real-kashmir",
+  "name": "Real Kashmir FC",
+  "aliases": [
+    "Real Kashmir",
+    "RKFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "real-kashmir-fc"
+  ]
+}

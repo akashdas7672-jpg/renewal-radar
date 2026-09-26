@@ -1,0 +1,72 @@
+{
+  "id": "adam-hewitt-kidderminster-harriers-front-of-shirt",
+  "title": "Adam Hewitt Ltd on the front of Kidderminster Harriers shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adam-hewitt",
+  "properties": [
+    "kidderminster-harriers"
+  ],
+  "seller": "kidderminster-harriers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2021/22",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.harriers.co.uk/news/2026/04/03/fridays-match-sponsor-adam-hewitt-limited",
+      "outlet": "Kidderminster Harriers FC",
+      "headline": "Friday's Match Sponsor: Adam Hewitt Limited",
+      "date": "2026-04-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.harriers.co.uk/news/2026/07/13/home-kit-here",
+      "outlet": "Kidderminster Harriers FC",
+      "headline": "Home Kit HERE",
+      "date": "2026-07-13",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.harriers.co.uk/news/2026/07/13/26-27-away-kit-revealed",
+      "outlet": "Kidderminster Harriers FC",
+      "headline": "26-27 Away Kit Revealed",
+      "date": "2026-07-13",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The salvage firm has been front-of-shirt sponsor since 2021/22, per the club in April 2026. Both 2026/27 kit releases list Adam Hewitt first among the shirt sponsors but do not state positions. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

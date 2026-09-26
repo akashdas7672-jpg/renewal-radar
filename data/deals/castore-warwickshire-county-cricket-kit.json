@@ -1,0 +1,50 @@
+{
+  "id": "castore-warwickshire-county-cricket-kit",
+  "title": "Castore is Warwickshire’s technical kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "castore",
+  "properties": [
+    "warwickshire-county-cricket"
+  ],
+  "seller": "warwickshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.edgbaston.com/media-article/bears-launch-vitality-blast-kit",
+      "outlet": "Warwickshire CCC",
+      "headline": "Bears launch Vitality Blast kit",
+      "date": "2026-04-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Castore designed the 2026 Bears Vitality Blast shirt, worn by both the men’s and women’s teams. No start date or term is published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Warwickshire kit release."
+    }
+  ]
+}

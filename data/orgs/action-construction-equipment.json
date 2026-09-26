@@ -1,0 +1,11 @@
+{
+  "id": "action-construction-equipment",
+  "name": "Action Construction Equipment",
+  "aliases": [
+    "ACE"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "industrial",
+  "risk": []
+}

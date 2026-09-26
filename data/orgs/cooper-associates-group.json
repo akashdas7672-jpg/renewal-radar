@@ -1,0 +1,12 @@
+{
+  "id": "cooper-associates-group",
+  "name": "Cooper Associates Group",
+  "aliases": [
+    "Cooper Associates"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "banking-finance",
+  "risk": [],
+  "notes": "Taunton-based mortgages, wealth management and accountancy group."
+}

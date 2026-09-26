@@ -1,0 +1,50 @@
+{
+  "id": "hotchkins-group-bristol-rovers-front-of-shirt-2026",
+  "title": "Hotchkins Group moves onto Bristol Rovers' men's shirt front",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "hotchkins-group",
+  "properties": [
+    "bristol-rovers"
+  ],
+  "seller": "bristol-rovers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-06-12",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Release covers 2026/27; length not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bristolrovers.co.uk/news/bristol-rovers-welcome-hotchkins-group-mens-primary-kit-partner",
+      "outlet": "Bristol Rovers",
+      "headline": "Bristol Rovers welcome Hotchkins Group as Men’s Primary Kit Partner",
+      "date": "2026-06-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Sleeve sponsor since 2024, the Bristol building firm is now on the front of the men's primary kit as well as the sleeve; the women's team and the other 2026/27 kits have separate sponsors. The release shows '12th June' without a year; 2026 is inferred from its 2026/27 context.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Bristol Rovers release."
+    }
+  ]
+}

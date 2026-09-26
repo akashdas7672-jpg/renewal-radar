@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/delhi-capitals-dp-world-title-partner-wpl/",
+      "outlet": "SportsPro",
+      "headline": "DP World expands Delhi Capitals deal to include WPL team",
+      "date": "2024-02-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsMint WPL 2026 roster."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsPro."
     }
   ]
 }

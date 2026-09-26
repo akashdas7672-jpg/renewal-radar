@@ -1,0 +1,51 @@
+{
+  "id": "cinch-cinch-county-ground-naming-2026",
+  "title": "cinch takes naming rights to Northamptonshire’s ground in a six-year deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "cinch",
+  "properties": [
+    "cinch-county-ground",
+    "northamptonshire-county-cricket"
+  ],
+  "seller": "northamptonshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "naming",
+  "announced": "2026-05-08",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Six-year deal; end date not stated"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nccc.co.uk/news/introducing-the-cinch-county-ground/",
+      "outlet": "Northamptonshire CCC",
+      "headline": "Introducing the cinch County Ground",
+      "date": "2026-05-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club’s first naming-rights deal in its history renames The County Ground as the cinch County Ground. It extends a four-year relationship with lead principal partner cinch.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Northamptonshire release."
+    }
+  ]
+}

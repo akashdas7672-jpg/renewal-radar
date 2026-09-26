@@ -1,0 +1,10 @@
+{
+  "id": "tic-health",
+  "name": "TIC Health",
+  "aliases": [],
+  "kind": "company",
+  "country": "UK",
+  "category": "healthcare",
+  "risk": [],
+  "notes": "Diagnostic healthcare group (TIC Cardio, TIC Imaging, TIC Physio and others)."
+}

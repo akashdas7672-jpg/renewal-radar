@@ -1,0 +1,72 @@
+{
+  "id": "ibc-buying-group-middlesex-county-cricket-front-of-shirt-2026",
+  "title": "IBC Buying Group is on the front of all Middlesex men’s playing shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "ibc-buying-group",
+  "properties": [
+    "middlesex-county-cricket"
+  ],
+  "seller": "middlesex-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Two-year partnership from 2026; end date not stated"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.middlesexccc.com/news/2026/02/middlesex-cricket-announce-partnership-with-ibc-buying-group",
+      "outlet": "Middlesex Cricket",
+      "headline": "Middlesex Cricket announce partnership with IBC Buying Group",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://buildersmerchantsjournal.net/middlesex-cricket-scores-partnership-with-ibc-buying-group/",
+      "outlet": "Builders Merchants Journal",
+      "headline": "Middlesex Cricket scores partnership with IBC Buying Group",
+      "date": "2026-02-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.buildersmerchantsnews.co.uk/news/merchants/ibc-announces-partnership-mccc",
+      "outlet": "Builders' Merchants News",
+      "headline": "IBC announces partnership with MCCC",
+      "date": "2026-02-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Two-year deal putting IBC on the front of the men’s Championship, One-Day Cup and Blast shirts. The Middlesex release is dated only to February 2026 in its URL, so the access date is used for it; trade press reported the deal on 17 February 2026.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Middlesex release and two builders’-merchant trade outlets."
+    }
+  ]
+}

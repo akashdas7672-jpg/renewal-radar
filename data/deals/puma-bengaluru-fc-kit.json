@@ -1,0 +1,62 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "puma-bengaluru-fc-kit",
+  "title": "Puma is Bengaluru FC's kit supplier",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "puma",
+  "properties": [
+    "bengaluru-fc"
+  ],
+  "seller": "bengaluru-football-club",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": "2014",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Long-running supplier deal; term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bengalurufc.com/",
+      "outlet": "Bengaluru FC",
+      "headline": "Bengaluru FC official website (2025-26 BFC PUMA kits; principal sponsors)",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-isl-bengaluru-fc-sponsors-202410",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of Bengaluru FC in ISL 2024-2025?",
+      "date": "2024-10-30",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25",
+    "2025/26"
+  ],
+  "notes": "Khel Now says Puma has supplied Bengaluru FC's kits since 2014, and the club site promotes 'The 2025-26 BFC PUMA Kits' with Puma among its principal sponsors. The undated club homepage (s1) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Bengaluru FC website and Khel Now."
+    }
+  ]
+}

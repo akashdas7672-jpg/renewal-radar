@@ -1,0 +1,15 @@
+{
+  "id": "burton-albion",
+  "name": "Burton Albion",
+  "aliases": [
+    "Burton Albion FC",
+    "The Brewers"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

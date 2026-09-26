@@ -1,0 +1,63 @@
+{
+  "id": "fibrely-sheffield-wednesday-front-of-shirt-2026",
+  "title": "Fibrely named Sheffield Wednesday's front-of-shirt partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "fibrely",
+  "properties": [
+    "sheffield-wednesday"
+  ],
+  "seller": "sheffield-wednesday-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-08",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Release covers the 2026-27 season; length not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.swfc.co.uk/news/2026/july/08/fibrely-named-front-of-shirt-partner/",
+      "outlet": "Sheffield Wednesday FC",
+      "headline": "FIBRELY NAMED FRONT-OF-SHIRT PARTNER",
+      "date": "2026-07-08",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/9776858757/sheffield-wednesday-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Sheffield Wednesday 26-27 Third Kit Released",
+      "date": "2026-09-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [
+    "mr-vegas-sheffield-wednesday-front-of-shirt-2025"
+  ],
+  "lastVerified": "2026-09-26",
+  "notes": "South Yorkshire broadband and mobile provider on the home, away and third shirts, taking over from online casino brand Mr Vegas.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

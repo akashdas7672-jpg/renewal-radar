@@ -1,0 +1,14 @@
+{
+  "id": "afc-wimbledon",
+  "name": "AFC Wimbledon",
+  "aliases": [
+    "The Dons"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

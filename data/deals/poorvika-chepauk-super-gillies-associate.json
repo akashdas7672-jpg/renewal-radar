@@ -1,0 +1,50 @@
+{
+  "id": "poorvika-chepauk-super-gillies-associate",
+  "title": "Poorvika is a principal sponsor of Chepauk Super Gillies (2026)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "poorvika",
+  "properties": [
+    "chepauk-super-gillies"
+  ],
+  "seller": "chepauk-super-gillies-franchise",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "dealType": "associate",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://chepauksupergillies.com/",
+      "outlet": "Chepauk Super Gillies (official site)",
+      "headline": "Chepauk Super Gillies",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as 'Principal Sponsor' beneath Melbat's 'Key Principal Sponsor' on the team site (logo uploaded July 2026); kit position and terms not stated.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (team site)."
+    }
+  ]
+}

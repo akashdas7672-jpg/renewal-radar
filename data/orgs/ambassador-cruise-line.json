@@ -1,0 +1,12 @@
+{
+  "id": "ambassador-cruise-line",
+  "name": "Ambassador Cruise Line",
+  "aliases": [
+    "Ambassador"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "airline-travel",
+  "risk": [],
+  "notes": "No-fly cruise line headquartered in Purfleet, Essex."
+}

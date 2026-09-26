@@ -1,0 +1,73 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "skechers-mohun-bagan-super-giant-kit-2024",
+  "title": "Skechers is Mohun Bagan Super Giant's official kit partner",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "skechers",
+  "properties": [
+    "mohun-bagan-super-giant"
+  ],
+  "seller": "mohun-bagan-sg",
+  "dealType": "kit",
+  "announced": "2024-09-25",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published; MBFT reported in February 2026 that Skechers would continue."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/isl-2024-25-mohun-bagan-super-giant-ink-partnership-with-skechers/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25: Mohun Bagan Super Giant ink partnership with Skechers",
+      "date": "2024-09-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-isl-mohun-bagan-sponsors-202410",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of Mohun Bagan in ISL 2024-25?",
+      "date": "2024-10-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.mbft.in/2026/02/Sponsorship-Deal-at-Bagan.html",
+      "outlet": "MBFT (Mariners Beyond Field Talks)",
+      "headline": "Mohun Bagan bags in Kingfisher; Limca, Arun Icecream to continue",
+      "date": "2026-02-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25",
+    "2025/26"
+  ],
+  "notes": "Skechers replaced Nivia as kit supplier from 2024-25, covering match kits, training wear and lifestyle apparel; MBFT lists it among partners continuing for the 2025-26 season. No fee was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): SportsMint, Khel Now and MBFT."
+    }
+  ]
+}

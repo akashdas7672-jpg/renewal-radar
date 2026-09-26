@@ -1,0 +1,61 @@
+{
+  "id": "classic-builders-plymouth-argyle-front-of-shirt-2026",
+  "title": "Classic Builders return as Plymouth Argyle's front-of-shirt sponsor for 2026/27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "classic-builders",
+  "properties": [
+    "plymouth-argyle"
+  ],
+  "seller": "plymouth-argyle-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-05-22",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.pafc.co.uk/news/classic-builders-return-front-shirt-sponsor",
+      "outlet": "Plymouth Argyle FC",
+      "headline": "Classic Builders return as front-of-shirt sponsor",
+      "date": "2026-05-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.pafc.co.uk/news/202627-argyle-home-kit-has-docked",
+      "outlet": "Plymouth Argyle FC",
+      "headline": "2026/27 Argyle Home Kit Has Docked",
+      "date": "2026-05-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The South West building firm returns after sponsoring the shirt in 2024/25.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

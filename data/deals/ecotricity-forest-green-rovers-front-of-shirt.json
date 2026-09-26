@@ -1,0 +1,50 @@
+{
+  "id": "ecotricity-forest-green-rovers-front-of-shirt",
+  "title": "Ecotricity on the front of Forest Green Rovers shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ecotricity",
+  "properties": [
+    "forest-green-rovers"
+  ],
+  "seller": "forest-green-rovers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fgr.co.uk/news/fgr-x-reflo-kit-launch/",
+      "outlet": "Forest Green Rovers",
+      "headline": "FGR x Reflo kit launch",
+      "date": "2025-07-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The 2025/26 home shirt, with Ecotricity across the chest, was launched to be worn for two seasons, so it carries into 2026/27. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "mr-vegas-sheffield-wednesday-front-of-shirt-2025",
+  "title": "Mr Vegas becomes Sheffield Wednesday's principal shirt sponsor for 2025/26",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mr-vegas",
+  "properties": [
+    "sheffield-wednesday"
+  ],
+  "seller": "sheffield-wednesday-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-championship",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-15",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.swfc.co.uk/news/2025/july/15/owls-welcome-mr-vegas-as-principal-shirt-sponsor-for-2025-26/",
+      "outlet": "Sheffield Wednesday FC",
+      "headline": "Owls welcome Mr Vegas as Principal Shirt Sponsor for 2025/26",
+      "date": "2025-07-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.swfc.co.uk/news/2025/december/18/thank-you-to-our-principal-partners-mr-vegas-/",
+      "outlet": "Sheffield Wednesday FC",
+      "headline": "Thank you to our Principal Partners Mr Vegas!",
+      "date": "2025-12-18",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "One-season front-of-shirt deal with the online casino brand, played in the Championship; Fibrely replaced it for 2026/27.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: expired betting front-of-shirt deal recorded to link its 2026/27 replacement, from club releases."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gokulam-kerala",
+  "name": "Gokulam Kerala FC",
+  "aliases": [
+    "Gokulam Kerala",
+    "GKFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "gokulam-kerala-fc"
+  ]
+}

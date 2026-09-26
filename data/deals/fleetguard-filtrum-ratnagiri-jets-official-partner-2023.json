@@ -1,0 +1,61 @@
+{
+  "id": "fleetguard-filtrum-ratnagiri-jets-official-partner-2023",
+  "title": "Fleetguard Filtrum sponsors Ratnagiri Jets",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "fleetguard-filtrum",
+  "properties": [
+    "ratnagiri-jets"
+  ],
+  "seller": "jetsynthesys",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": "2023-09-18",
+  "termStart": "2023",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "reported in 2023 as a two-year partnership; still in the 2025 sponsor line-up"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/mpl-champions-ratnagiri-jets-develop-two-year-collaboration-with-filtrum-fleetguard/",
+      "outlet": "SportsMint Media",
+      "headline": "MPL champions Ratnagiri Jets develop two-year collaboration with Filtrum – FleetGuard",
+      "date": "2023-09-18",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/ratnagiri-jets-adds-gadre-marine-snix-sports-as-sponsors-ahead-of-mpl-season-three/",
+      "outlet": "SportsMint Media",
+      "headline": "Ratnagiri Jets adds Gadre Marine & SNIX Sports as sponsors ahead of MPL season three",
+      "date": "2025-05-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Signed in Sept 2023 as a two-year pact and still named in the team’s 2025 sponsor line-up; terms not disclosed. The 2026 MPL season was reportedly not held, so no later roster exists.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

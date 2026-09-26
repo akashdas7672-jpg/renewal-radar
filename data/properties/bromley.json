@@ -1,0 +1,14 @@
+{
+  "id": "bromley",
+  "name": "Bromley",
+  "aliases": [
+    "Bromley FC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

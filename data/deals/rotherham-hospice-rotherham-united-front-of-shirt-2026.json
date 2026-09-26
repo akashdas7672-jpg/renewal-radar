@@ -1,0 +1,62 @@
+{
+  "id": "rotherham-hospice-rotherham-united-front-of-shirt-2026",
+  "title": "Rotherham Hospice branding on Rotherham United's shirts, funded by Diamond Partners",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "rotherham-hospice",
+  "properties": [
+    "rotherham-united"
+  ],
+  "seller": "rotherham-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Diamond Partnership arrangement is for the 2026/27 campaign."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.themillers.co.uk/news/2026/june/12/2026-27-strips-available-to-purchase-pre-order/",
+      "outlet": "Rotherham United",
+      "headline": "2026/27 Strips Available to Purchase/Pre Order",
+      "date": "2026-06-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.themillers.co.uk/commercial/202627-diamond-partners-e87e9092",
+      "outlet": "Rotherham United",
+      "headline": "Our 2026/27 Diamond Partners",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Charity slot: five 2026/27 Diamond Partners (AESSEAL, AR Naylor and Sons, Hummel, Mears Group, TMG Mortgage Network) fund Rotherham Hospice branding on all kits for a second consecutive season. No dated announcement found (Diamond Partners page undated; access date used).",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Rotherham United kit release and Diamond Partners page."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "parimatch-sports",
+  "name": "Parimatch Sports",
+  "aliases": [],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "substitute-name",
+      "restrictions": [
+        "in-betting-ads"
+      ],
+      "linkedBrand": "Parimatch",
+      "note": "Carries the name of Parimatch, a betting operator (Manchester United named it official betting partner for Asia and MENA in 2025).",
+      "sourceUrl": "https://sportsmintmedia.com/parimatch-joins-manchester-united-as-official-betting-partner-for-asia-and-mena/"
+    }
+  ]
+}

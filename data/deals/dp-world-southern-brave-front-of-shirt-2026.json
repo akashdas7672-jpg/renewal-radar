@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/the-hundred-strengthens-commercial-appeal-with-wave-of-new-franchise-partnerships/",
+      "outlet": "SportsMint Media",
+      "headline": "The Hundred strengthens commercial appeal with wave of new franchise partnerships",
+      "date": "2026-07-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: verified from Sportcal."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

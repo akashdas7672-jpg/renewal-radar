@@ -1,0 +1,16 @@
+{
+  "id": "worcestershire-county-cricket",
+  "name": "Worcestershire",
+  "aliases": [
+    "Worcestershire Rapids"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "worcestershire-ccc"
+  ]
+}

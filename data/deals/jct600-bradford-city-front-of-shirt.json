@@ -1,0 +1,61 @@
+{
+  "id": "jct600-bradford-city-front-of-shirt",
+  "title": "JCT600 on the front of Bradford City shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "jct600",
+  "properties": [
+    "bradford-city"
+  ],
+  "seller": "bradford-city-afc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bradfordcityafc.com/news/2026/may/17/on-parade--2026-27-home-kit-on-sale-from-friday/",
+      "outlet": "Bradford City AFC",
+      "headline": "ON PARADE: 2026/27 HOME KIT ON SALE FROM FRIDAY",
+      "date": "2026-05-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bradfordcityafc.com/news/2026/july/07/on-display--2026-27-away-kit-on-sale-now/",
+      "outlet": "Bradford City AFC",
+      "headline": "ON DISPLAY: 2026/27 AWAY KIT ON SALE NOW",
+      "date": "2026-07-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The 2026/27 home and away kit launches say main partners JCT600 continue on the shirt front. No deal announcement or term was found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

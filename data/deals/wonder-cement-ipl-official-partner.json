@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/tata-ipl-2026-sponsors-watch/",
+      "outlet": "SportsMint Media",
+      "headline": "TATA IPL 2026: Sponsors Watch",
+      "date": "2026-03-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: IPLT20.com sponsors page only."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

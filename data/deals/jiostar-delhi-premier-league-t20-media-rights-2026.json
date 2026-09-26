@@ -1,0 +1,61 @@
+{
+  "id": "jiostar-delhi-premier-league-t20-media-rights-2026",
+  "title": "JioStar broadcasts the Delhi Premier League 2026 on Star Sports and JioHotstar",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "jiostar",
+  "properties": [
+    "delhi-premier-league-t20"
+  ],
+  "seller": "delhi-district-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.delhipremierleaguet20.com/",
+      "outlet": "Delhi Premier League (official site)",
+      "headline": "DPL - Delhi Premier League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wisden.com/cricket-news/dpl-2026-squads-schedule-live-streaming-and-all-you-need-to-know",
+      "outlet": "Wisden",
+      "headline": "DPL 2026: Squads, Schedule, Live Streaming And All You Need To Know",
+      "date": "2026-07-31",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The league site lists Star Sports 1 HD Hindi as broadcast partner and JioHotstar (with FanCode) as streaming partner; Wisden also names Star Sports 1 Hindi and JioHotstar. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: DPL official site partner list and Wisden."
+    }
+  ]
+}

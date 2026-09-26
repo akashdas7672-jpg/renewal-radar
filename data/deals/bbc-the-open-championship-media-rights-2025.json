@@ -5,23 +5,69 @@
   "watchlist": true,
   "origin": "news",
   "counterparty": "bbc",
-  "properties": ["the-open-championship"],
+  "properties": [
+    "the-open-championship"
+  ],
   "seller": "the-r-and-a",
   "country": "UK",
   "sport": "golf",
   "competition": "golf-uk",
   "gender": "men",
   "dealType": "media-rights",
-  "announced": "2025-07-21",
+  "announced": "2025-07-17",
   "termStart": "2025",
-  "expiry": { "precision": "year", "value": "2027", "note": "Reported as covering The Open from 2025 to 2027." },
+  "expiry": {
+    "precision": "year",
+    "value": "2027",
+    "note": "Reported as covering The Open from 2025 to 2027."
+  },
   "figures": [],
   "sources": [
-    { "id": "s1", "url": "https://sportsmintmedia.com/bbc-retains-broadcast-rights-to-the-open-championship-until-2027-in-multi-year-deal/", "outlet": "SportsMint Media", "headline": "BBC retains broadcast rights to The Open Championship until 2027 in multi-year deal", "date": "2025-07-21", "kind": "outlet", "claim": "confirms", "paywalled": false, "accessed": "2026-09-26" }
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/bbc-retains-broadcast-rights-to-the-open-championship-until-2027-in-multi-year-deal/",
+      "outlet": "SportsMint Media",
+      "headline": "BBC retains broadcast rights to The Open Championship until 2027 in multi-year deal",
+      "date": "2025-07-21",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/bbc-secures-uk-broadcast-rights-to-the-open/",
+      "outlet": "Sport Industry Group",
+      "headline": "BBC secures UK broadcast rights to The Open",
+      "date": "2025-07-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
   ],
   "rosterSeasons": [],
   "replaces": [],
   "lastVerified": "2026-09-26",
   "notes": "Multi-year deal with The R&A for free-to-air TV highlights, digital clips and full radio coverage. No fee disclosed; neither the BBC nor the R&A release could be retrieved, so the announcement date is the report's date.",
-  "changelog": [{ "date": "2026-09-26", "type": "created", "note": "Backfill (watchlist): verified from SportsMint Media; party release not retrieved." }]
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (watchlist): verified from SportsMint Media; party release not retrieved."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": "2025-07-21",
+      "to": "2025-07-17",
+      "note": "Sport Industry Group reported the deal on 17 July 2025, four days before the date we showed."
+    }
+  ]
 }

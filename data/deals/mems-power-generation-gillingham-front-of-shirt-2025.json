@@ -1,0 +1,61 @@
+{
+  "id": "mems-power-generation-gillingham-front-of-shirt-2025",
+  "title": "MEMS Power Generation returns to the front of Gillingham's shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "mems-power-generation",
+  "properties": [
+    "gillingham"
+  ],
+  "seller": "gillingham-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-06-09",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.gillinghamfootballclub.com/news/mems-power-generation-returns-front-gillingham-fc-shirts",
+      "outlet": "Gillingham FC",
+      "headline": "MEMS Power Generation returns to the front of Gillingham FC shirts",
+      "date": "2025-06-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.kentonline.co.uk/medway/sport/leaked-gills-shirt-officially-unveiled-by-club-340753/",
+      "outlet": "KentOnline",
+      "headline": "Gillingham Football Club's new home and away shirts for the 2026/27 League Two season",
+      "date": "2026-05-26",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Existing main sponsor MEMS returned to the shirt front from 2025/26, and KentOnline reports it remains the main playing-shirt sponsor for 2026/27. No term or fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Gillingham release plus KentOnline."
+    }
+  ]
+}

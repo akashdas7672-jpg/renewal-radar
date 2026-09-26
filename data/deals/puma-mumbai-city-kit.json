@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "puma-mumbai-city-kit",
+  "title": "Puma is Mumbai City FC's official kitting partner",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "puma",
+  "properties": [
+    "mumbai-city"
+  ],
+  "seller": "mumbai-city-fc",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Start and term not published."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mumbaicityfc.com/",
+      "outlet": "Mumbai City FC",
+      "headline": "Mumbai City FC official website (partner list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "notes": "The club website lists Puma as its Official Kitting Partner; no announcement or term was found. The undated partner list carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Mumbai City FC partner list."
+    }
+  ]
+}

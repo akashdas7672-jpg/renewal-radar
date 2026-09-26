@@ -1,0 +1,50 @@
+{
+  "id": "sure-solutions-tranmere-rovers-front-of-shirt-2026",
+  "title": "SURE Solutions becomes Tranmere Rovers' front-of-shirt partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sure-solutions",
+  "properties": [
+    "tranmere-rovers"
+  ],
+  "seller": "tranmere-rovers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-06-30",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Club calls it a long-term partnership; length not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.tranmererovers.co.uk/news/2026/june/30/sure-solutions-become-tranmere-rovers--new-front-of-shirt-partner/",
+      "outlet": "Tranmere Rovers",
+      "headline": "SURE Solutions become Tranmere Rovers' new Front of Shirt Partner",
+      "date": "2026-06-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Birkenhead industrial refrigeration firm on the front of the men's home, away and third shirts under a new long-term partnership. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Tranmere Rovers release."
+    }
+  ]
+}

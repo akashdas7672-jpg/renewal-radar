@@ -1,0 +1,12 @@
+{
+  "id": "maharashtra-cricket-association",
+  "name": "Maharashtra Cricket Association",
+  "aliases": [
+    "MCA"
+  ],
+  "kind": "governing-body",
+  "country": "IN",
+  "category": "sports-organisation",
+  "risk": [],
+  "website": "https://cricketmaharashtra.com/"
+}

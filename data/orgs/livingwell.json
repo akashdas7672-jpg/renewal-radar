@@ -1,0 +1,13 @@
+{
+  "id": "livingwell",
+  "name": "LivingWell",
+  "aliases": [
+    "Living Well UK",
+    "Living Well"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "healthcare",
+  "risk": [],
+  "notes": "Provides free mental health support across Birmingham and Solihull."
+}

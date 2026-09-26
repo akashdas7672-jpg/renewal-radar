@@ -1,0 +1,61 @@
+{
+  "id": "kukri-sports-somerset-county-cricket-kit",
+  "title": "Kukri Sports is Somerset’s official kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "kukri-sports",
+  "properties": [
+    "somerset-county-cricket"
+  ],
+  "seller": "somerset-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": "2025-04-01",
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Extension term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://somersetcountycc.co.uk/news/club-news/sccc-extends-long-standing-partnership-with-kukri-sports/",
+      "outlet": "Somerset CCC",
+      "headline": "SCCC Extends Long-Standing Partnership with Kukri Sports",
+      "date": "2025-04-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://somersetcountycc.co.uk/news/club-news/tradition-meets-evolution-2026-county-championship-shirt-revealed/",
+      "outlet": "Somerset CCC",
+      "headline": "Tradition Meets Evolution: 2026 County Championship Shirt Revealed",
+      "date": "2026-03-29",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Kukri, Somerset’s kit supplier since 2011, extended in 2025 and now also kits the professional women’s team. The 2026 Championship shirt was launched in association with Kukri.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: two Somerset releases."
+    }
+  ]
+}

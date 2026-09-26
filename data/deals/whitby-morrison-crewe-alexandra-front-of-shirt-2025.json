@@ -1,0 +1,61 @@
+{
+  "id": "whitby-morrison-crewe-alexandra-front-of-shirt-2025",
+  "title": "Whitby Morrison on the front of Crewe Alexandra's shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "whitby-morrison",
+  "properties": [
+    "crewe-alexandra"
+  ],
+  "seller": "crewe-alexandra-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-04-29",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.crewealex.net/news/2025/april/29/mornflake-and-whitby-morrison-announced-as-joint-headline-partners/",
+      "outlet": "Crewe Alexandra",
+      "headline": "Mornflake and Whitby Morrison announced as joint Headline Partners",
+      "date": "2025-04-29",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.crewealex.net/news/2026/may/14/26-27-home-shirt---railwaymen-remodelled/",
+      "outlet": "Crewe Alexandra",
+      "headline": "26/27 Home Shirt | Railwaymen Remodelled",
+      "date": "2026-05-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Crewe ice-cream-van maker Whitby Morrison became front-of-shirt sponsor from 2025/26 under a joint headline partnership with stadium sponsor Mornflake, and is on the 2026/27 home shirt. No term or fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Crewe Alexandra releases (2025 deal, 2026/27 home kit)."
+    }
+  ]
+}

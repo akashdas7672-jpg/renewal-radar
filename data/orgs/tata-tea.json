@@ -1,0 +1,12 @@
+{
+  "id": "tata-tea",
+  "name": "Tata Tea",
+  "aliases": [
+    "Tata Tea Agni"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "parent": "tata-group",
+  "category": "food-beverage",
+  "risk": []
+}

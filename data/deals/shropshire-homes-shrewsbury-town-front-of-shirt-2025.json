@@ -1,0 +1,61 @@
+{
+  "id": "shropshire-homes-shrewsbury-town-front-of-shirt-2025",
+  "title": "Shropshire Homes sponsor the front of all three Shrewsbury Town shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "shropshire-homes",
+  "properties": [
+    "shrewsbury-town"
+  ],
+  "seller": "shrewsbury-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-06-16",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2025 release covered 2025/26; no renewal terms published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.shrewsburytown.com/news/2025/june/16/shropshire-homes-to-sponsor-all-three-shrewsbury-shirts-next-season",
+      "outlet": "Shrewsbury Town",
+      "headline": "Shropshire Homes to sponsor all three Shrewsbury Town shirts next season",
+      "date": "2025-06-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.thekitman.co.uk/shrewsbury-town-unveils-140th-anniversary-home-kit-for-2026-27/",
+      "outlet": "The Kitman",
+      "headline": "Shrewsbury Town Unveils 140th Anniversary Home Kit for 2026-27",
+      "date": "2026-06-11",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Club sponsor since 1986, Shropshire Homes added the home shirt to the away and third for 2025/26; The Kitman shows it on the front of the 2026/27 home shirt. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Shrewsbury Town release plus The Kitman."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "dafanews-mumbai-city-back-of-shirt-2024",
+  "title": "DafaNews was Mumbai City FC's principal partner and back-of-shirt sponsor for ISL 2024-25",
+  "status": "expired",
+  "origin": "roster",
+  "counterparty": "dafanews",
+  "properties": [
+    "mumbai-city"
+  ],
+  "seller": "mumbai-city-fc",
+  "dealType": "back-of-shirt",
+  "announced": "2024-09-20",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2024/25"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mumbaicityfc.com/news/mumbai-city-fc-announce-dafanews-as-principal-partner-for-isl-2024-25-season",
+      "outlet": "Mumbai City FC",
+      "headline": "Mumbai City FC Announce DafaNews As Principal Partner for ISL 2024-25 Season",
+      "date": "2024-09-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/isl-2024-25-mumbai-city-fc-extend-pact-with-dafanews-as-principal-partner/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25: Mumbai City FC extend pact with DafaNews as principal partner",
+      "date": "2024-09-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25"
+  ],
+  "notes": "The club named DafaNews its principal partner for 2024-25 with the back-of-shirt placement; ISGL held the back of the shirt in 2025-26.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Mumbai City FC release and SportsMint, recorded as the slot ISGL replaced."
+    }
+  ]
+}

@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/london-city-lionesses-nike-shirt-sponsorship-michele-kang-september-2026/",
+      "outlet": "SportsPro",
+      "headline": "Michele Kang: London City’s Nike shirt deal ‘worth more’ than some in Premier League",
+      "date": "2026-09-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Women's-only deal at the WSL's one fully independent club; the shirt carries a distinctive Nike design featuring the Goddess of Victory, first worn on 4 September 2026. No fee disclosed.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: London City Lionesses release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsPro."
     }
   ]
 }

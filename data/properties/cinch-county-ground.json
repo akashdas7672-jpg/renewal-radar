@@ -1,0 +1,17 @@
+{
+  "id": "cinch-county-ground",
+  "name": "cinch County Ground",
+  "aliases": [],
+  "formerNames": [
+    {
+      "name": "The County Ground",
+      "until": "2026-05"
+    }
+  ],
+  "kind": "venue",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": []
+}

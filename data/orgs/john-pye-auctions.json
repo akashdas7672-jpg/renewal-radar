@@ -1,0 +1,12 @@
+{
+  "id": "john-pye-auctions",
+  "name": "John Pye Auctions",
+  "aliases": [
+    "John Pye"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "other",
+  "risk": [],
+  "notes": "Nottingham-based auction house."
+}

@@ -17,9 +17,9 @@
   "announced": "2024-07-30",
   "termStart": "2024/25",
   "expiry": {
-    "precision": "year",
-    "value": "2031",
-    "note": "Seven-year agreement 'until 2031'."
+    "precision": "season",
+    "value": "2030/31",
+    "note": "Seven-year deal “until the end of the 2030/2031 season” (DAZN release)."
   },
   "figures": [],
   "sources": [
@@ -30,6 +30,17 @@
       "headline": "DAZN signs global semi-pro soccer streaming deal with England's National League",
       "date": "2024-07-30",
       "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://dazngroup.com/press-room/dazn-secures-english-domestic-football-with-acquisition-of-exclusive-broadcast-rights-to-the-national-league/",
+      "outlet": "DAZN Group",
+      "headline": "DAZN secures english domestic football with acquisition of exclusive broadcast rights to the National League",
+      "date": "2024-07-30",
+      "kind": "party",
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
@@ -44,6 +55,27 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsPro report (announcement date taken from the report)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: DAZN Group."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "expiry",
+      "from": {
+        "precision": "year",
+        "value": "2031",
+        "note": "Seven-year agreement 'until 2031'."
+      },
+      "to": {
+        "precision": "season",
+        "value": "2030/31",
+        "note": "Seven-year deal “until the end of the 2030/2031 season” (DAZN release)."
+      },
+      "note": "DAZN’s own release gives the end season, which is more precise than the year we showed."
     }
   ]
 }

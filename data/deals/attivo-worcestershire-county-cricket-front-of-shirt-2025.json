@@ -1,0 +1,61 @@
+{
+  "id": "attivo-worcestershire-county-cricket-front-of-shirt-2025",
+  "title": "Attivo is Worcestershire’s principal partner and white-ball front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "attivo",
+  "properties": [
+    "worcestershire-county-cricket"
+  ],
+  "seller": "worcestershire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2025-04-16",
+  "termStart": "2025",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year deal; end date not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://wccc.co.uk/news/attivo-becomes-principal-partner-of-worcestershire-county-cricket-club-in-landmark-multi-year-deal/",
+      "outlet": "Worcestershire CCC",
+      "headline": "Attivo Becomes Principal Partner of Worcestershire County Cricket Club in Landmark Multi-Year Deal",
+      "date": "2025-04-16",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://wccc.co.uk/commercial/official-sponsors-partners/",
+      "outlet": "Worcestershire CCC",
+      "headline": "Official Sponsors & Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "After a year as the women’s first front-of-shirt sponsor in 2024, Attivo became principal partner in a multi-year deal covering the front of the men’s and women’s Rapids shirts in the Vitality Blast and One-Day Cup. The club’s current partner page lists Attivo as Official Principal Partner.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Worcestershire release and the club partners page."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "surrey-county-cricket",
+  "name": "Surrey",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "surrey-ccc"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "john-pye-auctions-nottinghamshire-county-cricket-front-of-shirt",
+  "title": "John Pye Auctions is Nottinghamshire’s shirt sponsor to 2028",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "john-pye-auctions",
+  "properties": [
+    "nottinghamshire-county-cricket"
+  ],
+  "seller": "nottinghamshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2023-06-04",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2028"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.trentbridge.co.uk/news/2023/june/john-pye-auctions-extends-trent-bridge-partnership-with-five-year-deal.html",
+      "outlet": "Nottinghamshire CCC",
+      "headline": "John Pye Auctions Extends Trent Bridge Partnership With Five Year Deal",
+      "date": "2023-06-04",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trentbridge.co.uk/news/2025/december/outlaws-and-the-blaze-unveil-2026-white-ball-kits.html",
+      "outlet": "Nottinghamshire CCC",
+      "headline": "Outlaws and The Blaze unveil 2026 white-ball kits",
+      "date": "2025-12-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trentbridge.co.uk/commercial/sponsors.html",
+      "outlet": "Nottinghamshire CCC",
+      "headline": "Team Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club’s leading partner since 2014 extended to 2028 in 2023, covering the men’s, women’s and The Blaze shirts; it is on the front of the 2026 Notts Outlaws and The Blaze white-ball shirts. The sponsors page lists it as Club Sponsor.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: two Trent Bridge releases plus the sponsors page."
+    }
+  ]
+}

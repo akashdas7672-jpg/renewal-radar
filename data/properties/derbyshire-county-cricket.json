@@ -1,0 +1,16 @@
+{
+  "id": "derbyshire-county-cricket",
+  "name": "Derbyshire",
+  "aliases": [
+    "Derbyshire Falcons"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "derbyshire-ccc"
+  ]
+}

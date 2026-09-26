@@ -1,0 +1,61 @@
+{
+  "id": "mr-vegas-reading-front-of-shirt-2026",
+  "title": "Mr Vegas becomes Reading's front-of-shirt partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mr-vegas",
+  "properties": [
+    "reading"
+  ],
+  "seller": "reading-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-23",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.readingfc.co.uk/news/2026/july/23/reading-football-club-announce-mr-vegas-as-new-front-of-shirt-partner/",
+      "outlet": "Reading FC",
+      "headline": "Mr Vegas becomes new front-of-shirt partner",
+      "date": "2026-07-23",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/9016850386/reading-26-27-home-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Reading 26-27 Home Kit Released",
+      "date": "2026-07-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Club-record front-of-shirt deal with the online casino brand on the men's first-team shirt, taking over from Select Car Leasing. No fee was published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "aqua-pura-carlisle-united-front-of-shirt-2025",
+  "title": "Aqua Pura signs three-year Carlisle United front-of-shirt extension",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "aqua-pura",
+  "properties": [
+    "carlisle-united"
+  ],
+  "seller": "carlisle-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-04-25",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2027/28",
+    "note": "Three-year deal agreed April 2025, taken as 2025/26 to 2027/28."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.carlisleunited.co.uk/news/aqua-pura-extend-front-shirt-sponsorship",
+      "outlet": "Carlisle United FC",
+      "headline": "AQUA PURA EXTEND FRONT-OF-SHIRT SPONSORSHIP",
+      "date": "2025-04-25",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.carlisleunited.co.uk/news/202627-macron-home-kit-launched",
+      "outlet": "Carlisle United FC",
+      "headline": "2026/27 MACRON HOME KIT LAUNCHED",
+      "date": "2026-07-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The Cumbrian water brand moved from shorts to front-of-shirt sponsor in 2024 and agreed a three-year extension in April 2025; the 2026/27 home kit release confirms it on the front. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

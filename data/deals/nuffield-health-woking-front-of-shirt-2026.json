@@ -1,0 +1,51 @@
+{
+  "id": "nuffield-health-woking-front-of-shirt-2026",
+  "title": "Nuffield Health extends Woking front-of-shirt deal by one year",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "nuffield-health",
+  "properties": [
+    "woking"
+  ],
+  "seller": "woking-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-06-15",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "One-year extension."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://wokingfc.co.uk/06/15/nuffield-health-renew/",
+      "outlet": "Woking FC",
+      "headline": "Nuffield Health Renew",
+      "date": "2026-06-15",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Nuffield Health Woking Hospital stays on the front of home and away shirts, and as medical partner, for one more season. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

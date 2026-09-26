@@ -1,0 +1,61 @@
+{
+  "id": "castore-lancashire-county-cricket-kit",
+  "title": "Castore is Lancashire’s official kit supplier",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "castore",
+  "properties": [
+    "lancashire-county-cricket"
+  ],
+  "seller": "lancashire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://cricket.lancashirecricket.co.uk/news/2026-news/the-90s-is-calling-lancashire-cricket-unveil-new-castore-playing-shirts-for-2026/",
+      "outlet": "Lancashire Cricket",
+      "headline": "The ‘90s is calling - Lancashire Cricket unveil new Castore playing shirts for 2026",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://cricket.lancashirecricket.co.uk/club/partnerships/our-partners/",
+      "outlet": "Lancashire Cricket",
+      "headline": "Our Partners at Lancashire Cricket",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Castore made Lancashire’s 2026 T20, Championship and One-Day Cup shirts, with the Blast shirt worn by both Lancashire Lightning and Lancashire Thunder. Neither page shows a publication date, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Lancashire kit release and partners page."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "oldham-athletic",
+  "name": "Oldham Athletic",
+  "aliases": [
+    "Latics"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.oldhamathletic.co.uk/"
+}

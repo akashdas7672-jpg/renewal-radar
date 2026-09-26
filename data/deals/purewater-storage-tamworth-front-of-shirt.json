@@ -1,0 +1,61 @@
+{
+  "id": "purewater-storage-tamworth-front-of-shirt",
+  "title": "Purewater Storage on the front of Tamworth home shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "purewater-storage",
+  "properties": [
+    "tamworth"
+  ],
+  "seller": "tamworth-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.tamworthfootballclub.com/d/sponsors.html",
+      "outlet": "Tamworth FC",
+      "headline": "Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/5407080457/tamworth-fc-26-27-home-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Tamworth FC 26-27 Home Kit Released",
+      "date": "2026-08-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club's (undated) sponsor page lists Purewater Storage as first-team home shirt sponsor; its logo is on the 2026/27 home shirt in the Footy Headlines images. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

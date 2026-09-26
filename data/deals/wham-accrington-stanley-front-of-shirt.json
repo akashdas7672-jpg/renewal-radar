@@ -1,0 +1,50 @@
+{
+  "id": "wham-accrington-stanley-front-of-shirt",
+  "title": "Wham on Accrington Stanley's shirt front for a tenth straight season",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "wham",
+  "properties": [
+    "accrington-stanley"
+  ],
+  "seller": "accrington-stanley-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.accringtonstanley.co.uk/news/2026/september/23/stanley-noir-2026-28-third-kits-available-now/",
+      "outlet": "Accrington Stanley",
+      "headline": "STANLEY-NOIR: 2026-28 Third Kits available now",
+      "date": "2026-09-23",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club says official partner Wham is front-of-shirt sponsor for a tenth consecutive season, shown on the 2026-28 third kit. No start date, term or fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Accrington Stanley third-kit release."
+    }
+  ]
+}

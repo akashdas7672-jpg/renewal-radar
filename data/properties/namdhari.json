@@ -1,0 +1,18 @@
+{
+  "id": "namdhari",
+  "name": "Namdhari FC",
+  "aliases": [
+    "Namdhari SC",
+    "Namdhari Sports Academy",
+    "Namdhari"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "owners": [
+    "namdhari-fc"
+  ]
+}

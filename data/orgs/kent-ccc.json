@@ -1,0 +1,13 @@
+{
+  "id": "kent-ccc",
+  "name": "Kent County Cricket Club",
+  "aliases": [
+    "Kent",
+    "Kent Cricket",
+    "Kent Spitfires"
+  ],
+  "kind": "club",
+  "country": "UK",
+  "category": "sports-organisation",
+  "risk": []
+}

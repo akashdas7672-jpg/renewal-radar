@@ -20,7 +20,7 @@
   "competition": "mp-league",
   "gender": "both",
   "dealType": "title",
-  "announced": "2026-05-25",
+  "announced": "2026-05-23",
   "termStart": "2026",
   "expiry": {
     "precision": "undisclosed",
@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://indiantelevision.com/television/aditya-birla-group-joins-mpl-t20-scindia-cup-as-title-sponsor-for-2026/",
+      "outlet": "Indian Television Dot Com",
+      "headline": "Aditya Birla Group joins MPL T20 Scindia Cup as title sponsor for 2026",
+      "date": "2026-05-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Title sponsor for the 2026 men’s and women’s league. The 2025 title sponsor was Adani Group, with AISECT as presenting sponsor (per MediaBrief); neither is a gaming brand. Terms not disclosed.",
@@ -45,6 +56,19 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: state T20 research (SportsMint)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Indian Television Dot Com."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": "2026-05-25",
+      "to": "2026-05-23",
+      "note": "Indian Television reported the deal on 23 May 2026, two days before the date we showed."
     }
   ]
 }

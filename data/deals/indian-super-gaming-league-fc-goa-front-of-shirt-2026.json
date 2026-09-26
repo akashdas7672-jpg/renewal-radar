@@ -1,0 +1,74 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [
+    "wolf777-news-fc-goa-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "id": "indian-super-gaming-league-fc-goa-front-of-shirt-2026",
+  "title": "Indian Super Gaming League becomes FC Goa's principal (front-of-shirt) sponsor for ISL 2025-26",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "indian-super-gaming-league",
+  "properties": [
+    "fc-goa"
+  ],
+  "seller": "fc-goa-club",
+  "dealType": "front-of-shirt",
+  "announced": "2026-02-20",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for ISL 2025-26; FC Goa's website still listed ISGL as a principal sponsor in September 2026."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.footballcounter.com/2026/fc-goa-welcome-isgl-as-principal-sponsor-for-isl-2025-26/",
+      "outlet": "Football Counter",
+      "headline": "FC Goa Welcome ISGL as Principal Sponsor for ISL 2025–26",
+      "date": "2026-02-20",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/isl-2025-26-fc-goa-builds-cross-industry-commercial-ecosystem-with-four-new-partners/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2025-26: FC Goa builds cross-industry commercial ecosystem with four new partners",
+      "date": "2026-02-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.fcgoa.in/",
+      "outlet": "FC Goa",
+      "headline": "FC Goa official website (sponsor list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "notes": "ISGL, a franchise esports league described as non-real-money, took the front of the matchday kit that Wolf777 News held in 2024-25; no fee was disclosed. The undated club sponsor list (s3) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Football Counter and SportsMint reports plus the FC Goa sponsor list."
+    }
+  ]
+}

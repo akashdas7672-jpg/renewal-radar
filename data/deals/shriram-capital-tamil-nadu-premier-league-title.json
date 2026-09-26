@@ -1,0 +1,61 @@
+{
+  "id": "shriram-capital-tamil-nadu-premier-league-title",
+  "title": "Shriram Capital is title partner of the Tamil Nadu Premier League (2026)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "shriram-capital",
+  "properties": [
+    "tamil-nadu-premier-league"
+  ],
+  "seller": "tamil-nadu-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "dealType": "title",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tnpl.cricket/",
+      "outlet": "Tamil Nadu Premier League (official site)",
+      "headline": "TNPL",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.maduraipanthers.com/",
+      "outlet": "Madurai Panthers (official site)",
+      "headline": "Madurai Panthers | Official Cricket Team",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The league site lists Shriram Capital as 'Title Partner', and a team site shows the 'Shriram Capital TNPL 2026' mark. Neither page is dated (access date used); start year and terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (TNPL site footer, Madurai Panthers site)."
+    }
+  ]
+}

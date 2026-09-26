@@ -1,0 +1,61 @@
+{
+  "id": "number-10-sports-bengal-t20-league-media-rights-2026",
+  "title": "Number 10 Sports streams the Women's Bengal T20 League 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "number-10-sports",
+  "properties": [
+    "bengal-t20-league"
+  ],
+  "seller": "cricket-association-of-bengal",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bengal-pro-t20",
+  "gender": "women",
+  "dealType": "media-rights",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://bengalt20league.com/",
+      "outlet": "Bengal T20 League (official site)",
+      "headline": "Bengal T20 League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/number-10-sports-extends-womens-bengal-t20-league-coverage-through-semi-finals-and-final/",
+      "outlet": "SportsMint Media",
+      "headline": "Number 10 Sports extends Women’s Bengal T20 League coverage through semi-finals and final",
+      "date": "2026-06-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as 'OTT Broadcast Partner' on the league site; SportsMint says it streamed every match of the women's competition, alongside JioHotstar's league-wide streaming deal. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Bengal T20 League official site and SportsMint."
+    }
+  ]
+}

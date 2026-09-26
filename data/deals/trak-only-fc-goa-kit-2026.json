@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "trak-only-fc-goa-kit-2026",
+  "title": "Trak-Only becomes FC Goa's official kitting partner for 2026-27",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "trak-only",
+  "properties": [
+    "fc-goa"
+  ],
+  "seller": "fc-goa-club",
+  "dealType": "kit",
+  "announced": "2026-07-15",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/fc-goa-select-trak-only-as-official-kitting-partner-for-2026-27-season/",
+      "outlet": "SportsMint Media",
+      "headline": "FC Goa select Trak-Only as official kitting partner for 2026-27 season",
+      "date": "2026-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "notes": "Trak-Only will supply match, training and performance wear for the 2026-27 season; no fee was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint report."
+    }
+  ]
+}

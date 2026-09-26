@@ -1,0 +1,15 @@
+{
+  "id": "stevenage",
+  "name": "Stevenage",
+  "aliases": [
+    "Stevenage FC",
+    "Boro"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

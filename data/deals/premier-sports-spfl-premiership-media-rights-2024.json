@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/premier-sports-cup-deal-extended-to-2031/",
+      "outlet": "Sport Industry Group",
+      "headline": "Premier Sports cup deal extended to 2031",
+      "date": "2025-07-09",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [],
@@ -43,6 +54,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: STV report."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
     }
   ]
 }

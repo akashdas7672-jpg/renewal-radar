@@ -1,0 +1,61 @@
+{
+  "id": "adidas-nottinghamshire-county-cricket-kit",
+  "title": "adidas manufactures Nottinghamshire’s playing kit",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adidas",
+  "properties": [
+    "nottinghamshire-county-cricket"
+  ],
+  "seller": "nottinghamshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.trentbridge.co.uk/news/2025/december/outlaws-and-the-blaze-unveil-2026-white-ball-kits.html",
+      "outlet": "Nottinghamshire CCC",
+      "headline": "Outlaws and The Blaze unveil 2026 white-ball kits",
+      "date": "2025-12-12",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trentbridge.co.uk/commercial/sponsors.html",
+      "outlet": "Nottinghamshire CCC",
+      "headline": "Team Sponsors",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "adidas makes the 2026 Notts Outlaws and The Blaze white-ball shirts, with the partnership heading into a sixth year; the sponsors page lists adidas as Technical Supplier.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Trent Bridge kit release and sponsors page."
+    }
+  ]
+}

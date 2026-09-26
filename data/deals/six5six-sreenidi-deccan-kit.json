@@ -1,0 +1,50 @@
+{
+  "id": "six5six-sreenidi-deccan-kit",
+  "title": "SIX5SIX is Sreenidi Deccan's official kit partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "six5six",
+  "properties": [
+    "sreenidi-deccan"
+  ],
+  "seller": "sreenidi-deccan-fc",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No announcement or term found; listed as official kit partner in September 2026."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sreenidideccanfc.com/",
+      "outlet": "Sreenidi Deccan FC",
+      "headline": "Sreenidi Deccan FC official website (Our Sponsors)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club's sponsor section lists SIX5SIX as official kit partner; no start date or terms were found. The list includes a sports-science partner signed in September 2025, and the undated page carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): club sponsor list."
+    }
+  ]
+}

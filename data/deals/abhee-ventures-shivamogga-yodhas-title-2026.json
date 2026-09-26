@@ -1,0 +1,72 @@
+{
+  "id": "abhee-ventures-shivamogga-yodhas-title-2026",
+  "title": "Abhee Ventures becomes Shivamogga Yodhas title sponsor for Maharaja Trophy 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "abhee-ventures",
+  "properties": [
+    "shivamogga-yodhas"
+  ],
+  "seller": "shivamogga-yodhas-franchise",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharaja-trophy",
+  "gender": "men",
+  "dealType": "title",
+  "announced": "2026-06-23",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "2026 season named"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/shivamogga-yodhas-land-abhee-ventures-as-title-sponsor-for-maharaja-trophy-ksca-t20-2026/",
+      "outlet": "SportsMint Media",
+      "headline": "Shivamogga Yodhas land Abhee Ventures as title sponsor for Maharaja Trophy KSCA T20 2026",
+      "date": "2026-06-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportscapemagazine.com/blog/abhee-ventures-joins-shivamogga-yodhas-as-title-sponsor-for-maharaja-trophy-ksca-t20-2026",
+      "outlet": "Sportscape Magazine",
+      "headline": "Abhee Ventures joins Shivamogga Yodhas as title sponsor for Maharaja Trophy KSCA T20 2026",
+      "date": "2026-06-23",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.shivamoggayodhas.com/",
+      "outlet": "Shivamogga Yodhas (official site)",
+      "headline": "Shivamogga Yodhas   Fear The North",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Bengaluru developer Abhee Ventures is the team's title sponsor for 2026; the team site lists it as 'Principal Sponsor'. Team owner and terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint, Sportscape, team site)."
+    }
+  ]
+}

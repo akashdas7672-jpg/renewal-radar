@@ -1,0 +1,11 @@
+{
+  "id": "district-by-zomato",
+  "name": "District by Zomato",
+  "aliases": [
+    "District"
+  ],
+  "kind": "brand",
+  "country": "IN",
+  "category": "technology",
+  "risk": []
+}

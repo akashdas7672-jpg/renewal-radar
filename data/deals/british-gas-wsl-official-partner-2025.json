@@ -38,6 +38,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/barclays-womens-super-league-strengthens-brand-power-and-broadcast-reach-with-landmark-partnerships/",
+      "outlet": "SportsMint Media",
+      "headline": "Barclays Women’s Super League strengthens brand power and broadcast reach with landmark partnerships",
+      "date": "2025-09-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Multi-year official energy partner deal covering both tiers, starting ahead of 2025/26. No fee disclosed.",
@@ -46,6 +57,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: British Gas announcement."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

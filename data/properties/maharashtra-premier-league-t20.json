@@ -1,0 +1,18 @@
+{
+  "id": "maharashtra-premier-league-t20",
+  "name": "Maharashtra Premier League",
+  "aliases": [
+    "MPL",
+    "MPL T20"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "men",
+  "owners": [
+    "maharashtra-cricket-association"
+  ],
+  "website": "https://mplt20.in/"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "warwickshire-county-cricket",
+  "name": "Warwickshire",
+  "aliases": [
+    "Warwickshire Bears"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "warwickshire-ccc"
+  ]
+}

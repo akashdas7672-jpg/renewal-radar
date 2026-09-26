@@ -1,0 +1,50 @@
+{
+  "id": "emergent-mp-league-t20-associate-2026",
+  "title": "Emergent is an official sponsor of the Madhya Pradesh League 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "emergent",
+  "properties": [
+    "mp-league-t20"
+  ],
+  "seller": "madhya-pradesh-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "mp-league",
+  "gender": "both",
+  "dealType": "associate",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://mpleaguet20.com/",
+      "outlet": "MP League T20 (official site)",
+      "headline": "MP League T20 (2026)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed under 'Official Sponsors' on the league's official site (© MPL 2026; founder named as MPCA president Mahanaaryaman Scindia). Page undated (access date used); terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (MP League official site partner list)."
+    }
+  ]
+}

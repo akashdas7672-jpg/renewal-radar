@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/national-league-gets-enterprise-title-sponsor/",
+      "outlet": "Sport Industry Group",
+      "headline": "National League gets Enterprise title sponsor",
+      "date": "2025-06-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Enterprise Mobility release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
     }
   ]
 }

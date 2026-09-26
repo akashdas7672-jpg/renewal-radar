@@ -1,0 +1,14 @@
+{
+  "id": "boston-united",
+  "name": "Boston United",
+  "aliases": [
+    "Boston United FC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "owners": []
+}

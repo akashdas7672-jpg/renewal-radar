@@ -1,0 +1,72 @@
+{
+  "id": "vetplus-afc-fylde-front-of-shirt-2025",
+  "title": "VetPlus back as AFC Fylde front-of-shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "vetplus",
+  "properties": [
+    "afc-fylde"
+  ],
+  "seller": "afc-fylde-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-10",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afcfylde.co.uk/news/2025/july/10/2025-26-home-kit-reveal/",
+      "outlet": "AFC Fylde",
+      "headline": "2025/26 Home Kit Reveal",
+      "date": "2025-07-10",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.afcfylde.co.uk/news/2026/july/24/2026-27-men-s-home-kit-launch/",
+      "outlet": "AFC Fylde",
+      "headline": "2026/27 Men's Home Kit Launch",
+      "date": "2026-07-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.afcfylde.co.uk/commercial/our-partners",
+      "outlet": "AFC Fylde",
+      "headline": "Our Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club named VetPlus as returning front-of-shirt sponsor for 2025/26. The 2026/27 launch text names only the sleeve and back sponsors, but VetPlus is on the shirt in the launch images and heads the (undated) partner page, whose date here is the access date. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

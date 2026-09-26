@@ -1,0 +1,61 @@
+{
+  "id": "lsp-renewables-bromley-front-of-shirt-2025",
+  "title": "LSP Renewables extends Bromley front-of-shirt deal to the end of 2026/27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "lsp-renewables",
+  "properties": [
+    "bromley"
+  ],
+  "seller": "bromley-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-06-18",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.bromleyfc.co.uk/news/2024/june/18/commercial/bromley-football-club-celebrates-two-year-extension-of-front-of-shirt-sponsorship-with-lsp-renewables/",
+      "outlet": "Bromley FC",
+      "headline": "BROMLEY FOOTBALL CLUB CELEBRATES TWO-YEAR EXTENSION OF FRONT-OF-SHIRT SPONSORSHIP WITH LSP RENEWABLES",
+      "date": "2024-06-18",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.bromleyfc.co.uk/news/2026/august/24/lsp-renewables-x-bromley-fc---a-front-of-shirt-partnership-driving-the-future-of-football-and-clean-energy/",
+      "outlet": "Bromley FC",
+      "headline": "LSP Renewables x Bromley FC — A Front‑of‑Shirt Partnership Driving the Future of Football and Clean Energy",
+      "date": "2026-08-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Two-year extension for the men's first-team shirt, running to the end of 2026/27; a club feature in August 2026 confirms LSP is still the front-of-shirt sponsor.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bengaluru-fc",
+  "name": "Bengaluru FC",
+  "aliases": [
+    "BFC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.bengalurufc.com/"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "leicestershire-county-cricket",
+  "name": "Leicestershire",
+  "aliases": [
+    "Leicestershire Foxes"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "leicestershire-ccc"
+  ]
+}

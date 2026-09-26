@@ -40,6 +40,20 @@
         "s1"
       ],
       "note": "Made up of £895m in guaranteed payments and £40m in marketing benefits."
+    },
+    {
+      "id": "f2",
+      "stated": "£935m",
+      "amount": 935000000,
+      "currency": "GBP",
+      "basis": "total",
+      "termYears": 5,
+      "form": "unspecified",
+      "producedBy": "party",
+      "producer": "EFL",
+      "sourceIds": [
+        "s2"
+      ]
     }
   ],
   "sources": [
@@ -47,6 +61,17 @@
       "id": "s1",
       "url": "https://www.skygroup.sky/article/efl-announces-landmark-broadcasting-deal-with-sky-sports",
       "outlet": "Sky Group",
+      "headline": "EFL announces landmark broadcasting deal with Sky Sports",
+      "date": "2023-05-05",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.efl.com/news/2023/may/efl-announces-landmark-broadcasting-deal-with-sky-sports/",
+      "outlet": "EFL",
       "headline": "EFL announces landmark broadcasting deal with Sky Sports",
       "date": "2023-05-05",
       "kind": "party",
@@ -64,6 +89,17 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Sky Group release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: EFL."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "update",
+      "field": "figures",
+      "note": "Added the EFL release's figure: £935m over a five-year period."
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "id": "gloucestershire-county-cricket",
+  "name": "Gloucestershire",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "gloucestershire-ccc"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ruby-energy-fleetwood-town-front-of-shirt-2024",
+  "title": "Ruby Energy on the front of Fleetwood Town's shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ruby-energy",
+  "properties": [
+    "fleetwood-town"
+  ],
+  "seller": "fleetwood-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-07-26",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "The 2024 release covered 2024/25; later renewals and term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.fleetwoodtownfc.com/ruby-energy-named-as-towns-new-main-club-sponsorruby-energy/",
+      "outlet": "Fleetwood Town",
+      "headline": "Ruby Energy named as Town’s new main club sponsor",
+      "date": "2024-07-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.fleetwoodtownfc.com/raise-the-bar-town-unveil-2026-27-goalkeeper-kits/",
+      "outlet": "Fleetwood Town",
+      "headline": "Raise the Bar: Town unveil 2026/27 Goalkeeper Kits",
+      "date": "2026-07-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.footyheadlines.com/7504601625/fleetwood-town-26-27-away-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Fleetwood Town 26-27 Away Kit Released",
+      "date": "2026-07-13",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Fleetwood energy firm Ruby Energy became main sponsor on the home and away shirts in 2024/25 and is still on the 2026/27 goalkeeper and away kits. No renewal announcement or fee found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Fleetwood Town releases plus Footy Headlines."
+    }
+  ]
+}

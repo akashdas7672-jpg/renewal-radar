@@ -1,0 +1,50 @@
+{
+  "id": "coca-cola-tamil-nadu-premier-league-official-partner",
+  "title": "Coca-Cola is a TNPL partner (pouring partner, 2026)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "coca-cola",
+  "properties": [
+    "tamil-nadu-premier-league"
+  ],
+  "seller": "tamil-nadu-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://tnpl.cricket/",
+      "outlet": "Tamil Nadu Premier League (official site)",
+      "headline": "TNPL",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as 'Pouring Partner' in the TNPL site footer, which carries the 2026 team names; page undated (access date used), terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (TNPL site footer)."
+    }
+  ]
+}

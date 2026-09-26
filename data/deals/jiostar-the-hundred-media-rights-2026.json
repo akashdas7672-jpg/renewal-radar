@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/jiostar-deepens-global-cricket-portfolio-with-exclusive-india-rights-for-the-hundred-2026/",
+      "outlet": "SportsMint Media",
+      "headline": "JioStar deepens global cricket portfolio with exclusive India rights for The Hundred 2026",
+      "date": "2026-07-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: verified from Sportcal."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

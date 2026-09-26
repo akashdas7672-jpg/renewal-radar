@@ -1,0 +1,72 @@
+{
+  "id": "bradfords-building-supplies-yeovil-town-front-of-shirt",
+  "title": "Bradfords Building Supplies on the front of Yeovil Town shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "bradfords-building-supplies",
+  "properties": [
+    "yeovil-town"
+  ],
+  "seller": "yeovil-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ytfc.net/2025/07/bradfords-building-supplies-continue-as-main-club-sponsor/",
+      "outlet": "Yeovil Town FC",
+      "headline": "Bradfords Building Supplies Continue As Main Club Sponsor",
+      "date": "2025-07-29",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://ytfc.net/2026/01/yeovil-town-confirm-bradfords-building-supplies-as-main-stand-sponsor/",
+      "outlet": "Yeovil Town FC",
+      "headline": "Yeovil Town Confirm Bradfords Building Supplies as Main Stand Sponsor",
+      "date": "2026-01-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.footyheadlines.com/5225465382/yeovil-town-26-27-kits-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Yeovil Town 26-27 Kits Released",
+      "date": "2026-07-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Bradfords was on the front of the home and away shirts in 2025/26 and added the Main Stand in January 2026. No club text names the 2026/27 front sponsor; Bradfords appears on the shirt in the Footy Headlines 2026/27 kit images. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

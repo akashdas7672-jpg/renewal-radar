@@ -1,0 +1,51 @@
+{
+  "id": "emirates-emirates-old-trafford-naming",
+  "title": "Emirates is Lancashire’s principal partner and gives its name to Emirates Old Trafford",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "emirates",
+  "properties": [
+    "emirates-old-trafford",
+    "lancashire-county-cricket"
+  ],
+  "seller": "lancashire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "naming",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://cricket.lancashirecricket.co.uk/club/partnerships/our-partners/",
+      "outlet": "Lancashire Cricket",
+      "headline": "Our Partners at Lancashire Cricket",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Lancashire says Emirates has been its Principal Partner since 2013, and the club styles its ground Emirates Old Trafford. Shirt placement and naming-rights terms are not published; the page is undated, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Lancashire partners page."
+    }
+  ]
+}

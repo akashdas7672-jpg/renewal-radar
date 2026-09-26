@@ -1,0 +1,13 @@
+{
+  "id": "drayton-motors",
+  "name": "Drayton Motors",
+  "aliases": [
+    "Drayton Motors Kia",
+    "Drayton Motors BYD"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "automotive",
+  "risk": [],
+  "notes": "Boston (Lincolnshire) car dealership group selling Kia, BYD and Suzuki."
+}

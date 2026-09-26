@@ -1,0 +1,61 @@
+{
+  "id": "ogi-glamorgan-county-cricket-front-of-shirt-2026",
+  "title": "Ogi is Glamorgan’s front-of-shirt sponsor for the 2026 One-Day Cup",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "ogi",
+  "properties": [
+    "glamorgan-county-cricket"
+  ],
+  "seller": "glamorgan-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2026 Metro Bank One Day Cup; further term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://glamorgancricket.com/news/glamorgan-announces-partnership-ogi-frontofshirt-one-day",
+      "outlet": "Glamorgan Cricket",
+      "headline": "Glamorgan Cricket announces expanded partnership with Ogi as front‑of‑shirt sponsor for the 2026 Metro Bank One Day Cup",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://businessnewswales.com/glamorgan-cricket-announces-partnership-with-ogi-as-front-of-shirt-sponsor-for-2026-metro-bank-one-day-cup/",
+      "outlet": "Business News Wales",
+      "headline": "Glamorgan Cricket Announces Partnership with Ogi as Front‑of‑Shirt Sponsor for 2026 Metro Bank One Day Cup",
+      "date": "2026-04-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Welsh telecoms firm Ogi sponsors the front of the men’s and women’s One-Day Cup shirts in 2026. The club release shows no publication date, so the access date is used for it.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Glamorgan release and Business News Wales."
+    }
+  ]
+}

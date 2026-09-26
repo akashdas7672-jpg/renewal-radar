@@ -1,0 +1,15 @@
+{
+  "id": "colchester-united",
+  "name": "Colchester United",
+  "aliases": [
+    "The U's"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.cu-fc.com/"
+}

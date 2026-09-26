@@ -1,0 +1,17 @@
+{
+  "id": "womens-maharashtra-premier-league-t20",
+  "name": "Women's Maharashtra Premier League",
+  "aliases": [
+    "WMPL"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "women",
+  "owners": [
+    "maharashtra-cricket-association"
+  ],
+  "website": "https://wmplt20.in/"
+}

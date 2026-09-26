@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/analysis/finance-investment/wrexham-ryan-reynolds-rob-mac-sponsorship-investment-stadium-documentary/",
+      "outlet": "SportsPro",
+      "headline": "Wrexham’s Hollywood takeover: Five milestones from five years of Ryan Reynolds and Rob Mac",
+      "date": "2026-02-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [],
@@ -43,6 +54,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Private Equity Wire report."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsPro."
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "id": "somerset-county-cricket",
+  "name": "Somerset",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "somerset-ccc"
+  ]
+}

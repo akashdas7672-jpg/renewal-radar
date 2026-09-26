@@ -1,0 +1,16 @@
+{
+  "id": "hampshire-county-cricket",
+  "name": "Hampshire",
+  "aliases": [
+    "Hampshire Hawks"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "hampshire-cricket"
+  ]
+}

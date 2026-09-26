@@ -1,0 +1,51 @@
+{
+  "id": "brunel-university-london-wealdstone-front-of-shirt-2024",
+  "title": "Brunel University London becomes Wealdstone front-of-shirt sponsor for three seasons",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "brunel-university-london",
+  "properties": [
+    "wealdstone"
+  ],
+  "seller": "wealdstone-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-05-24",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Three seasons from 2024/25."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://web.archive.org/web/20260611230330/https://www.wealdstone-fc.com/post/brunel-university-london-become-front-of-shirt-sponsor",
+      "outlet": "Wealdstone FC (archived copy)",
+      "headline": "Brunel University London become front of shirt sponsor",
+      "date": "2024-05-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club's biggest commercial deal put Brunel on the front of home and away kits for three seasons. The club's original page no longer loads after a site change, so the archived copy is cited. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

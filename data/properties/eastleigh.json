@@ -1,0 +1,14 @@
+{
+  "id": "eastleigh",
+  "name": "Eastleigh",
+  "aliases": [
+    "Eastleigh FC"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "owners": []
+}

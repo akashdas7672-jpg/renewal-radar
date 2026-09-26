@@ -1,0 +1,72 @@
+{
+  "id": "haier-gloucestershire-county-cricket-front-of-shirt-2026",
+  "title": "Haier is Gloucestershire’s front-of-shirt sponsor for the 2026 Vitality Blast",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "haier",
+  "properties": [
+    "gloucestershire-county-cricket"
+  ],
+  "seller": "gloucestershire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the 2026 Vitality Blast; further term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://haierhvac.eu/news/press-release/haier-announced-front-shirt-sponsor-gloucestershires-2026-vitality-blast",
+      "outlet": "Haier HVAC",
+      "headline": "Haier announced as front-of-shirt sponsor for Gloucestershire’s 2026 Vitality Blast Campaigns",
+      "date": "2026-09-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.coolingpost.com/uk-news/haier-expands-cricket-sponsorship/",
+      "outlet": "Cooling Post",
+      "headline": "Haier expands cricket sponsorship",
+      "date": "2026-05-08",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://bdaily.co.uk/articles/2026/05/22/agency-secures-cricket-club-sponsor-hat-trick",
+      "outlet": "Bdaily",
+      "headline": "Agency secures cricket club sponsor hat-trick",
+      "date": "2026-05-22",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Haier’s HVAC business sponsors the front of the men’s and women’s Blast shirts and is the club’s official HVAC partner; the deal was brokered by Sporting Group International. The Haier release is undated, so the access date is used for it.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Haier release, Cooling Post and Bdaily."
+    }
+  ]
+}

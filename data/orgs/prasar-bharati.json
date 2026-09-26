@@ -1,0 +1,15 @@
+{
+  "id": "prasar-bharati",
+  "name": "Prasar Bharati",
+  "aliases": [
+    "Doordarshan",
+    "DD Sports",
+    "WAVES",
+    "Waves"
+  ],
+  "kind": "broadcaster",
+  "country": "IN",
+  "category": "media-broadcast",
+  "risk": [],
+  "notes": "India's public broadcaster; its DD Sports channel and WAVES streaming app carried the 2025-26 Indian Football League."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mr-vegas",
+  "name": "Mr Vegas",
+  "aliases": [
+    "MrVegas.com"
+  ],
+  "kind": "brand",
+  "country": "XX",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Online casino brand operated by Immense Group; Reading FC and Sheffield Wednesday say it is licensed and regulated by the UK Gambling Commission.",
+      "sourceUrl": "https://www.readingfc.co.uk/news/2026/july/23/reading-football-club-announce-mr-vegas-as-new-front-of-shirt-partner/"
+    }
+  ],
+  "notes": "Operated by Immense Group. HQ country not stated in the sources used."
+}

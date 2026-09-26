@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/ipl-and-wpl-teams-face-inr-150-crore-sponsorship-blow-amid-fantasy-sports-ban/",
+      "outlet": "SportsMint Media",
+      "headline": "IPL and WPL teams face INR 150 crore sponsorship blow amid fantasy sports ban",
+      "date": "2025-09-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsPro December 2025 report on the Dream11 exits."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

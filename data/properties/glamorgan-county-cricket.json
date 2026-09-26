@@ -1,0 +1,14 @@
+{
+  "id": "glamorgan-county-cricket",
+  "name": "Glamorgan",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "glamorgan-ccc"
+  ]
+}

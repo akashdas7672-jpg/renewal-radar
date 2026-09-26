@@ -1,0 +1,50 @@
+{
+  "id": "tribes-bengal-t20-league-official-partner-2026",
+  "title": "Tribes is sustainable OOH partner of the Bengal T20 League 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "tribes",
+  "properties": [
+    "bengal-t20-league"
+  ],
+  "seller": "cricket-association-of-bengal",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bengal-pro-t20",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://bengalt20league.com/",
+      "outlet": "Bengal T20 League (official site)",
+      "headline": "Bengal T20 League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed as 'Official Sustainable OOH Partner' on the league's official site for season 3 (logo files uploaded June 2026). Page undated (access date used); terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (Bengal T20 League official site partner list)."
+    }
+  ]
+}

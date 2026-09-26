@@ -1,0 +1,50 @@
+{
+  "id": "jellyfish-business-solutions-glamorgan-county-cricket-front-of-shirt-2026",
+  "title": "Jellyfish is on the front of Glamorgan’s County Championship shirt for 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "jellyfish-business-solutions",
+  "properties": [
+    "glamorgan-county-cricket"
+  ],
+  "seller": "glamorgan-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": "2026",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://businessnewswales.com/jellyfish-become-front-of-shirt-partner-for-glamorgans-county-championship-team/",
+      "outlet": "Business News Wales",
+      "headline": "Jellyfish Become Front of Shirt Partner for Glamorgan’s County Championship Team",
+      "date": "2026-04-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Glamorgan’s IT partner since 2021 moved onto the front of the men’s Championship shirt for the 2026 Division One season. The article carries the club’s announcement; the club’s own release was not found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Business News Wales."
+    }
+  ]
+}

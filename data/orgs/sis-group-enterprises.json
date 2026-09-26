@@ -1,0 +1,11 @@
+{
+  "id": "sis-group-enterprises",
+  "name": "SIS Group Enterprises",
+  "aliases": [
+    "SIS"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "professional-services",
+  "risk": []
+}

@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/scottish-fa-secures-groundbreaking-seven-figure-partnership-with-halo/",
+      "outlet": "SportsMint Media",
+      "headline": "Scottish FA secures groundbreaking seven-figure partnership with HALO",
+      "date": "2025-11-18",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [],
@@ -43,6 +54,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SPFL release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

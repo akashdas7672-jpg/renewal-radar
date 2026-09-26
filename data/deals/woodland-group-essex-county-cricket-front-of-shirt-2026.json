@@ -1,0 +1,73 @@
+{
+  "id": "woodland-group-essex-county-cricket-front-of-shirt-2026",
+  "title": "Woodland Group is Essex’s County Championship front-of-shirt sponsor for the 150th anniversary season",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "woodland-group",
+  "properties": [
+    "essex-county-cricket"
+  ],
+  "seller": "essex-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-01-14",
+  "termStart": "2026",
+  "expiry": {
+    "precision": "year",
+    "value": "2026",
+    "note": "Announced for the 2026 County Championship campaign; the club also lists Woodland as T20 front-of-shirt partner"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://essexcricket.org.uk/2026/01/14/woodland-group-sponsor-150th-anniversary-year/",
+      "outlet": "Essex Cricket",
+      "headline": "Woodland Group Sponsor 150th Anniversary Year",
+      "date": "2026-01-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://essexcricket.org.uk/2026/02/27/150th-anniversary-county-championship-shirt/",
+      "outlet": "Essex Cricket",
+      "headline": "Introducing The 150th Anniversary County Championship Shirt",
+      "date": "2026-02-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://essexcricket.org.uk/partners/",
+      "outlet": "Essex Cricket",
+      "headline": "Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Principal Partner Woodland Group, a club partner for about 15 years, headlines the 2026 Championship shirt; the partners page also lists it as T20 front-of-shirt partner. Price Forbes is on the collar and WeFinanceAnyCar.com on the back of the Championship shirt.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: two Essex releases plus the club partners page."
+    }
+  ]
+}

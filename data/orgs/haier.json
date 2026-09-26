@@ -1,0 +1,13 @@
+{
+  "id": "haier",
+  "name": "Haier",
+  "aliases": [
+    "Haier HVAC Solutions",
+    "Haier HVAC"
+  ],
+  "kind": "brand",
+  "country": "CN",
+  "category": "consumer-electronics",
+  "risk": [],
+  "notes": "Cricket deals are through its HVAC (heating and cooling) business."
+}

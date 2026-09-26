@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/the-hundred-manchester-super-giants-unveil-zoopla-as-first-ever-front-of-shirt-sponsor/",
+      "outlet": "SportsMint Media",
+      "headline": "The Hundred: Manchester Super Giants unveil Zoopla as first-ever front-of-shirt sponsor",
+      "date": "2026-07-24",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: verified from Sportcal (announced the day before its 24 Jul report)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

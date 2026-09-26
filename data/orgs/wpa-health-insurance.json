@@ -1,0 +1,12 @@
+{
+  "id": "wpa-health-insurance",
+  "name": "WPA",
+  "aliases": [
+    "WPA Health Insurance"
+  ],
+  "kind": "company",
+  "country": "UK",
+  "category": "insurance",
+  "risk": [],
+  "notes": "Not-for-profit health insurer based in the South West."
+}

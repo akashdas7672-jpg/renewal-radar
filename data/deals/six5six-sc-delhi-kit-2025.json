@@ -1,0 +1,50 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "six5six-sc-delhi-kit-2025",
+  "title": "SIX5SIX makes SC Delhi's 2025-26 kits",
+  "status": "active",
+  "origin": "roster",
+  "counterparty": "six5six",
+  "properties": [
+    "sc-delhi"
+  ],
+  "seller": "sporting-club-delhi",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No announcement or term found."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://six5six.in/products/sc-delhi-home-jersey-player-version-2025-26",
+      "outlet": "SIX5SIX",
+      "headline": "SC Delhi Home Jersey Player Version 2026",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "notes": "SIX5SIX's store sells SC Delhi's 2025-26 home, away and third kits as SIX5SIX products; no club announcement was found. The undated product page carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): SIX5SIX product listing."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "york-city",
+  "name": "York City",
+  "aliases": [
+    "The Minstermen"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.yorkcityfootballclub.co.uk/"
+}

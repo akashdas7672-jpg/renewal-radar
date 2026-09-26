@@ -1,0 +1,50 @@
+{
+  "id": "pitaara-ratnagiri-jets-official-partner-2025",
+  "title": "Pitaara in Ratnagiri Jets’ 2025 sponsor line-up",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "pitaara",
+  "properties": [
+    "ratnagiri-jets"
+  ],
+  "seller": "jetsynthesys",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "maharashtra-premier-league",
+  "gender": "both",
+  "dealType": "official-partner",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/ratnagiri-jets-adds-gadre-marine-snix-sports-as-sponsors-ahead-of-mpl-season-three/",
+      "outlet": "SportsMint Media",
+      "headline": "Ratnagiri Jets adds Gadre Marine & SNIX Sports as sponsors ahead of MPL season three",
+      "date": "2025-05-28",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Named among existing sponsors in May 2025, ahead of MPL season 3; terms not disclosed. The 2026 MPL season was reportedly not held, so no later roster exists.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (SportsMint)."
+    }
+  ]
+}

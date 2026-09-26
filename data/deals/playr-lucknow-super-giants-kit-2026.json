@@ -31,6 +31,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://indiantelevision.com/television/playr-partners-with-8-ipl-teams-for-official-merchandise/",
+      "outlet": "Indian Television Dot Com",
+      "headline": "Playr partners with 8 IPL teams for official merchandise",
+      "date": "2026-04-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -44,6 +55,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: SportsMint 2026 roster."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Indian Television Dot Com."
     }
   ]
 }

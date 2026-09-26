@@ -1,0 +1,62 @@
+{
+  "id": "xsolla-stevenage-front-of-shirt-2025",
+  "title": "Xsolla extends Stevenage shirt sponsorship to at least 2027/28",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "xsolla",
+  "properties": [
+    "stevenage"
+  ],
+  "seller": "stevenage-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2025-10-10",
+  "termStart": null,
+  "expiry": {
+    "precision": "season",
+    "value": "2027/28",
+    "note": "Until at least the 2027-28 season."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.stevenagefc.com/news/2025/october/10/xsolla-extends-sponsorship-of-stevenage-fc-to-2028/",
+      "outlet": "Stevenage FC",
+      "headline": "Xsolla extends sponsorship of Stevenage FC to 2028",
+      "date": "2025-10-10",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.footyheadlines.com/9633846023/stevenage-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Stevenage 26-27 Third Kit Released",
+      "date": "2026-08-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Extended and improved deal the club calls the most significant shirt deal in its history, covering the men's and women's teams. Xsolla first came on board for 2024/25.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "uptonsteel-uptonsteel-grace-road-naming",
+  "title": "Uptonsteel holds naming rights to Leicestershire’s ground, renamed Uptonsteel Grace Road for 2026",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "uptonsteel",
+  "properties": [
+    "uptonsteel-grace-road",
+    "leicestershire-county-cricket"
+  ],
+  "seller": "leicestershire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "naming",
+  "announced": null,
+  "termStart": "2021-01",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://leicestershireccc.co.uk/news/leicestershire-county-cricket-club-to-rebrand-ground-as-uptonsteel-grace-road-from-2026-season",
+      "outlet": "Leicestershire County Cricket Club",
+      "headline": "Leicestershire County Cricket Club to Rebrand Ground as Uptonsteel Grace Road from 2026 Season",
+      "date": "2025-11-06",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Uptonsteel, the club’s principal club partner, has held stadium naming rights since January 2021 and the ground takes the Uptonsteel Grace Road name from the 2026 season. It first became men’s front-of-shirt sponsor in 2018; its 2026 shirt role was not confirmed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Leicestershire release."
+    }
+  ]
+}

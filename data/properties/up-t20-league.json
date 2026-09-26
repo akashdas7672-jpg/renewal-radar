@@ -1,0 +1,18 @@
+{
+  "id": "up-t20-league",
+  "name": "UP T20 League",
+  "aliases": [
+    "UPT20",
+    "Uttar Pradesh T20 League"
+  ],
+  "formerNames": [],
+  "kind": "competition",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "up-t20",
+  "gender": "men",
+  "owners": [
+    "uttar-pradesh-cricket-association"
+  ],
+  "website": "https://www.upt20league.com/"
+}

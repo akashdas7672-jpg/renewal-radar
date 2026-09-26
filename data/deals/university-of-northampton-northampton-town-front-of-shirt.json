@@ -1,0 +1,72 @@
+{
+  "id": "university-of-northampton-northampton-town-front-of-shirt",
+  "title": "University of Northampton on Northampton Town's shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "university-of-northampton",
+  "properties": [
+    "northampton-town"
+  ],
+  "seller": "northampton-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Club says the wider University partnership runs until 2030; the shirt term is not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.footyheadlines.com/6949460063/northampton-town-26-27-third-kit-released.html",
+      "outlet": "Footy Headlines",
+      "headline": "Northampton Town 26-27 Third Kit Released",
+      "date": "2026-08-17",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.ntfc.co.uk/commercial/club-partners",
+      "outlet": "Northampton Town",
+      "headline": "Club Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ntfc.co.uk/news/2026/september/07/club-and-university-of-northampton-extend-successful-long-standing-partnership-for-a-further-four-years/",
+      "outlet": "Northampton Town",
+      "headline": "CLUB AND UNIVERSITY OF NORTHAMPTON EXTEND SUCCESSFUL LONG STANDING PARTNERSHIP - ONE OF THE LONGEST IN THE EFL - FOR A FURTHER FOUR YEARS",
+      "date": "2026-09-07",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Footy Headlines shows the University as shirt sponsor on the 2026/27 third kit and the club lists it as a principal partner (page undated; access date used). The club's September 2026 release extends the partnership, dating from 2013, until 2030 but does not mention the shirt.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Footy Headlines, Northampton partners page and club release."
+    }
+  ]
+}

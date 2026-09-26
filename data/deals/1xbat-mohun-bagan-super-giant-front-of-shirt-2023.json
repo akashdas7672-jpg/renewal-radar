@@ -1,0 +1,73 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "1xbat-mohun-bagan-super-giant-front-of-shirt-2023",
+  "title": "1XBat Sporting Lines was Mohun Bagan Super Giant's front-of-shirt principal partner until 2024-25",
+  "status": "expired",
+  "origin": "roster",
+  "counterparty": "1xbat",
+  "properties": [
+    "mohun-bagan-super-giant"
+  ],
+  "seller": "mohun-bagan-sg",
+  "dealType": "front-of-shirt",
+  "announced": "2023-09-20",
+  "termStart": "2023/24",
+  "expiry": {
+    "precision": "season",
+    "value": "2024/25",
+    "note": "MBFT says the club had to part ways with the sponsor before 2025-26 after a government directive against betting websites."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/isl-2024-25-mohun-bagan-super-giant-renew-alliance-with-1xbat-sporting-lines/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25: Mohun Bagan Super Giant renew alliance with 1XBat Sporting Lines",
+      "date": "2024-09-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-isl-mohun-bagan-sponsors-202410",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of Mohun Bagan in ISL 2024-25?",
+      "date": "2024-10-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.mbft.in/2026/02/Sponsorship-Deal-at-Bagan.html",
+      "outlet": "MBFT (Mariners Beyond Field Talks)",
+      "headline": "Mohun Bagan bags in Kingfisher; Limca, Arun Icecream to continue",
+      "date": "2026-02-12",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25"
+  ],
+  "notes": "1XBat's logo was on the front of MBSG's jerseys in 2024-25 after a renewal; Khel Now dates the original announcement to 20 September 2023. MBFT, a Mohun Bagan fan portal, says the government's directive against betting websites ended the association and that CESC was expected to take the title slot.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint, Khel Now and MBFT, recorded as a gaming-sponsor exit."
+    }
+  ]
+}

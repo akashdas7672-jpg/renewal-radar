@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cpfc.co.uk/news/announcement/temporal-expands-crystal-palace-partnership-to-become-front-of-shirt-partner-of-palace-women/",
+      "outlet": "Crystal Palace FC",
+      "headline": "Temporal expands Crystal Palace partnership to become front-of-shirt partner of Palace Women",
+      "date": "2026-09-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Temporal, already the men's front-of-shirt partner, extended the deal so Palace Women wear its name too.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Temporal announcement (club page did not load)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Crystal Palace FC."
     }
   ]
 }

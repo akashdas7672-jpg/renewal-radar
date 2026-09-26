@@ -1,0 +1,61 @@
+{
+  "id": "tic-health-barnet-front-of-shirt",
+  "title": "TIC Health on the front of Barnet's first-team shirt",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "tic-health",
+  "properties": [
+    "barnet"
+  ],
+  "seller": "barnet-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://barnetfc.com/partners",
+      "outlet": "Barnet FC",
+      "headline": "Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://barnetfc.com/tic-health-barnet-fc",
+      "outlet": "Barnet FC",
+      "headline": "TIC Health & Barnet FC",
+      "date": "2023-02-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Barnet's partners page (undated; access date used) says TIC Health appears on the first-team front of shirt; a 2023 club page named it shirt sponsor and principal partner for 2022/23. The 2026/27 kit release names only kit maker Capelli Sport, so the current term is unknown.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Barnet partners page plus 2023 club page."
+    }
+  ]
+}

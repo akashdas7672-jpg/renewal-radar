@@ -1,0 +1,61 @@
+{
+  "id": "origin-doors-and-windows-wycombe-wanderers-front-of-shirt-2025",
+  "title": "Origin Doors & Windows extends Wycombe Wanderers principal partnership by two years",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "origin-doors-and-windows",
+  "properties": [
+    "wycombe-wanderers"
+  ],
+  "seller": "wycombe-wanderers-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-04",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.wwfc.com/news/2025/july/04/origin-extend-principal-partnership-as-new-kits-are-revealed/",
+      "outlet": "Wycombe Wanderers FC",
+      "headline": "Origin extend principal partnership as new kits are revealed",
+      "date": "2025-07-04",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.wwfc.com/news/2026/may/25/introducing-our-new-coral-away-shirt/",
+      "outlet": "Wycombe Wanderers FC",
+      "headline": "Introducing our new coral away shirt!",
+      "date": "2026-05-25",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Two-year extension covering 2025/26 and 2026/27 for a principal partner since 2023; the 2026/27 away shirt release names Origin as main sponsor.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

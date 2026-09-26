@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.prnewswire.com/news-releases/bcgame-extends-principal-partnership-with-leicester-city-for-the-202526-season-302592235.html",
+      "outlet": "BC.GAME (via PR Newswire)",
+      "headline": "BC.GAME Extends Principal Partnership with Leicester City for the 2025/26 Season",
+      "date": "2025-10-22",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Leicester City release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: BC.GAME (via PR Newswire)."
     }
   ]
 }

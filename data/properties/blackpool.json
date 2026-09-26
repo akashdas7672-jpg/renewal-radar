@@ -1,0 +1,15 @@
+{
+  "id": "blackpool",
+  "name": "Blackpool",
+  "aliases": [
+    "Blackpool FC",
+    "The Seasiders"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "owners": []
+}

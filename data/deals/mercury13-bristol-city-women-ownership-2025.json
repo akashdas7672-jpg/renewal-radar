@@ -35,6 +35,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/mercury-13-acquires-majority-stake-in-bristol-city-women/",
+      "outlet": "SportsMint Media",
+      "headline": "Mercury 13 acquires majority stake in Bristol City Women",
+      "date": "2025-09-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Women's-only club stake sold by Bristol City and Bristol Sport; the Lansdown family keeps a minority holding. The release said completion was subject to league approval, and no price was disclosed.",
@@ -43,6 +54,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Bristol City release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

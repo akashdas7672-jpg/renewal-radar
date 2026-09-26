@@ -1,0 +1,62 @@
+{
+  "id": "nevada-construction-exeter-city-front-of-shirt-2026",
+  "title": "Nevada Construction becomes Exeter City's front-of-shirt sponsor for two seasons",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "nevada-construction",
+  "properties": [
+    "exeter-city"
+  ],
+  "seller": "exeter-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": "2026-05-29",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2027/28",
+    "note": "Signed for the next two seasons from 2026/27."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.exetercityfc.co.uk/Nevada",
+      "outlet": "Exeter City",
+      "headline": "Exeter City Football Club announces Nevada Construction as new principal club partners",
+      "date": "2026-05-29",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.exetercityfc.co.uk/thirdshirt",
+      "outlet": "Exeter City",
+      "headline": "Anniversary third shirt now on sale!",
+      "date": "2026-08-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Stand sponsor since 2023, the Teignmouth contractor takes over the men's and women's shirt fronts for two seasons from HEL Performance, front-of-shirt sponsor since 2023. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Exeter City releases."
+    }
+  ]
+}

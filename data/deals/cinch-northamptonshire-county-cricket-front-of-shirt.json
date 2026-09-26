@@ -1,0 +1,61 @@
+{
+  "id": "cinch-northamptonshire-county-cricket-front-of-shirt",
+  "title": "cinch is on the front of Northamptonshire’s Championship, T20 and women’s One-Day Cup shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "cinch",
+  "properties": [
+    "northamptonshire-county-cricket"
+  ],
+  "seller": "northamptonshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://nccc.co.uk/news/northamptonshire-unveil-playing-kits-for-2026/",
+      "outlet": "Northamptonshire CCC",
+      "headline": "Northamptonshire Unveil Playing Kits For 2026",
+      "date": "2026-03-27",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://nccc.co.uk/news/northamptonshire-county-cricket-club-and-cinch-strengthen-partnership-ahead-of-2026/",
+      "outlet": "Northamptonshire CCC",
+      "headline": "Northamptonshire County Cricket Club and cinch Strengthen Partnership Ahead of 2026",
+      "date": "2026-03-26",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Lead principal partner cinch, with the club for four years before 2026, is on the front of the County Championship, T20 and women’s One-Day Cup kits. Its 2026 expansion added men’s training and travel wear.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: two Northamptonshire releases."
+    }
+  ]
+}

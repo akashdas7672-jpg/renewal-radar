@@ -1,0 +1,62 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "melbat-chennaiyin-front-of-shirt-2024",
+  "title": "Melbat renewed as Chennaiyin FC's front-of-shirt sponsor for ISL 2024-25",
+  "status": "expired",
+  "origin": "roster",
+  "counterparty": "melbat",
+  "properties": [
+    "chennaiyin"
+  ],
+  "seller": "chennaiyin-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2024-11-06",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "season",
+    "value": "2024/25",
+    "note": "ISGL became Chennaiyin's front-of-shirt partner for 2025-26."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/isl-2024-25-chennaiyin-fc-renews-partnership-with-melbat/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2024-25: Chennaiyin FC renew partnership with Melbat",
+      "date": "2024-11-06",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://khelnow.com/football/indian-football-isl-chennaiyin-fc-sponsors-202410",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of Chennaiyin FC in ISL 2024-25?",
+      "date": "2024-10-25",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25"
+  ],
+  "notes": "Melbat's logo was on the front of Chennaiyin's playing and training kits in 2024-25, its second year as principal sponsor; Khel Now calls the Melbat Live news page an offshoot of betting company Melbet.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint and Khel Now, recorded as the slot ISGL replaced."
+    }
+  ]
+}

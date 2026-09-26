@@ -1,0 +1,15 @@
+{
+  "id": "shrewsbury-town",
+  "name": "Shrewsbury Town",
+  "aliases": [
+    "Salop"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "owners": [],
+  "website": "https://www.shrewsburytown.com/"
+}

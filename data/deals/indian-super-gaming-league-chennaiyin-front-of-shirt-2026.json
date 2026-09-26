@@ -1,0 +1,74 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [
+    "melbat-chennaiyin-front-of-shirt-2024"
+  ],
+  "lastVerified": "2026-09-26",
+  "id": "indian-super-gaming-league-chennaiyin-front-of-shirt-2026",
+  "title": "Indian Super Gaming League becomes Chennaiyin FC's principal (front-of-shirt) sponsor for ISL 2025-26",
+  "status": "active",
+  "origin": "news",
+  "counterparty": "indian-super-gaming-league",
+  "properties": [
+    "chennaiyin"
+  ],
+  "seller": "chennaiyin-fc",
+  "dealType": "front-of-shirt",
+  "announced": "2026-02-19",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Announced for the ISL 2025-26 season (the club calls it the 2026 season); the club site still listed ISGL as principal sponsor in September 2026."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://chennaiyinfc.com/chennaiyin-fc-onboard-indian-super-gaming-league-as-principal-sponsor-for-isl-2026-season/",
+      "outlet": "Chennaiyin FC",
+      "headline": "Chennaiyin FC Onboard Indian Super Gaming League as Principal Sponsor for ISL 2026 Season",
+      "date": "2026-02-19",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/isl-2025-26-chennaiyin-fc-score-indian-super-gaming-league-as-principal-sponsor/",
+      "outlet": "SportsMint Media",
+      "headline": "ISL 2025–26: Chennaiyin FC score Indian Super Gaming League as principal sponsor",
+      "date": "2026-02-19",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://chennaiyinfc.com/",
+      "outlet": "Chennaiyin FC",
+      "headline": "Chennaiyin FC official website (sponsor list)",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2025/26"
+  ],
+  "notes": "The club says ISGL's logo goes on the front of matchday jerseys and training kits; no fee was disclosed. The undated club sponsor list (s3) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Chennaiyin FC release, SportsMint report and club sponsor list."
+    }
+  ]
+}

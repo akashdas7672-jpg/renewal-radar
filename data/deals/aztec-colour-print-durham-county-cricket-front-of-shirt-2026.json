@@ -1,0 +1,50 @@
+{
+  "id": "aztec-colour-print-durham-county-cricket-front-of-shirt-2026",
+  "title": "Aztec is on the front of Durham’s County Championship shirts",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "aztec-colour-print",
+  "properties": [
+    "durham-county-cricket"
+  ],
+  "seller": "durham-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.durhamcricket.co.uk/partners2026/",
+      "outlet": "Durham Cricket",
+      "headline": "Current Partners",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Durham’s 2026 partner list names Aztec as a Major Partner on the front of County Championship shirts; no start date or terms are published. Listing page is undated, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from Durham’s 2026 partner list."
+    }
+  ]
+}

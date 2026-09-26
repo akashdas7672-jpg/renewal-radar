@@ -20,7 +20,7 @@
   "competition": "mp-league",
   "gender": "both",
   "dealType": "official-partner",
-  "announced": "2026-06-02",
+  "announced": "2026-05-29",
   "termStart": "2026",
   "expiry": {
     "precision": "undisclosed",
@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportzpower.com/madhya-pradesh-league-scindia-cup-season-3-onboards-fastup/",
+      "outlet": "Sportzpower",
+      "headline": "Madhya Pradesh League Scindia Cup season 3 onboards Fast&Up",
+      "date": "2026-05-29",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Official energy partner for season 3. Terms not disclosed.",
@@ -45,6 +56,19 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: state T20 research (SportsMint)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sportzpower."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "announced",
+      "from": "2026-06-02",
+      "to": "2026-05-29",
+      "note": "Sportzpower reported the deal on 29 May 2026, before the date we showed."
     }
   ]
 }

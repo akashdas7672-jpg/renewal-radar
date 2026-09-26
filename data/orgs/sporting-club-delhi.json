@@ -1,0 +1,12 @@
+{
+  "id": "sporting-club-delhi",
+  "name": "Sporting Club Delhi",
+  "aliases": [
+    "SC Delhi"
+  ],
+  "kind": "club",
+  "country": "IN",
+  "category": "sports-organisation",
+  "risk": [],
+  "notes": "Rebranded and relocated Hyderabad FC; owned by Jindal Football Private Limited, a BC Jindal Group subsidiary (per SportsMint)."
+}

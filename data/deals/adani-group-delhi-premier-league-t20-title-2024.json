@@ -1,0 +1,74 @@
+{
+  "id": "adani-group-delhi-premier-league-t20-title-2024",
+  "title": "Adani Group is title sponsor of the Delhi Premier League",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "adani-group",
+  "properties": [
+    "delhi-premier-league-t20"
+  ],
+  "seller": "delhi-district-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "delhi-premier-league",
+  "gender": "both",
+  "dealType": "title",
+  "announced": "2024-08-16",
+  "termStart": "2024",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://mediabrief.com/dpl-t20-announces-adani-group-as-title-sponsor/",
+      "outlet": "MediaBrief",
+      "headline": "Delhi Premier League T20 announces Adani Group as title sponsor",
+      "date": "2024-08-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://dplcontents.s3.ap-south-1.amazonaws.com/cpanel/client_44/2025/mediadoc/news/3/news.js",
+      "outlet": "Delhi Premier League (official news feed)",
+      "headline": "ADANI DPL T20 2025 MEDIA ADVISORY Code of Conduct Breach – Final Match: Central Delhi Kings vs West Delhi Lions",
+      "date": "2025-09-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.delhipremierleaguet20.com/",
+      "outlet": "Delhi Premier League (official site)",
+      "headline": "DPL - Delhi Premier League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Announced for the 2024 launch season, when the league was branded 'Adani Delhi Premier League T20'; the league's 2025 media advisories carry the Adani name and its 2026 site lists Adani as title sponsor. Terms not disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: MediaBrief 2024 announcement, DPL news feed (2025) and DPL official site (2026)."
+    }
+  ]
+}

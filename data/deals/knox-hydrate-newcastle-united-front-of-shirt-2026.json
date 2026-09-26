@@ -12,7 +12,7 @@
   "country": "UK",
   "sport": "football",
   "competition": "premier-league",
-  "gender": "men",
+  "gender": "both",
   "dealType": "front-of-shirt",
   "announced": "2026-06-23",
   "termStart": "2026/27",
@@ -73,6 +73,14 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill (PL front-of-shirt and gambling ban): verified from the cited pages."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "correction",
+      "field": "gender",
+      "from": "men",
+      "to": "both",
+      "note": "The sources say this deal also covers the women’s team; it was tagged men’s only."
     }
   ]
 }

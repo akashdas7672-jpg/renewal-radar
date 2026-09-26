@@ -1,0 +1,50 @@
+{
+  "id": "gateshead-central-gateshead-front-of-shirt-2026",
+  "title": "Gateshead Central sponsors Gateshead home shirt for an eighth season",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "gateshead-central",
+  "properties": [
+    "gateshead"
+  ],
+  "seller": "gateshead-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-24",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gateshead-fc.com/gateshead-fc-reveal-2026-27-hope-glory-home-shirt/",
+      "outlet": "Gateshead FC",
+      "headline": "Gateshead FC reveal 2026/27 HOPE + GLORY home shirt",
+      "date": "2026-07-24",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Principal partner Gateshead Central is on the home shirt torso for an eighth consecutive season; the away shirt sponsor was announced separately. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

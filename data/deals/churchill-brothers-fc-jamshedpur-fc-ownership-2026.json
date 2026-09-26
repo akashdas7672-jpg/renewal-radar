@@ -50,6 +50,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.tatasteel.com/newsroom/press-releases/india/2026/tata-steel-transfers-ownership-of-jamshedpur-football-sporting-pvt-ltd-to-churchill-brothers-fc/",
+      "outlet": "Tata Steel",
+      "headline": "Tata Steel transfers ownership of Jamshedpur Football & Sporting Pvt. Ltd. to Churchill Brothers FC",
+      "date": "2026-08-14",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "The transfer of Tata Steel's shares in Jamshedpur Football & Sporting Pvt Ltd includes the ISL sporting licence, 12 players and two coaches, and is subject to conditions including AIFF approvals. Churchill Brothers were set to take the place in ISL 2026-27, taking over player and staff contracts from 1 September 2026.",
@@ -58,6 +69,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: PTI report of Tata Steel's statement."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Tata Steel."
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "pro-direct-sport-swindon-town-front-of-shirt-2026",
+  "title": "Pro:Direct sponsors Swindon Town's 2026/27 home shirt",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "pro-direct-sport",
+  "properties": [
+    "swindon-town"
+  ],
+  "seller": "swindon-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-10",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "No term published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://themoonraker.counterpress.media/news/pretty-in-pin-stripes-swindon-town-confirm-new-look-home-shirt-for-2026-27-76799",
+      "outlet": "The Moonraker",
+      "headline": "Pretty in pin stripes: Swindon Town confirm new-look home shirt for 2026/27",
+      "date": "2026-07-10",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Kit supplier Pro:Direct sponsors the 2026/27 home shirt; The Moonraker reports separate sponsors for the home, away and third kits. No club release or fee found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: The Moonraker."
+    }
+  ]
+}

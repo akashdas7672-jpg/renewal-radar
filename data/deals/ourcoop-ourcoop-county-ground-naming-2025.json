@@ -1,0 +1,62 @@
+{
+  "id": "ourcoop-ourcoop-county-ground-naming-2025",
+  "title": "OurCoop (formerly Central Co-op) is Derbyshire's principal partner and ground naming partner",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ourcoop",
+  "properties": [
+    "ourcoop-county-ground",
+    "derbyshire-county-cricket"
+  ],
+  "seller": "derbyshire-ccc",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "dealType": "naming",
+  "announced": null,
+  "termStart": "2025-05",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://derbyshireccc.com/2026/07/welcome-to-the-ourcoop-county-ground/",
+      "outlet": "Derbyshire County Cricket Club",
+      "headline": "Welcome to The OurCoop County Ground",
+      "date": "2026-07-06",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://derbyshireccc.com/commercial/",
+      "outlet": "Derbyshire County Cricket Club",
+      "headline": "Commercial",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The Central Co-op naming partnership began in May 2025 and the ground became The OurCoop County Ground in July 2026 after the co-op merger. The club lists OurCoop as Principal Partner & Ground Sponsor but does not say where it sits on the shirt; the listing page is undated, so the access date is used.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: verified from the Derbyshire release and the club commercial page."
+    }
+  ]
+}

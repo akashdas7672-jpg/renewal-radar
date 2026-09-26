@@ -1,0 +1,50 @@
+{
+  "id": "one-call-insurance-mansfield-town-front-of-shirt",
+  "title": "One Call Insurance on the front of Mansfield Town's home shirt",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "one-call-insurance",
+  "properties": [
+    "mansfield-town"
+  ],
+  "seller": "mansfield-town-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Term not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.mansfieldtown.net/news/2026/june/02/mansfield-town-launch-new-home-kit/",
+      "outlet": "Mansfield Town FC",
+      "headline": "Mansfield Town launch new home kit",
+      "date": "2026-06-02",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Home shirt only; the 2026/27 away shirt is sponsored by OCL Solicitors. No deal announcement or term was found.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "nsc-up-t20-league-powered-by",
+  "title": "NSC is a 'powered by' sponsor of the UP T20 League (2026)",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "nsc",
+  "properties": [
+    "up-t20-league"
+  ],
+  "seller": "uttar-pradesh-cricket-association",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "up-t20",
+  "gender": "men",
+  "dealType": "powered-by",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "no term published"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.upt20league.com/sponsors",
+      "outlet": "UP T20 League (official site)",
+      "headline": "Sponsors | UP T20 League",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Listed under 'Powered By' on the league's sponsor page, whose logos were uploaded during the 2026 season (Aug–Sep 2026). Page undated (access date used); terms not published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: state T20 research (UP T20 League sponsor page)."
+    }
+  ]
+}

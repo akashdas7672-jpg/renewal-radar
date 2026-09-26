@@ -37,6 +37,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/everton-announce-cmc-markets-as-main-partner-for-2026-27-season/",
+      "outlet": "SportsMint Media",
+      "headline": "Everton announce CMC Markets as main partner for 2026-27 season",
+      "date": "2026-07-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "CMC Markets' release says it becomes front-of-shirt sponsor across Everton's senior men's, women's and under-21 teams on all kits in a multi-year main club partnership. No fee disclosed.",
@@ -45,6 +56,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: CMC Markets release (republished by MarketScreener)."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

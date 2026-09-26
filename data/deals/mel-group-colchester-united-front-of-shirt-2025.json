@@ -1,0 +1,62 @@
+{
+  "id": "mel-group-colchester-united-front-of-shirt-2025",
+  "title": "The MEL Group becomes Colchester United's front-of-shirt sponsor on a three-year deal",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mel-group",
+  "properties": [
+    "colchester-united"
+  ],
+  "seller": "colchester-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-20",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2027/28",
+    "note": "Three-year partnership from 2025/26."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.cu-fc.com/news/2025/july/20/mel-group-take-shirt-sponsorship/",
+      "outlet": "Colchester United",
+      "headline": "MEL GROUP TAKE SHIRT SPONSORSHIP",
+      "date": "2025-07-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.cu-fc.com/news/2026/july/19/us-reveal-new-kits/",
+      "outlet": "Colchester United",
+      "headline": "U'S REVEAL NEW KITS",
+      "date": "2026-07-19",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Three-year deal from 2025/26: The MEL Group logo on the home shirt and its UAE brand MEL Aviation FZCO on the away kit. The 2026/27 home kit again carries the MEL Group logo.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Colchester United releases (2025 deal, 2026 kit launch)."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "servotech-siliguri-strikers",
+  "name": "Servotech Siliguri Strikers",
+  "aliases": [
+    "Siliguri Strikers",
+    "Servotec Siliguri Strikers"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "bengal-pro-t20",
+  "gender": "both",
+  "owners": [
+    "servotech"
+  ],
+  "website": "https://bengalt20league.com/teams/servotec-siliguri-strikers"
+}

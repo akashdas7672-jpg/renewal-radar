@@ -33,6 +33,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportindustry.co.uk/news-categories/news/mitre-agrees-three-year-deal-enterprise-national-league-partnership/",
+      "outlet": "Sport Industry Group",
+      "headline": "Shorts: Mitre, Southampton FC, The RPA",
+      "date": "2025-07-01",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [
@@ -46,6 +57,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: Pentland Brands (Mitre owner) release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: Sport Industry Group."
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "id": "dafabet",
+  "name": "Dafabet",
+  "aliases": [
+    "dafabet.co.uk"
+  ],
+  "kind": "brand",
+  "country": "MT",
+  "category": "betting",
+  "risk": [
+    {
+      "kind": "betting",
+      "restrictions": [
+        "uk-gambling-act"
+      ],
+      "note": "Betting brand; the UK site is run by SCGO Ltd (Malta) under a UK Gambling Commission licence.",
+      "sourceUrl": "https://www.middlesexccc.com/type/sponsors/category/major-sponsors/dafabet"
+    }
+  ],
+  "notes": "dafabet.co.uk is operated by SCGO Ltd, registered in Malta."
+}

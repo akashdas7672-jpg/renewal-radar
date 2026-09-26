@@ -1,0 +1,20 @@
+{
+  "id": "kovai-kings",
+  "name": "Kovai Kings",
+  "aliases": [
+    "VIDA Kovai Kings"
+  ],
+  "formerNames": [
+    {
+      "name": "Lyca Kovai Kings",
+      "until": "2026"
+    }
+  ],
+  "kind": "team",
+  "country": "IN",
+  "sport": "cricket",
+  "competition": "tnpl",
+  "gender": "men",
+  "owners": [],
+  "website": "https://kovaikings.com/"
+}

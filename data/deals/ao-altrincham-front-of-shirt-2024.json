@@ -1,0 +1,72 @@
+{
+  "id": "ao-altrincham-front-of-shirt-2024",
+  "title": "AO becomes Altrincham main shirt sponsor",
+  "status": "active",
+  "watchlist": false,
+  "origin": "roster",
+  "counterparty": "ao",
+  "properties": [
+    "altrincham"
+  ],
+  "seller": "altrincham-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "national-league",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2024-07-02",
+  "termStart": "2024/25",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year partnership; end not published."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://altrinchamfc.com/blogs/news/major-new-partnership-with-ao-announced",
+      "outlet": "Altrincham FC",
+      "headline": "Major new partnership with AO announced",
+      "date": "2024-07-02",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://altrinchamfc.com/blogs/news/ao",
+      "outlet": "Altrincham FC",
+      "headline": "AO add training kit to sponsorship deal",
+      "date": "2025-06-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://altrinchamfc.com/blogs/news/welcome-to-our-2026-27-home-kit",
+      "outlet": "Altrincham FC",
+      "headline": "This is home 2026/27",
+      "date": "2026-07-20",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "AO replaced J.Davidson as main shirt sponsor in 2024 and in 2025 the club called it a multi-year partnership. The 2026/27 home kit carries AO with back-of-shirt sponsor Banks & Lloyd and shorts sponsor CEG. No fee published.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (National League 2026/27 front-of-shirt roster): verified from the cited pages."
+    }
+  ]
+}

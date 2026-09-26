@@ -1,0 +1,16 @@
+{
+  "id": "northamptonshire-county-cricket",
+  "name": "Northamptonshire",
+  "aliases": [
+    "Northamptonshire Steelbacks"
+  ],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "northamptonshire-ccc"
+  ]
+}

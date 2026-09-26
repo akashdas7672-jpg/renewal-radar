@@ -1,0 +1,50 @@
+{
+  "id": "titan-wealth-york-city-front-of-shirt-2026",
+  "title": "Titan Wealth renews York City front-of-shirt deal on a multi-year agreement",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "titan-wealth",
+  "properties": [
+    "york-city"
+  ],
+  "seller": "york-city-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-04-09",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "undisclosed",
+    "note": "Multi-year; length not stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.yorkcityfootballclub.co.uk/news/2026/april/09/ycfc-and-titan-wealth-extend-multi-year-partnership/",
+      "outlet": "York City",
+      "headline": "YCFC and Titan Wealth extend multi-year partnership.",
+      "date": "2026-04-09",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Title sponsor since 2024, the wealth manager re-signed on a multi-year deal to stay on the men's first-team shirt front, including the following season's kits. No fee disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: York City release."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "watchlist": false,
+  "country": "IN",
+  "sport": "football",
+  "competition": "isl",
+  "gender": "men",
+  "figures": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "id": "six5six-fc-goa-kit",
+  "title": "SIX5SIX made FC Goa's kits through the 2025-26 season",
+  "status": "expired",
+  "origin": "roster",
+  "counterparty": "six5six",
+  "properties": [
+    "fc-goa"
+  ],
+  "seller": "fc-goa-club",
+  "dealType": "kit",
+  "announced": null,
+  "termStart": null,
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26",
+    "note": "FC Goa named Trak-Only its kitting partner for 2026-27."
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://khelnow.com/football/indian-football-isl-fc-goa-sponsors-202411",
+      "outlet": "Khel Now",
+      "headline": "Who are sponsors of FC Goa in ISL 2024-2025?",
+      "date": "2024-11-04",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://six5six.in/products/fc-goa-home-jersey-player-version-isl-2025-26",
+      "outlet": "SIX5SIX",
+      "headline": "FC Goa Home Jersey Player Version 2026",
+      "date": "2026-09-26",
+      "kind": "listing",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://sportsmintmedia.com/fc-goa-select-trak-only-as-official-kitting-partner-for-2026-27-season/",
+      "outlet": "SportsMint Media",
+      "headline": "FC Goa select Trak-Only as official kitting partner for 2026-27 season",
+      "date": "2026-07-15",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2024/25",
+    "2025/26"
+  ],
+  "notes": "Khel Now names SIX5SIX FC Goa's official kit partner for 2024-25, and SIX5SIX sells the club's 25/26 home jersey; the end date is inferred from Trak-Only taking over for 2026-27. The undated product page (s2) carries the access date.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill (roster): Khel Now, SIX5SIX product listing and the SportsMint Trak-Only report."
+    }
+  ]
+}

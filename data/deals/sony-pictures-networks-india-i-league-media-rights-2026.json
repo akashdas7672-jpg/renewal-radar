@@ -1,0 +1,70 @@
+{
+  "id": "sony-pictures-networks-india-i-league-media-rights-2026",
+  "title": "Sony Pictures Networks India takes TV and digital rights to the Indian Football League, formerly the I-League, for 2025-26",
+  "status": "expired",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sony-pictures-networks-india",
+  "properties": [
+    "i-league"
+  ],
+  "seller": "aiff",
+  "country": "IN",
+  "sport": "football",
+  "competition": "i-league",
+  "gender": "men",
+  "dealType": "media-rights",
+  "announced": "2026-04-14",
+  "termStart": "2025/26",
+  "expiry": {
+    "precision": "season",
+    "value": "2025/26"
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://sportsmintmedia.com/indian-football-league-2025-26-to-be-broadcast-on-sony-sports-network/",
+      "outlet": "SportsMint Media",
+      "headline": "Indian Football League 2025–26 to be broadcast on Sony Sports Network",
+      "date": "2026-04-14",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportskhabri.com/sony-pictures-networks-india-indian-football-league-2025-26-season/",
+      "outlet": "Sports Khabri",
+      "headline": "Sony Pictures Networks India acquires TV and digital rights for Indian Football League 2025/26",
+      "date": "2026-04-16",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s3",
+      "url": "https://indianfootballleague.in/gokulam-and-aizawl-face-crucial-tests-diamond-harbour-look-to-maintain-top-spot/",
+      "outlet": "Indian Football League (AIFF)",
+      "headline": "Gokulam and Aizawl face crucial tests, Diamond Harbour look to maintain top spot",
+      "date": "2026-04-17",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "SPNI took television and digital rights mid-season; from mid-April the league site listed matches on DD Sports and Sony Sports Network, streamed on WAVES and Sony LIV. No fee or term was disclosed.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: SportsMint and Sports Khabri reports plus league-site match preview."
+    }
+  ]
+}

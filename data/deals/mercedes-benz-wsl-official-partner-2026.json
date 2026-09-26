@@ -38,6 +38,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.sportspro.com/news/sponsorship-marketing/wsl-mercedes-womens-football-sponsorship-january-2026/",
+      "outlet": "SportsPro",
+      "headline": "WSL deal continues Mercedes women’s sport drive",
+      "date": "2026-01-07",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "notes": "Exclusive multi-year deal covering both tiers; Mercedes-Benz UK also presented the first WSL promotion play-off. No fee disclosed.",
@@ -46,6 +57,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: WSL Football release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsPro."
     }
   ]
 }

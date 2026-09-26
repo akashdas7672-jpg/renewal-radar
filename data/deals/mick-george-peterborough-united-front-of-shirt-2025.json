@@ -1,0 +1,62 @@
+{
+  "id": "mick-george-peterborough-united-front-of-shirt-2025",
+  "title": "Mick George extends Peterborough United shirt sponsorship by three years",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "mick-george",
+  "properties": [
+    "peterborough-united"
+  ],
+  "seller": "peterborough-united-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2025-07-30",
+  "termStart": null,
+  "expiry": {
+    "precision": "year",
+    "value": "2028",
+    "note": "Club says the three-year extension takes the deal to 2028."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.theposh.com/news/mick-george-extend-shirt-sponsorship-deal",
+      "outlet": "Peterborough United FC",
+      "headline": "Mick George Extend Shirt Sponsorship Deal",
+      "date": "2025-07-30",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.theposh.com/news/new-era-kit",
+      "outlet": "Peterborough United FC",
+      "headline": "The New Era Kit",
+      "date": "2026-06-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "The club calls it the longest-running shirt sponsorship in the EFL, and its 2026/27 home-kit release thanks Mick George among the shirt sponsors.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "pure-vans-newport-county-front-of-shirt-2026",
+  "title": "Pure Vans renew as Newport County's principal partner for 2026-27",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "pure-vans",
+  "properties": [
+    "newport-county"
+  ],
+  "seller": "newport-county-afc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-two",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-05-06",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Renewal for the 2026-27 season."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.newport-county.co.uk/news/pure-vans-confirmed-newport-county-principal-partner-2026-27",
+      "outlet": "Newport County",
+      "headline": "Pure Vans confirmed as Newport County Principal Partner for 2026-27",
+      "date": "2026-05-06",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Seventh season on the home-shirt front in a 14-year relationship; the package also covers the away stand, an executive box, LED advertising and matchday sponsorship. The release shows '6th May' without a year; 2026 is inferred from its 2026-27 context.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: Newport County release."
+    }
+  ]
+}

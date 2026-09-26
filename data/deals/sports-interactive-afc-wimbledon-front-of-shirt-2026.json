@@ -1,0 +1,62 @@
+{
+  "id": "sports-interactive-afc-wimbledon-front-of-shirt-2026",
+  "title": "Sports Interactive renews its Football Manager front-of-shirt deal with AFC Wimbledon for a 25th season",
+  "status": "active",
+  "watchlist": false,
+  "origin": "news",
+  "counterparty": "sports-interactive",
+  "properties": [
+    "afc-wimbledon"
+  ],
+  "seller": "afc-wimbledon-fc",
+  "country": "UK",
+  "sport": "football",
+  "competition": "efl-league-one",
+  "gender": "men",
+  "dealType": "front-of-shirt",
+  "announced": "2026-07-01",
+  "termStart": "2026/27",
+  "expiry": {
+    "precision": "season",
+    "value": "2026/27",
+    "note": "Release describes a renewal for the partnership's 25th season; no longer term stated."
+  },
+  "figures": [],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.afcwimbledon.co.uk/news/2026/july/01/afc-wimbledon-and-sports-interactive-celebrate-25-years/",
+      "outlet": "AFC Wimbledon",
+      "headline": "AFC Wimbledon and Sports Interactive celebrate 25 years",
+      "date": "2026-07-01",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.afcwimbledon.co.uk/news/2026/july/03/afc-wimbledon-home-kit-2026-27-reveal-lotto-yellow-blue/",
+      "outlet": "AFC Wimbledon",
+      "headline": "Yellow. Blue. Ours. Our 2026/2027 home kit revealed",
+      "date": "2026-07-03",
+      "kind": "party",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
+    }
+  ],
+  "rosterSeasons": [
+    "2026/27"
+  ],
+  "replaces": [],
+  "lastVerified": "2026-09-26",
+  "notes": "Football Manager branding goes on the home shirt, with the third shirt again dedicated to War Child. The club calls it the longest-running front-of-shirt partnership in English football.",
+  "changelog": [
+    {
+      "date": "2026-09-26",
+      "type": "created",
+      "note": "Backfill: League One 2026/27 front-of-shirt roster, verified from club releases."
+    }
+  ]
+}

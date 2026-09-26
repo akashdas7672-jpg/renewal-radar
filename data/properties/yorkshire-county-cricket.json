@@ -1,0 +1,14 @@
+{
+  "id": "yorkshire-county-cricket",
+  "name": "Yorkshire",
+  "aliases": [],
+  "formerNames": [],
+  "kind": "team",
+  "country": "UK",
+  "sport": "cricket",
+  "competition": "county",
+  "gender": "both",
+  "owners": [
+    "yorkshire-ccc"
+  ]
+}

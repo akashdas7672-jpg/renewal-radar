@@ -1,0 +1,12 @@
+{
+  "id": "nuffield-health",
+  "name": "Nuffield Health",
+  "aliases": [
+    "Nuffield Health Woking Hospital"
+  ],
+  "kind": "brand",
+  "country": "UK",
+  "category": "healthcare",
+  "risk": [],
+  "notes": "Healthcare charity and private hospital operator."
+}

@@ -32,6 +32,17 @@
       "claim": "confirms",
       "paywalled": false,
       "accessed": "2026-09-26"
+    },
+    {
+      "id": "s2",
+      "url": "https://sportsmintmedia.com/west-bromwich-albion-renew-sponsorship-ties-with-ideal-heating-for-three-years/",
+      "outlet": "SportsMint Media",
+      "headline": "West Bromwich Albion renew sponsorship ties with Ideal Heating for three years",
+      "date": "2023-12-27",
+      "kind": "outlet",
+      "claim": "confirms",
+      "paywalled": false,
+      "accessed": "2026-09-26"
     }
   ],
   "rosterSeasons": [],
@@ -43,6 +54,11 @@
       "date": "2026-09-26",
       "type": "created",
       "note": "Backfill: West Bromwich Albion release."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "source-added",
+      "note": "Second source: SportsMint Media."
     }
   ]
 }

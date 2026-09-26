@@ -1,0 +1,11 @@
+{
+  "id": "adani-group",
+  "name": "Adani Group",
+  "aliases": [
+    "Adani"
+  ],
+  "kind": "company",
+  "country": "IN",
+  "category": "conglomerate",
+  "risk": []
+}
