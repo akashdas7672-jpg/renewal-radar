@@ -41,14 +41,17 @@ function differ(a: number, b: number): boolean {
 }
 
 /**
- * Two figures conflict when, on a common basis, they differ by more than the
- * tolerance — or when the same stated amount is given on different bases
- * (e.g. "₹2,129 crore a year" vs "₹2,129 crore over 20 years").
+ * Two figures conflict when, in the same currency and on a common basis, they
+ * differ by more than the tolerance — or when the same stated amount is given
+ * on different bases (e.g. "₹2,129 crore a year" vs "₹2,129 crore over 20 years").
  */
 const basisClass = (f: Figure) => (f.basis === 'per-season' ? 'per-year' : f.basis);
 
 export function figuresConflict(a: Figure, b: Figure, fx?: FxTable): boolean {
   if ((a.component ?? '') !== (b.component ?? '')) return false; // different parts of the deal
+  // A figure in another currency is almost always an outlet's own conversion, made at
+  // a different date's rate; comparing it at today's rate would invent disputes.
+  if (a.currency !== b.currency) return false;
   if (basisClass(a) !== basisClass(b) && a.currency === b.currency && !differ(a.amount, b.amount)) return true;
   const ca = comparable(a, a.currency, fx);
   const cb = comparable(b, a.currency, fx);

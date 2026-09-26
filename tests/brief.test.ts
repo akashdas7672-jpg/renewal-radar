@@ -12,6 +12,24 @@ import { dataset, deal, fig, org, src, team } from './helpers.ts';
 const TODAY = '2026-09-26';
 const OPTS = { siteUrl: 'https://example.org/', chartFile: 'assets/chart.png', chartAlt: 'Chart' };
 
+/** Replacement deals recomputed from raw records: new deals whose `replaces` points at a betting / real-money-gaming sponsor's deal. */
+function replacementCounts(ds: Dataset) {
+  const gambling = (id: string) => {
+    const d = ds.deals.find((x) => x.id === id)!;
+    const cat = d.categoryOverride ?? ds.orgs.get(d.counterparty)?.category;
+    return cat === 'betting' || cat === 'real-money-gaming';
+  };
+  const reps = ds.deals.filter((d) => !d.watchlist && d.replaces.some(gambling));
+  const byCat = new Map<string, number>();
+  for (const d of reps) {
+    const c = d.categoryOverride ?? ds.orgs.get(d.counterparty)?.category ?? 'other';
+    byCat.set(c, (byCat.get(c) ?? 0) + 1);
+  }
+  const replaced = new Set(ds.deals.flatMap((d) => d.replaces));
+  const unfilled = ds.deals.filter((d) => !d.watchlist && (d.status === 'terminated' || d.status === 'expired') && !replaced.has(d.id) && (() => { const c = d.categoryOverride ?? ds.orgs.get(d.counterparty)?.category; return c === 'betting' || c === 'real-money-gaming'; })()).length;
+  return { replacementsTotal: reps.length, replacementsTop: Math.max(0, ...byCat.values()), replacementsUnfilled: unfilled };
+}
+
 /** Independent recomputation of the headline numbers straight from the dataset. */
 function expected(ds: Dataset, today: string) {
   const weekStart = addDays(today, -6);
@@ -45,6 +63,8 @@ function expected(ds: Dataset, today: string) {
     expiring6: running.filter((d) => expiringWithin(d.expiry, today, 6) !== null).length,
     expiring12: running.filter((d) => expiringWithin(d.expiry, today, 12) !== null).length,
     disputed: live.filter((d) => deriveConfidence(d, ds.fx).tag === 'disputed').length,
+    womenTracked: live.filter((d) => d.gender !== 'men').length,
+    ...replacementCounts(ds),
   };
 }
 

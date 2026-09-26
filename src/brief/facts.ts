@@ -4,7 +4,7 @@
  * tests/brief.test.ts checks each number in the outputs against the dataset.
  */
 import type { Dataset } from '../lib/load.ts';
-import { buildViews, dealName, figureText, type DealView } from '../lib/derive.ts';
+import { buildViews, categoryLabel, dealName, figureText, replacementGroups, type DealView } from '../lib/derive.ts';
 import { addDays, formatDate } from '../lib/dates.ts';
 import { expiryWindow } from '../lib/expiry.ts';
 import { annualise, basisLabel, formatAmount } from '../lib/currency.ts';
@@ -39,6 +39,9 @@ export interface BriefFacts {
   };
   watchlistChanges: Array<RowFact & { note: string }>;
   womenNew: number;
+  womenTracked: number;
+  /** What replaced gambling and real-money gaming sponsors. */
+  replacements: { total: number; unfilled: number; topCategory: { label: string; count: number } | null };
 }
 
 function row(v: DealView): RowFact {
@@ -137,6 +140,18 @@ export function buildFacts(ds: Dataset, todayIso: string): BriefFacts {
     disputed,
     watchlistChanges,
     womenNew: created.filter((v) => v.women).length,
+    womenTracked: live.filter((v) => v.women).length,
+    replacements: (() => {
+      const groups = replacementGroups(views, ds);
+      const counts = new Map<string, number>();
+      for (const g of groups) for (const c of g.byCategory) counts.set(c.category, (counts.get(c.category) ?? 0) + c.count);
+      const top = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+      return {
+        total: groups.reduce((n, g) => n + g.deals.length, 0),
+        unfilled: groups.reduce((n, g) => n + g.unfilled.length, 0),
+        topCategory: top ? { label: categoryLabel(top[0]), count: top[1] } : null,
+      };
+    })(),
   };
 }
 

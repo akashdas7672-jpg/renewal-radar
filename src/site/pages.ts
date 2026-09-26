@@ -117,7 +117,8 @@ export function homePage(ctx: Ctx): Raw {
   <h2>What replaced gambling and gaming money</h2>
   <p>India’s Promotion and Regulation of Online Gaming Act (assent 22 August 2025) pushed real-money gaming brands out of Indian sport. The Premier League’s clubs agreed to take gambling off the front of matchday shirts from 2026/27. Of the slots those brands left that we track, <strong>${repDeals.length}</strong> have a new sponsor on record${unfilled ? html` and <strong>${unfilled}</strong> have none yet` : ''}. Each square below is one replacement deal, coloured by the new sponsor’s category.</p>
   <figure class="chart">
-    ${raw(rep.svg)}
+    <div class="chart-wide">${raw(rep.svg)}</div>
+    <div class="chart-narrow">${raw(replacementChart(ctx, undefined, 340).svg)}</div>
     <figcaption>${rep.alt} Hover a square for the deal.</figcaption>
   </figure>
   <details class="table-view"><summary>Table view: every replacement</summary>
@@ -279,7 +280,7 @@ export function radarPage(ctx: Ctx): Raw {
 <p class="kicker">Renewal Radar</p>
 <h1>Deals ending in the next two years</h1>
 <p class="dek">Sorted by when each deal could end. When the end date is known only to the month, season or year, the deal appears in the earliest window it could fall in, marked <em>possibly</em>.</p>
-<figure class="chart">${raw(chart.svg)}<figcaption>${chart.alt}</figcaption></figure>
+<figure class="chart"><div class="chart-wide">${raw(chart.svg)}</div><div class="chart-narrow">${raw(expiryChart(ctx, undefined, 360).svg)}</div><figcaption>${chart.alt}</figcaption></figure>
 <details class="table-view"><summary>Table view</summary><div class="table-wrap"><table class="data"><thead><tr><th>Quarter</th><th class="num">India</th><th class="num">UK</th></tr></thead><tbody>${chart.data.map((d) => html`<tr><td>${d.label}</td><td class="num">${d.values.IN}</td><td class="num">${d.values.UK}</td></tr>`)}</tbody></table></div></details>
 <div class="bands">
 ${RADAR_BANDS.map((band) => {
@@ -406,7 +407,7 @@ export function methodologyPage(ctx: Ctx): Raw {
 <div class="table-wrap"><table class="data"><thead><tr><th>Tag</th><th>Meaning</th></tr></thead><tbody>
 ${CONFIDENCE_TAGS.map((t) => html`<tr><td><span class="chip conf conf-${t.id}">${t.label}</span></td><td>${t.long}</td></tr>`)}
 </tbody></table></div>
-<p>Sponsored content never raises or lowers a tag. It is always flagged on the record. A record becomes <strong>Disputed</strong> when sources of the same standing give conflicting figures (more than 5% apart once put on the same basis, or the same amount described per year by one source and as a total by another), or when a party denies what others report. A filed or party-disclosed figure isn’t overturned by a lower-standing report, but both are shown.</p></section>
+<p>Sponsored content never raises or lowers a tag. It is always flagged on the record. A record becomes <strong>Disputed</strong> when sources of the same standing give conflicting figures in the same currency (more than 5% apart once put on the same basis, or the same amount described per year by one source and as a total by another), or when a party denies what others report. Figures in different currencies aren’t compared, because one is usually an outlet’s conversion of the other. Figures for different parts of a deal (home and away matches, say) aren’t compared either. A filed or party-disclosed figure isn’t overturned by a lower-standing report, but both are shown.</p></section>
 
 <section class="section"><h2>Values</h2>
 <p>Values are optional. The end date matters more. We record each figure <strong>exactly as published</strong>, with its currency, whether it’s per year, per season, per match or a total, whether it’s cash or in kind, and <strong>who produced it</strong>: a filing, a party, a news outlet, or a third-party estimate. Rupee figures are shown in crore and lakh, other currencies in m/bn. When we convert, we show the rate and its date (${ctx.ds.fx.reference}, ${formatDate(ctx.ds.fx.asOf)}; cross rates are derived via the euro and labelled). Undisclosed values stay undisclosed. We don’t estimate.</p></section>

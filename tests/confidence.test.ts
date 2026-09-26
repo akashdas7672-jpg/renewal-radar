@@ -98,12 +98,12 @@ describe('confidence derivation', () => {
     expect(r.tag).toBe('disputed');
   });
 
-  it('figures in different currencies are compared through dated rates', () => {
-    const inr = fig('f1', '₹100 crore', 1e9, { basis: 'per-year' });
-    const gbpSame = fig('f2', '£7.9m', 7.9e6, { currency: 'GBP', basis: 'per-year' }); // ₹1bn ≈ £7.88m on these rates
+  it('figures in different currencies are never compared (they are usually an outlet’s conversion)', () => {
+    const inr = fig('f1', '₹125 crore a year', 1.25e9, { basis: 'per-year' });
+    const usd = fig('f2', 'US$14.7m a year', 14.7e6, { currency: 'USD', basis: 'per-year' });
     const gbpFar = fig('f3', '£20m', 20e6, { currency: 'GBP', basis: 'per-year' });
-    expect(figuresConflict(inr, gbpSame, FX)).toBe(false);
-    expect(figuresConflict(inr, gbpFar, FX)).toBe(true);
+    expect(figuresConflict(inr, usd, FX)).toBe(false);
+    expect(figuresConflict(inr, gbpFar, FX)).toBe(false);
   });
 
   it('per-year and per-season are the same basis', () => {

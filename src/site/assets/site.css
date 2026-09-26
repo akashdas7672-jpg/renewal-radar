@@ -191,6 +191,8 @@ table.data tr:hover td { background: color-mix(in srgb, var(--accent-wash) 45%, 
 /* Charts */
 figure.chart { margin: 14px 0 20px; background: var(--chart-surface); border: 1px solid var(--rule); padding: 14px; }
 figure.chart svg { width: 100%; height: auto; display: block; }
+.chart-narrow { display: none; }
+@media (max-width: 560px) { .chart-wide { display: none; } .chart-narrow { display: block; } figure.chart { padding: 10px; } }
 figure.chart figcaption { font-size: 0.84rem; color: var(--ink-2); margin-top: 8px; }
 details.table-view summary { cursor: pointer; font-size: 0.88rem; color: var(--link); }
 

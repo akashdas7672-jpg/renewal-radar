@@ -124,7 +124,7 @@ export const WORDS_PER_SECOND = 2.5;
 export function videoScenes(f: BriefFacts): VideoScene[] {
   const e6 = f.expiring.find((b) => b.band === 6)!;
   const top = f.newRows.slice(0, 2);
-  const scenes: VideoScene[] = [
+  const core: VideoScene[] = [
     {
       time: 'Hook',
       onScreen: `${f.expiring24} deals could end in 24 months`,
@@ -141,21 +141,43 @@ export function videoScenes(f: BriefFacts): VideoScene[] {
       voiceOver: `${e6.rows.length} deals could end within six months.${e6.rows[0] ? ` First up: ${e6.rows[0].name}, ending ${e6.rows[0].ends}.` : ''} If you sell or buy sponsorship, that's your renewal window.`,
     },
   ];
+  const optional: VideoScene[] = [];
   if (f.disputed) {
     const d = f.disputed;
-    scenes.push({
+    optional.push({
       time: 'Dispute',
       onScreen: d.figures.map((x) => `${x.stated} ${x.basis}`).join('  vs  '),
       voiceOver: `One number we can't settle: ${d.row.name}. ${d.figures.map((x) => `${x.producer} says ${x.stated}, ${x.basis}`).join('. ')}.${d.ratio && d.ratio > 1 ? ` That's ${d.ratio} times apart.` : ''} So we show both.`,
     });
   }
-  scenes.push({ time: 'Take', onScreen: '[MY TAKE]', voiceOver: '[MY TAKE: one sentence]' });
-  scenes.push({
-    time: 'Close',
-    onScreen: 'Renewal Radar · sources on every record',
-    voiceOver: `Every record names its sources and how sure we are. Full list on Renewal Radar.`,
-  });
-  return scenes;
+  if (f.replacements.total) {
+    const t = f.replacements.topCategory;
+    optional.push({
+      time: 'Gambling exit',
+      onScreen: `${f.replacements.total} gambling and gaming slots refilled`,
+      voiceOver: `Gambling and real-money gaming brands were forced out in India and off Premier League shirt fronts. We've logged ${f.replacements.total} replacement deals so far.${t ? ` The biggest group: ${t.label.toLowerCase()}, with ${t.count}.` : ''}${f.replacements.unfilled ? ` ${f.replacements.unfilled} slots still have no replacement on record.` : ''}`,
+    });
+  }
+  if (f.womenTracked) {
+    optional.push({
+      time: "Women's game",
+      onScreen: `${f.womenTracked} women's deals tracked`,
+      voiceOver: `The women's game has its own sponsors now. We track ${f.womenTracked} women's deals across the WPL, the WSL and The Hundred${f.womenNew ? `, and ${f.womenNew} of this week's new records are women's deals` : ''}.`,
+    });
+  }
+  const close: VideoScene[] = [
+    { time: 'Take', onScreen: '[MY TAKE]', voiceOver: '[MY TAKE: one sentence]' },
+    { time: 'Close', onScreen: 'Renewal Radar · sources on every record', voiceOver: `Every record names its sources and how sure we are. Full list on Renewal Radar.` },
+  ];
+  // Add optional beats in priority order until the script reaches 60 seconds, never past 90.
+  const scenes = [...core];
+  for (const o of optional) {
+    const secs = spokenWords([...scenes, ...close]) / WORDS_PER_SECOND;
+    if (secs >= 60) break;
+    if (spokenWords([...scenes, o, ...close]) / WORDS_PER_SECOND > 90) continue;
+    scenes.push(o);
+  }
+  return [...scenes, ...close];
 }
 
 export function spokenWords(scenes: VideoScene[]): number {
