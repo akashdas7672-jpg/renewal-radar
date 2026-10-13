@@ -4,8 +4,9 @@ coverage/
 .DS_Store
 *.log
 
-# Private sales layer — never commit, never build
-private/
+# Private sales layer — never commit, never build.
+# Anchored to the repo root: src/private/ is source code and IS committed.
+/private/
 *.leads.json
 leads*.json
 

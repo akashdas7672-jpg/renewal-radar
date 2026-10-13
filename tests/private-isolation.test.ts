@@ -81,6 +81,12 @@ describe('the private lead file never reaches the public build', () => {
     }
   });
 
+  it('git tracks the lead-loading source code (only the data folder is ignored)', () => {
+    for (const p of ['src/private/leads.ts', 'src/private/cli.ts']) {
+      expect(() => execFileSync('git', ['check-ignore', '-q', p]), `${p} must not be git-ignored`).toThrow();
+    }
+  });
+
   it('the public data directory holds no lead file', () => {
     const offenders = walk('data').filter((f) => /lead/i.test(f));
     expect(offenders).toEqual([]);
