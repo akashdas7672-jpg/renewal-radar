@@ -29,7 +29,8 @@ The repo holds everything: data as JSON (one file per deal), a static site gener
 | Single-source records | 112 (`npx tsx scripts/audit.ts`), mostly mid-tier rows backed by one club release or official partners page |
 
 - **Build**: 144 tests pass. `npm run check` is clean (0 errors; 4 expected warnings). The site builds 510 pages, including 15 roster pages.
-- **Deploy**: nothing is deployed and there is no git remote yet. CI is configured (`.github/workflows/ci.yml`) but has never run.
+- **Repo**: private on GitHub at https://github.com/akashdas7672-jpg/renewal-radar (`origin`); `main` tracks `origin/main`.
+- **Deploy**: nothing is deployed. CI is configured (`.github/workflows/ci.yml`) and runs on every push to `main`.
 - **Briefs**: the first is `briefs/brief-2026-09-26.md`, covering the backfill week.
 
 **Coverage by segment** (what is complete, and the known gaps):
@@ -93,7 +94,7 @@ Also:
 ## 5. Deploy (not done; the owner decides when)
 
 Full steps are in **`docs/DEPLOY.md`**. In short:
-1. Create a private GitHub repo and push (see §8).
+1. The private repo already exists: https://github.com/akashdas7672-jpg/renewal-radar (see §8).
 2. Cloudflare → Workers & Pages → Create → Pages → Connect to Git. Install the "Cloudflare Workers and Pages" GitHub App and choose **Only select repositories**.
 3. Framework preset **None**, build `npm run build`, output `dist`. Node 22 comes from `.node-version`.
 4. Environment variables: `CORRECTIONS_EMAIL` (**required**; the owner fills it in) and `SITE_URL` (optional; enables the sitemap). Leave `REPO_URL` unset while the repo is private.
@@ -134,12 +135,15 @@ Full steps are in **`docs/DEPLOY.md`**. In short:
 
 A fresh clone was verified on 13 Oct 2026 (`git clone` → `npm ci` → `npm run check` passes; `npm run brief` and `npm run leads` work).
 
-### Publishing the repo
+### The GitHub repo
 
-From this folder, with the GitHub CLI signed in:
+The repo is published, **private**, at https://github.com/akashdas7672-jpg/renewal-radar. `origin` points there and `main` tracks `origin/main`. It was first created under `akashdas-dasnogood`, then transferred to `akashdas7672-jpg`.
+
+On a new machine:
 
 ```bash
-gh repo create renewal-radar --private --source=. --remote=origin --push
+git clone https://github.com/akashdas7672-jpg/renewal-radar.git
+cd renewal-radar && npm ci && npm run check
 ```
 
-Without `gh`, use GitHub Desktop: **File → Add Local Repository…** → choose this folder → **Publish repository**, and keep **"Keep this code private"** ticked.
+To push, the GitHub login on that machine needs write access to the `akashdas7672-jpg` repo. Check with `gh auth status`, and sign in with `gh auth login` if needed.

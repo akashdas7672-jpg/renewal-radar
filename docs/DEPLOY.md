@@ -9,22 +9,16 @@ Nothing here has been run. These are the steps for you to take. The Cloudflare U
 - **Publish guard:** on Cloudflare (`CF_PAGES=1`) the build **fails** unless `CORRECTIONS_EMAIL` is set to a real address. The placeholder can't go live by accident.
 - `sitemap.xml` is written whenever `SITE_URL` is set.
 
-## 1. Push to a private GitHub repo
+## 1. The private GitHub repo
 
-From `~/Desktop/Personal/renewal-radar`, with the GitHub CLI signed in:
-
-```bash
-gh repo create renewal-radar --private --source=. --remote=origin --push
-```
-
-Or create an empty private repo on github.com, then run `git remote add origin …` and `git push -u origin main`.
+Done. The repo is private at https://github.com/akashdas7672-jpg/renewal-radar, and `origin` points there. Pushing to `main` is what Cloudflare Pages will build from.
 
 The CI workflow (`.github/workflows/ci.yml`) runs on every push and pull request: typecheck, tests, validate, the published-value guard, and build. Private repos use your GitHub Actions minutes (2,000 a month on the Free plan). A run takes a minute or two.
 
 ## 2. Create the Pages project
 
 1. Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-2. **+ Add account** → GitHub. This installs the **Cloudflare Workers and Pages** GitHub App. When GitHub asks, choose **Only select repositories** and pick `renewal-radar`. You can change this later at github.com/settings/installations.
+2. **+ Add account** → GitHub. This installs the **Cloudflare Workers and Pages** GitHub App. Install it on the `akashdas7672-jpg` account. When GitHub asks, choose **Only select repositories** and pick `renewal-radar`. You can change this later at github.com/settings/installations.
 3. Select the repo, then **Begin setup**.
 
 ## 3. Build settings
